@@ -5,8 +5,14 @@ description: Nordic HY Market BBB (HY BBB) — the Nordic high-yield bond market
 
 # Nordic HY Market BBB
 
-**Revision:** 2026-11-18.2 — bump on every change (date.counter). This file is the master and the
+**Revision:** 2026-11-28.1 — bump on every change (date.counter). This file is the master and the
 only copy; Claude Code loads it from `.claude/skills/hy-market-bbb/` in the Finance folder.
+
+Change note 2026-11-28.1 (user, 28 Nov 2026: "Forward looking uses this extremely basic and simple
+analysis"). Every run, and every fund-mode run, starts with the **fund-implied spread check**
+(Leading view): the tracked funds' 1- and 3-month NAV returns (Nordnet, public) less carry, the
+rate effect and named losses, divided by credit duration, give the spread move the market has
+already priced. It is the Nordic L2 reading between the monthly anchor prints.
 
 Change note 2026-11-18.2 (user, 18 Nov 2026: market-first for NIBOR, as for oil futures): the
 **Base NIBOR path is the market path** (NOK swaps against NIBOR, cross-checked with the government
@@ -15,14 +21,6 @@ what the market is missing; Norges Bank's published path becomes the reference a
 default. The policy-rate Base follows as NIBOR − the money-market premium. Gaps below 25 bp are
 noted, not applied. No term premium is deducted unless it is measured (sensitivity shown). Steps
 2 and 3b, Data sources, the Leading view and the Interface row changed. Method change.
-
-Change note 2026-11-18.1 (user, 18 Nov 2026: "forecast changes to market conditions BEFORE they
-have solid proof"; same method as supply-market-bbb and ai-market-bbb 2026-11-18.1): new
-**Leading view** section (families L1–L6 for Nordic HY, turn calls with a stated probability and a
-dated reversal signpost, scorecard), **Step 4b**, Turn calls in the Interface, two triggers and a
-check. Base spread, default and rate paths are forecasts set on the turn calls, not on the last
-monthly anchor; the minimum change governs size, not timing. Fund mode reads the turn calls as
-leads (a fund verdict may flag "ahead of the market"). Method change.
 
 A Bear/Base/Bull baseline for the Nordic high-yield bond market. It answers two questions:
 
@@ -604,6 +602,24 @@ lead the rows, and Base follows it.
 | L4 Issuer behaviour | Written procedures, standstills, waivers, distressed exchanges, rescue equity, rating actions, insider and owner dealings at stressed issuers | 1–4 quarters on defaults |
 | L5 Market pricing | Listed issuers' equity (energy, real estate), HY fund flows (VFF), Oslo energy index, global risk appetite | the market's own forecast |
 | L6 Upstream turn calls | The oil, rig, supply, shipping and equity baselines' turn calls for the energy rows and the macro scenario | as the upstream call |
+
+**Fund-implied spread check (every run; user rule 28 Nov 2026).** The anchor spread is monthly and lags;
+the funds' daily NAVs do not. Before the turn calls, for each tracked fund (Heimdal Høyrente N,
+Høyrente Pluss B, Sissener Corporate Bond R, Fondsfinans High Yield B, Fondsfinans Kreditt B):
+1. Read the 1-week, 1-month and 3-month returns from Nordnet's public fund list API
+   (`/api/2/instrument_search/query/fundlist?free_text_search=<name>`, `historical_returns_info`;
+   in the in-app browser, no login). Fondsfinans classes also on Yahoo (`0P0001SXZ4.IR` FF HY B,
+   `0P0001SXZ3.IR` FFK B).
+2. Residual = return − carry (yield after fee × months / 12) − rate effect (rate duration × the
+   fall in the 2-year NOK swap, with sign) + named losses (published marks of named bonds, e.g. a
+   manager's forum post).
+3. **Implied spread move = −residual ÷ credit duration.** Show a table per fund.
+4. Read it: funds that agree (± 15 bp) give the **market** move; a fund far outside the others
+   points to its **own names** (find them in `docs/hy-issuers.md` or the manager's posts). The
+   higher-quality funds (FFK, Sissener) are the cleanest market read.
+5. The market move is an **L2 Nordic** family reading (independent of the US / Euro OAS, which are
+   L2 global context). With a second family it can move the Base spread stub and Year 1 now; it
+   always sets the stub spread used for the funds' current-quarter mark-to-market.
 
 **Turn call per core row** (spread, FTD market and energy rows, NIBOR path, GDP): direction vs
 Base, size, timing, a **stated probability**, the families behind it, and a **dated reversal
