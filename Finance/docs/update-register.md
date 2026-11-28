@@ -44,7 +44,7 @@ Kept by the `update-chain` skill; checked by
 | supply | docs/supply-market-bbb.md | supply-market-bbb | market | 2026-11-28 | 2026-11-18 | dof | 2026-12-28 | 2026-11-18.1 | 21 Nov small update (kept unchanged): Equinor AHTS term tender, no award by 21 Nov (turn call £52k holds; reversal by 31 Jan); Subsea7 Q3 utilisation 84%, book-to-bill 0.5, NS CSV watch call flat. 18 Nov leading-view update: NS AHTS spot Base 2027 £60k → £52k on the turn call; watch calls Brazil PSV, NS CSV, NS PSV |
 | hy | docs/hy-market-bbb.md | hy-market-bbb | market | 2026-11-28 | 2026-11-28 | ai, dnb, equity, hy-funds, stb | 2026-12-17 | 2026-11-18.2 | 18 Nov (skill 2026-11-18.2): Base NIBOR = market path (NOK swaps, gov curve): 2028–29 4.39 / 3.86 → 4.78 / 4.58; NIBOR window 4.38 → 4.72; Base window return 7.2 → 7.5; excess and E / R 0.254 unchanged; credit watch calls lean Bear. Credit values of 5 Nov |
 | equity | docs/equity-market-bbb.md | equity-market-bbb | market | 2026-11-28 | 2026-11-28 | ai, dnb, stb | 2026-12-17 | 2026-11-28.1 | 20 Nov leading-view note after the AI sell-off: World re-run (company analyses 19–20 Nov, AI BBB 18 Nov rows) Base 6.6 → 8.2%, E / R 0.065 → 0.137, pre-alert crossed (URTH 187.43 < 190.9 USD); Oslo 2.6 → 4.0% (price and krone); multiple watch 55%; SPY Dec-27 odds of ≤ −20% 14%. Full update with refreshed consensus by 6 Dec |
-| ai | docs/ai-market-bbb.md | ai-market-bbb | market | 2026-11-20 | 2026-11-18 | amzn, dnbtek, equity, global-index, googl, kospi, msft, mu, nvda, skh, smsn, tsm | 2026-12-16 | 2026-11-18.1 | 20 Nov leading-view note (kept unchanged): re-mark after the AI sell-off: all six 12.7%, compute 14.1% (clears), memory 17.2%; price below Base for compute (k at 0.94×) and memory (0.85×); order-cut watch 45% (only L5 new); Anthropic IPO above range (Bull-side); NVIDIA SEC probe signpost. 19 Nov note (kept unchanged): watch call H1 2028–30 order cut by funded buyers ×0.9 (45%; L4 new, L3/L5 spent on 18 Nov, L1/L2 against). 18 Nov leading-view update (skill 2026-11-18.1): re-mark 18 Nov; turn calls H2 2028–30 EPS .60/.40/.35 → .50/.32/.28 and H1 2028–30 .91/.88/.87 → .85/.82/.81; all six 9.2% → 8.8%, memory 21.6% → 13.7% (k at 0.95× new Base), compute 7.5%. Watch: H1 2027 up, K1 2028, T, H3. 11 Nov: K1 Base 1,170 / 1,170 |
+| ai | docs/ai-market-bbb.md | ai-market-bbb | market | 2026-11-28 | 2026-11-28 | kospi, nvda | 2026-12-16 | 2026-11-18.1 | 20 Nov leading-view note (kept unchanged): re-mark after the AI sell-off: all six 12.7%, compute 14.1% (clears), memory 17.2%; price below Base for compute (k at 0.94×) and memory (0.85×); order-cut watch 45% (only L5 new); Anthropic IPO above range (Bull-side); NVIDIA SEC probe signpost. 19 Nov note (kept unchanged): watch call H1 2028–30 order cut by funded buyers ×0.9 (45%; L4 new, L3/L5 spent on 18 Nov, L1/L2 against). 18 Nov leading-view update (skill 2026-11-18.1): re-mark 18 Nov; turn calls H2 2028–30 EPS .60/.40/.35 → .50/.32/.28 and H1 2028–30 .91/.88/.87 → .85/.82/.81; all six 9.2% → 8.8%, memory 21.6% → 13.7% (k at 0.95× new Base), compute 7.5%. Watch: H1 2027 up, K1 2028, T, H3. 11 Nov: K1 Base 1,170 / 1,170 |
 | defense | docs/defense-market-bbb.md | defense-market-bbb | market | 2026-10-31 | 2026-10-07 | all | 2027-01-04 | 2026-10-10.1 | **HOLD (user): no update until the user lifts it.** Initial baseline |
 | hy-issuers | docs/hy-issuers.md | hy-market-bbb | book | 2026-11-26 | 2026-11-26 | hy-funds | 2026-12-05 | 2026-11-18.2 | 26 Nov event update: Norse Atlantic Watch → Deep distress (~40 assumed; HH ~−0.46, HH+ ~−1.22 pp expected mark); Heimdal weights to 30 Oct; named 2027 Base HH 2.26, HH+ 2.44; Trustly Q3 read (Distressed kept). Last full refresh 19 Nov. Next: Heimdal November reports ~4 Dec, Norse Q3 30 Nov |
 | hy-funds | docs/hy-funds-analysis.md | hy-market-bbb | book | 2026-11-09 | 2026-11-09 | none | 2026-12-05 | 2026-11-08.1 | 9 Nov full re-run on the October reports and 5 Nov HY BBB: all five Attractive; E / R FFK 0.520, FF 0.491, HH+ 0.422, SIS 0.343, HH N 0.340 (134% of 0.254; rests on the NOK report yield, 0.267 on the box yield); 6 Nov Marginal reading withdrawn; oil follow-up pending; Arctic Return L rerun (October report): E / R 0.119 → 0.109, 43% of 0.254, not graded |
@@ -107,16 +107,16 @@ Kept by the `update-chain` skill; checked by
 | equity | nvda | 2026-11-23 | loop | Company block in World (v2.0 from 20 Nov) |
 | equity | amzn | 2026-11-20 | loop | Company block in World (from 6 Nov) |
 | equity | mu | 2026-11-20 | loop | Company block in World (from 6 Nov) |
-| ai | equity | 2026-11-06 | main | Scenarios, NOK path, World |
-| ai | hy | 2026-11-18 | main | NIBOR, HY reference E / R |
-| ai | mu | 2026-11-05 | loop | Company check |
-| ai | amzn | 2026-11-11 | loop | Company check |
-| ai | nvda | 2026-11-18 | loop | Company check |
-| ai | tsm | 2026-11-11 | loop | Company check |
-| ai | msft | 2026-11-07 | loop | Company check |
-| ai | googl | 2026-11-11 | loop | Company check |
-| ai | skh | 2026-11-16 | loop | Company check (layer method only until 24 Oct; not yet read) |
-| ai | smsn | 2026-11-16 | loop | Company check (layer method only until 24 Oct; not yet read) |
+| ai | equity | 2026-11-28 | main | Scenarios, NOK path, World |
+| ai | hy | 2026-11-28 | main | NIBOR, HY reference E / R |
+| ai | mu | 2026-11-20 | loop | Company check |
+| ai | amzn | 2026-11-20 | loop | Company check |
+| ai | nvda | 2026-11-23 | loop | Company check |
+| ai | tsm | 2026-11-20 | loop | Company check |
+| ai | msft | 2026-11-20 | loop | Company check |
+| ai | googl | 2026-11-20 | loop | Company check |
+| ai | skh | 2026-11-23 | loop | Company check (layer method only until 24 Oct; not yet read) |
+| ai | smsn | 2026-11-23 | loop | Company check (layer method only until 24 Oct; not yet read) |
 | defense | hy | 2026-10-24 | main | Nordic GDP |
 | defense | oil | 2026-10-24 | main | Gulf export row |
 | hy-issuers | hy | 2026-11-18 | main | Bear default rates, status scale |
@@ -185,7 +185,7 @@ Kept by the `update-chain` skill; checked by
 | anthropic | ai | 2026-11-19 | main | E1 frontier-lab revenue paths (Anthropic share set in the analysis), scenarios, lab-financing signposts |
 | anthropic | equity | 2026-11-18 | main | Scenarios, NOK path, exit cross-check |
 | anthropic | hy | 2026-11-18 | main | Rates context (NIBOR) |
-| ai | anthropic | 2026-11-13 | loop | Company check: Anthropic revenue and E1 share, contracted compute 2027–29, placement split; not yet read |
+| ai | anthropic | 2026-11-20 | loop | Company check: Anthropic revenue and E1 share, contracted compute 2027–29, placement split; not yet read |
 | amzn | anthropic | 2026-11-20 | main | Anthropic stake (Class N plus rolled-over notes) at the IPO price and at P_k; not yet read |
 | googl | anthropic | 2026-11-20 | main | Anthropic stake at the IPO price and at P_k; not yet read |
 | msft | anthropic | 2026-11-20 | main | Anthropic Azure commitment (≥ $47.2–49.2bn, Nov 2026–Jun 2033) and the $1bn placement; not yet read |
@@ -524,7 +524,7 @@ it to `open`.
 | 2026-12-31 | yes | Anthropic first test of the $5bn liquidity covenant | anthropic | watch |
 | 2027-03-15 | approx | Anthropic FY2026 results, first report as a listed company (date not given; likely Feb–Mar); staged lock-up steps tied to it | anthropic, ai, amzn, googl | open |
 | 2027-05-17 | yes | Anthropic general lock-up expiry (day 180; or Q1-27 results if earlier); founders may sell 29% | anthropic | watch |
-| 2026-11-25 | approx | Anthropic closing 8-K: confirms the $26bn Class N placement (Google and NVIDIA 120.48m each, Microsoft 12.05m) and the 147.0m over-allotment exercise (anthropic v1.1 assumes exercised) | anthropic, amzn, googl, nvda | watch |
+| 2026-11-25 | approx | Anthropic closing 8-K: confirms the $26bn Class N placement (Google and NVIDIA 120.48m each, Microsoft 12.05m) and the 147.0m over-allotment exercise (anthropic v1.1 assumes exercised). **Outcome:** filed 25 Nov: 1,127.0m shares at $83 (1,103.4m primary incl. the 147m option in full) and the $26.0bn Class N placement (ai 28 Nov) | anthropic, amzn, googl, nvda | done |
 | 2026-12-14 | approx | Anthropic research quiet period ends (~25 days after first trade, convention): first broker ratings and consensus | anthropic, ai | watch |
 | 2027-11-18 | yes | Anthropic one-year lock-up ends for co-founders and holders above 0.5% (or after the Q3-27 results if earlier) | anthropic | watch |
 | 2026-12-07 | yes | Alphabet $0.22 dividend goes ex (paid 14 Dec): re-mark point; re-mark earlier if GOOGL closes at or below $269.9 (marginal band, googl v2.2) | googl | watch |

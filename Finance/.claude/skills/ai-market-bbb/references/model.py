@@ -1,5 +1,6 @@
-# AI Market BBB — layer baskets, IAF index-level build (USD and NOK). Version 2.1 (run of 11 Nov 2026, K1 re-set).
-# Prices: Yahoo close Fri 6 Nov 2026 (US, Europe, Korea; Update 7, not re-marked). Consensus: Yahoo earningsTrend 7 Nov 2026.
+# AI Market BBB — layer baskets, IAF index-level build (USD and NOK). Version 2.1 (K1 re-set 11 Nov; turn calls 18 and 28 Nov 2026).
+# Prices: data/q.json of the run (28 Nov run: Yahoo close Fri 27 Nov 2026, US half day; Korea KRX 27 Nov). Consensus: Yahoo earningsTrend 7 Nov 2026 (re-checked 28 Nov, < 5%).
+# L28 (28 Nov): H1 Base 2027 .92 -> .97 (turn call). Run without L28 for the re-mark-only attribution.
 # K1D (11 Nov, skill 2026-11-11.2): K1 Base 2028-29 1,250 / 1,300 -> 1,170 / 1,170 (K1 capex cycle; review
 # docs/review-ai-k1-sustainability.md, Option D). Knock-on: H1 and H4 Base revenue and EPS 2028-30, E cash conversion.
 # U7 (7 Nov): inputs only (price re-mark; Equity BBB 6 Nov NOK path; stub 54 days); no path change.
@@ -14,14 +15,14 @@
 # docs/nvda-analysis.md; MU by calendar quarters, docs/mu-analysis.md); ASML's consensus is in EUR
 # and is converted to USD. (3) Bear paths reconciled to revenue (H1, H3, H4) and the E layer moved
 # to the Microsoft and Alphabet company analyses where the gap is >= 0.05.
-# Switches (for the attribution in the change log): CAL, RET, PATH, AMZN, U5, K1D; BEARCAP = diagnostic
-# (Bear P/E capped at today's). Run: py -I model.py [CAL RET PATH AMZN U5 K1D] [BEARCAP]
+# Switches (for the attribution in the change log): CAL, RET, PATH, AMZN, U5, K1D, L18, L28; BEARCAP = diagnostic
+# (Bear P/E capped at today's). Run: py -I model.py [CAL RET PATH AMZN U5 K1D L18 L28] [BEARCAP]
 import json, sys
-ARGS = set(sys.argv[1:]) or {'CAL', 'RET', 'PATH', 'AMZN', 'U5', 'K1D', 'L18'}
-if ARGS == {'BEARCAP'}: ARGS = {'CAL', 'RET', 'PATH', 'AMZN', 'U5', 'K1D', 'L18', 'BEARCAP'}
+ARGS = set(sys.argv[1:]) or {'CAL', 'RET', 'PATH', 'AMZN', 'U5', 'K1D', 'L18', 'L28'}
+if ARGS == {'BEARCAP'}: ARGS = {'CAL', 'RET', 'PATH', 'AMZN', 'U5', 'K1D', 'L18', 'L28', 'BEARCAP'}
 CAL, RET, PATH, AMZN, U5, BEARCAP = 'CAL' in ARGS, 'RET' in ARGS, 'PATH' in ARGS, 'AMZN' in ARGS, 'U5' in ARGS, 'BEARCAP' in ARGS
 K1D = 'K1D' in ARGS
-KRW = 1345.95; EUR = 1.09649   # Yahoo KRW=X, EURUSD=X, 20 Nov 2026 ~21:20 UTC (20 Nov run; Korea: KRX close 20 Nov, before the US fall)
+KRW = 1333.9; EUR = 1.0938525   # Yahoo KRW=X, EURUSD=X, Sat 28 Nov 2026 (28 Nov run; prices: US close Fri 27 Nov (half day), Korea KRX close 27 Nov, Europe close 27 Nov)
 q = {r['symbol']: r for r in json.load(open('data/q.json'))}
 def mc(s):
     r = q[s]; m = r.get('marketCap') or 0
@@ -110,6 +111,11 @@ L18 = 'L18' in ARGS
 if L18:
     P2['H2'] = dict(P2['H2'], Base=(.90, .50, .32, .28))
     if K1D: P2['H1'] = dict(P2['H1'], Base=(.92, .85, .82, .81))
+# L28 (28 Nov 2026, weekly update): H1 Compute 2027 up (watch call of 18 Nov meets the rule: L1 NVIDIA Q4 guide $130bn and
+#  supply commitments $390bn; L2 Silicon Data B200 index at a 2026 high $7.21 on 28 Nov; L3 Anthropic IPO and placement closed
+#  ~$117.6bn primary on 20 Nov; 60%): Base 2027 .92 -> .97 (revenue 730 -> 770, +55% -> +64%); 2028-30 kept (.85 / .82 / .81).
+L28 = 'L28' in ARGS
+if L28 and L18 and K1D: P2['H1'] = dict(P2['H1'], Base=(.97, .85, .82, .81))
 PATHS = P2 if PATH else P1
 CONV = {  # [A], calibrated on the company analyses' FCF after growth capex
  'H1': dict(Bear=(.85,.95,.95), Base=(.80,.90,.90), Bull=(.75,.85,.90)),   # NVDA .77/.95/.97
@@ -133,8 +139,8 @@ L = {
  'H4': ('H4 Networking and DC infrastructure (ANET VRT ETN)', ['ANET','VRT','ETN'], (15,20,24), .35),
  'E':  ('E Engines and cloud platforms (MSFT GOOGL AMZN META ORCL)', ['MSFT','GOOGL','AMZN','META','ORCL'], (17,21,23.5), .34),
  'T':  ('T Tools and application software (NOW CRM ADBE PLTR SAP INTU SNOW DDOG)', ['NOW','CRM','ADBE','PLTR','SAP.DE','INTU','SNOW','DDOG'], (15,20,24), .45)}
-FX = dict(Bear=(10.41,10.14,10.14), Base=(9.29,9.29,9.29), Bull=(9.02,9.02,9.02)); FX0 = 9.29  # Equity BBB 6 Nov (spot 9.29; relative moves +12/+9/+9%, -3% unchanged)
-NIB = 4.72; T0 = 41/365  # 20 Nov -> 31 Dec (prices 20 Nov close); NIBOR window 4.72 (HY BBB 18 Nov market path)
+FX = dict(Bear=(10.92,10.63,10.63), Base=(9.75,9.75,9.75), Bull=(9.46,9.46,9.46)); FX0 = 9.75  # Equity BBB 28 Nov (spot 9.7518 at the 27 Nov fixing; relative moves +12/+9/+9%, -3% unchanged)
+NIB = 4.54; T0 = 34/365  # 27 Nov -> 31 Dec (prices 27 Nov close); NIBOR window 4.54 (HY BBB 28 Nov market path 4.80 stub, 4.79 / 4.49 / 4.31, over this 34-day stub window)
 def irr(fl):
     lo, hi = -0.9, 2.0
     for _ in range(200):
