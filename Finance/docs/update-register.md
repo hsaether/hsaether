@@ -40,7 +40,7 @@ Kept by the `update-chain` skill; checked by
 |---|---|---|---|---|---|---|---|---|---|
 | oil | docs/oil-market-bbb.md | oil-market-bbb | market | 2026-11-28 | 2026-11-28 | shipping, var | 2026-12-28 | 2026-11-26.1 | 18 Nov futures update (skill 2026-11-18.2: futures default + options odds): Base Brent 2027 84 → 80, 2028 77 → 73, crack 2027 70 → 64, jet 60 → 54; options: late-2027 Bear (65) ~37%, Bull (118) ~7%; 2029, mid-cycle, Bear, Bull kept |
 | shipping | docs/oil-shipping-bbb.md | oil-shipping-bbb | market | 2026-11-28 | 2026-11-28 | capt | 2026-12-28 | 2026-11-18.1 | 18 Nov leading-view note (skill 2026-11-18.1): kept; traded FFA and shares (−15 to −25%) override the assessed TC premium; LR1 watch (retest rule). 13 Nov update |
-| rig | docs/rig-market-bbb.md | rig-market-bbb | market | 2026-11-12 | 2026-11-12 | none | 2026-12-12 | 2026-11-18.1 | 18 Nov leading-view note (skill 2026-11-18.1): kept; fixtures-as-forwards within the minimum; watch UDW 2028–29 and jackups (driller shares −20 to −34%). 12 Nov full update |
+| rig | docs/rig-market-bbb.md | rig-market-bbb | market | 2026-11-28 | 2026-11-28 | none | 2026-12-28 | 2026-11-18.1 | 18 Nov leading-view note (skill 2026-11-18.1): kept; fixtures-as-forwards within the minimum; watch UDW 2028–29 and jackups (driller shares −20 to −34%). 12 Nov full update |
 | supply | docs/supply-market-bbb.md | supply-market-bbb | market | 2026-11-21 | 2026-11-18 | dof | 2026-12-12 | 2026-11-18.1 | 21 Nov small update (kept unchanged): Equinor AHTS term tender, no award by 21 Nov (turn call £52k holds; reversal by 31 Jan); Subsea7 Q3 utilisation 84%, book-to-bill 0.5, NS CSV watch call flat. 18 Nov leading-view update: NS AHTS spot Base 2027 £60k → £52k on the turn call; watch calls Brazil PSV, NS CSV, NS PSV |
 | hy | docs/hy-market-bbb.md | hy-market-bbb | market | 2026-11-18 | 2026-11-18 | ai, equity, global-index | 2026-12-05 | 2026-11-18.2 | 18 Nov (skill 2026-11-18.2): Base NIBOR = market path (NOK swaps, gov curve): 2028–29 4.39 / 3.86 → 4.78 / 4.58; NIBOR window 4.38 → 4.72; Base window return 7.2 → 7.5; excess and E / R 0.254 unchanged; credit watch calls lean Bear. Credit values of 5 Nov |
 | equity | docs/equity-market-bbb.md | equity-market-bbb | market | 2026-11-20 | 2026-11-20 | global-index | 2026-12-06 | 2026-11-18.1 | 20 Nov leading-view note after the AI sell-off: World re-run (company analyses 19–20 Nov, AI BBB 18 Nov rows) Base 6.6 → 8.2%, E / R 0.065 → 0.137, pre-alert crossed (URTH 187.43 < 190.9 USD); Oslo 2.6 → 4.0% (price and krone); multiple watch 55%; SPY Dec-27 odds of ≤ −20% 14%. Full update with refreshed consensus by 6 Dec |
@@ -92,7 +92,7 @@ Kept by the `update-chain` skill; checked by
 | document | reads | input as of | link | reads what |
 |---|---|---|---|---|
 | shipping | oil | 2026-11-28 | main | Crude and product prices, volumes, disruptions |
-| rig | oil | 2026-11-18 | main | Brent path, long end, mid-cycle |
+| rig | oil | 2026-11-28 | main | Brent path, long end, mid-cycle |
 | supply | oil | 2026-11-18 | main | Oil path (FID and tender logic) |
 | supply | rig | 2026-11-12 | main | Rig activity for OSV demand |
 | hy | oil | 2026-11-18 | main | E&P row; scenario mapping |
@@ -126,7 +126,7 @@ Kept by the `update-chain` skill; checked by
 | dof | supply | 2026-11-21 | main | NS and Brazil rows, anchors, economic life |
 | dof | equity | 2026-11-20 | main | Exit cross-check, NOK path |
 | dof | hy | 2026-11-18 | main | Bear HY spread (2030 refinancing) |
-| sed | rig | 2026-11-12 | main | Tender-assist row, rig values |
+| sed | rig | 2026-11-12 | main | Tender-assist row, rig values; UDW drillship and benign-semi mid-cycle (Ventura exit marks, v3.1) |
 | sed | oil | 2026-11-18 | main | Background |
 | sed | equity | 2026-11-20 | main | Exit cross-check, NOK path |
 | borr | rig | 2026-11-12 | main | Jackup rates, MCU, rig values |
@@ -404,7 +404,11 @@ it to `open`.
 | 2026-11-30 | approx | DRAM/NAND monthly contract price print (November) — memory cycle signpost | ai, skh, smsn, kospi | open |
 | 2026-11-13 | yes | IEA Oil Market Report (open the oil update if 2027 demand is revised by more than 0.5 mb/d) Outcome (weekly 21 Nov): 2027 demand +2.0 mb/d, unchanged; 2026 −2.7 mb/d (−90 kb/d vs Oct); 2027 surplus larger; below the 0.5 mb/d trigger, read at the next oil run | oil | done |
 | 2026-12-10 | approx | Brent front ±15% trigger re-armed on the 10 Nov settlement 91.49: F27 ≤ 77.8 or ≥ 105.2 (then G27 ≤ 76.0 or ≥ 102.9), to 10 Dec | oil | watch |
-| 2026-11-27 | approx | Westwood October rig dashboard: re-run Rig BBB early if drillship MCU is outside 90–96% or backlog below 150 rig-years | rig | watch |
+| 2026-11-27 | approx | Westwood October rig dashboard: re-run Rig BBB early if drillship MCU is outside 90–96% or backlog below 150 rig-years. **Outcome (rig 28 Nov):** drillship MCU 95% (82/87), backlog 159.3 (1 Oct restated +12.5): not triggered | rig | done |
+| 2026-12-23 | approx | Westwood November rig dashboard: re-run Rig BBB early if drillship MCU is outside 91–97% or backlog below 150 rig-years (rig 28 Nov) | rig | watch |
+| 2026-12-31 | approx | Venus FID deadline ("before 2027"); a slip is a rig Bear signpost (rig 28 Nov) | rig | watch |
+| 2027-02-10 | yes | Noble Q4 2026 report (rig 28 Nov) | rig | watch |
+| 2027-02-18 | approx | Transocean Q4 2026 with combined Transocean–Valaris guidance (rig 28 Nov) | rig | watch |
 | 2026-11-30 | approx | Finder KTJ FID for Hakuryu-5 (rig demand) | rig | watch |
 | 2026-11-30 | yes | Russian jet fuel export ban ends | oil | watch |
 | 2026-12-08 | yes | EIA STEO (December) | oil | watch |
@@ -481,7 +485,7 @@ it to `open`.
 | 2026-12-31 | yes | SED EDrill-1 firm PTTEP contract ($94k) ends, no follow-on award yet; Base bridges into Feb 2027. An award is Rig BBB checkpoint 17 (sed v3.0) | sed, rig | open |
 | 2027-02-28 | yes | SED T-15 firm end (extended from Jan to Feb 2027, Q3 report); a follow-on prints to Rig BBB (sed v3.0) | sed, rig | open |
 | 2027-03-15 | approx | SED–Ventura definitive agreement and shareholder meetings (Q1 2027, dates not given): Base is already combined (sed v3.1); update the terms: share adjustments for overruns and delay, closing date, recipient of the deferred H2-26 distribution ($40m, modelled shared; SED holders only +1.5 pp) | sed | open |
-| 2026-12-31 | approx | Ventura SSV Catarina: Eni Indonesia tender result (6 months firm + 6 optional from Q1 2027; "clarity before year-end", Ventura Q3). Base: won at ~$235k; Bear: idle ~9 months, then $205k (sed v3.1) | sed | open |
+| 2026-12-31 | approx | Ventura SSV Catarina: Eni Indonesia tender result (6 months firm + 6 optional from Q1 2027; "clarity before year-end", Ventura Q3). Base: won at ~$235k; Bear: idle ~9 months, then $205k (sed v3.1) | sed, rig | open |
 | 2027-01-31 | approx | Ventura DS Carolina (910 days, ~$370k) and SSV Victoria (1,455 days, ~$320k) start their Petrobras contracts ("January 2027"). A start after 1 Mar 2027 cuts Ventura's 605m shares by $145k a day per rig; Brazil start 1 Apr: Base 12.4% (sed v3.1) | sed | open |
 | 2027-09-30 | approx | Ventura $250m bridge matures (bullet Sep 2027; refinancing planned after the Petrobras starts; modelled 1 Jul 2027 at 9.0%, $40m a year amortisation) (sed v3.1) | sed | watch |
 | 2029-07-14 | approx | Petrobras may end SSV Victoria from day 910 of its 1,455-day contract (exercise: combined Base 4.2%) (sed v3.1) | sed | watch |
