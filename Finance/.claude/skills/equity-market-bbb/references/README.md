@@ -48,3 +48,16 @@ Climate Change index parts are unused by the baseline.
 **`fund/`** holds the scripts of the former fund mode. Fund mode was removed from this skill on
 18 Oct 2026 (revision 2026-10-18.5): the skill estimates markets only and never analyses a named
 fund or a single paper. The folder is not part of this skill.
+
+**28 Nov 2026 — weekly update (skill 2026-11-28.1: Oslo energy block split into oil and gas).** Run from one
+scratch folder with `idxai3.py`, `world3.py` and `dl2/` next to them.
+
+| Script | Does | Run as |
+|---|---|---|
+| `recent.py` | Yahoo daily closes (1 month) for all model symbols → `dl2/recent_1127.json` | `py -I recent.py dl2/recent_1127.json MSFT … TTF=F` |
+| `ttfq.py` | 2026 quarterly averages of `TTF=F` and `BZ=F` (CY averages for B_cons and G_cons) | `py -I ttfq.py` |
+| `bottomup3.py` | Oslo bottom-up on the 28 Nov consensus at 27 Nov prices (needs `data/val.json` from `valq.py`); block shares, gas share g, joint B_cons / G_cons | `py -I bottomup3.py` |
+| `osl5.py` | Oslo model with the oil and gas energy block; `OILONLY` reruns the 20 Nov rule | `py -I osl5.py [OILONLY]` |
+| `mk4.py` → `world4.py` | World at the 27 Nov close (from `world3.py`) | `py -I mk4.py; py -I world4.py` |
+| `spy2.py` | SPY options read at the 27 Nov close | `py -I spy2.py` |
+| `combo.py` | Equity triggers at HY references 0.196 and 0.17 | `py -I combo.py` |

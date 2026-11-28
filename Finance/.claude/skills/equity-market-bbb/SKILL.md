@@ -5,8 +5,15 @@ description: Equity Market BBB — the equity index baseline for Oslo (OSEBX) an
 
 # Equity Market BBB
 
-**Revision:** 2026-11-18.1 — bump on every change (date.counter). This file is the master and the
+**Revision:** 2026-11-28.1 — bump on every change (date.counter). This file is the master and the
 only copy; Claude Code loads it from `.claude/skills/equity-market-bbb/` in the Finance folder.
+
+Change note 2026-11-28.1 (decision on the register event of 6 Dec, user 26 Nov; taken in the 28 Nov weekly
+run): the **Oslo energy block is split into an oil part and a European gas part** on the TTF path of
+`docs/oil-market-bbb.md` (Step A). Reason: the TTF Base falls 64 → 37 → 28 (mid-cycle 26) while Brent
+falls 80 → 73 → 72 (70), and European gas is ~29% of the block's CY+1 consensus earnings (Equinor ~half
+gas); an oil-only formula overstated 2028–30 energy earnings by 5–14%. World energy stays oil-only (its
+gas exposure is mostly Henry Hub and oil-linked LNG). Method change.
 
 Change note 2026-11-18.1 (user, 18 Nov 2026: forecast before solid proof, and use market-implied data
 for everything it is worth; same method as the oil, AI, HY and supply skills): new **Leading view**
@@ -123,6 +130,7 @@ makes them. ETFs (OBXD, URTH, NORW, IXC) are used only as data proxies for their
 | NIBOR path, Nordic GDP, HY spreads, HY expected return | **`docs/hy-market-bbb.md`** | — never an own path |
 | HY decision rule, market reference E / R, market stress loss R | **`docs/hy-market-bbb.md`** ("For other modules") | — never a fund document |
 | Brent path and mid-cycle | **`docs/oil-market-bbb.md`** | — never an own path |
+| TTF gas path and mid-cycle (Oslo gas part) | **`docs/oil-market-bbb.md`** ("European gas (TTF) path") | — never an own path; Yahoo `TTF=F` daily only for the CY average |
 | US 10-year, US HY OAS (yield-gap and credit context) | **FRED** `DGS10`, `BAMLH0A0HYM2` | — |
 | Norway 10-year (yield gap), zero-coupon curve | **Norges Bank API** `GOVT_GENERIC_RATES/B.10Y.GBON` (daily), `GOVT_ZEROCOUPON/B.<tenor>` | FRED `IRLTLT01NOM156N` (OECD monthly, lagged) |
 | I-44, TWI, USD/NOK, EUR/NOK history (daily fixings, month-end series from 1995; monthly averages from 1990) | **Norges Bank API** `EXR` (see the iaf-valuation skill, Norges Bank paragraph) | Yahoo (cross rates only; Yahoo has no I-44) |
@@ -215,11 +223,21 @@ or MSCI Norway; GICS-like sectors from the ETF look-through):
 
 - **Earnings base = consensus CY+1 (now 2027) index EPS = 100.** Block shares are the shares of
   CY+1 consensus earnings, not of market cap.
-- **Energy block:** `EPS_E,t / EPS_E,cons = (Brent_t − c) / (B_cons − c) × (USDNOK_t / USDNOK_0)`.
-  - c = cash-cost-like break-even, **$30/bbl** `[A]` (elasticity ≈ 1.5 at $90). Gas prices,
-    tanker and oil-service lags are not modelled separately; say so.
-  - **B_cons** = the Brent level the consensus implies: from the largest producer's consensus EPS
-    change between CY and CY+1 against the CY Brent average (same c). State it.
+- **Energy block (oil and gas, since 28 Nov 2026):**
+  `EPS_E,t / EPS_E,cons = [(1 − g)·(Brent_t − c) / (B_cons − c) + g·(TTF_t − c_g) / (G_cons − c_g)] × (USDNOK_t / USDNOK_0)`.
+  - c = cash-cost-like break-even, **$30/boe** for both `[A]`: $30/bbl for oil (elasticity ≈ 1.5 at
+    $90) and c_g ≈ €16/MWh for gas (the same $30/boe at 1.7 MWh/boe and spot EUR/USD). Tanker and
+    oil-service lags are not modelled separately (Subsea7, Frontline stay on the oil part); say so.
+  - **g** = European gas share of the block's CY+1 consensus earnings: per producer `[A]` (Equinor,
+    Aker BP, Vår), weighted on their CY+1 earnings in the block. State the per-name shares and test
+    g ± 0.08 and c_g €10 / €20.
+  - **B_cons and G_cons** = the Brent and TTF levels the consensus implies: solve the CY → CY+1
+    consensus EPS change of a near-pure oil producer (Aker BP) and the largest producer (Equinor)
+    jointly, each with its gas share of CY earnings, against the CY Brent and TTF averages. Check
+    on a third producer (Vår). State both.
+  - Scenario mapping: equity Bear uses the oil and gas Bear paths (the same Iran–USA deal catalyst
+    in the oil baseline); Base and Bull use the Base paths; the oil side case uses both Bulls.
+  - World energy stays on the oil part only (Henry Hub and oil-linked LNG exposure); say so.
   - Cash: payout per block (below) and cash conversion 0.80, as in Step C and as World energy.
     (The cash conversion is not the break-even c above.)
 - **F block:** relative to consensus, from the NIBOR path (net interest margin) and the HY default
@@ -249,7 +267,7 @@ or MSCI Norway; GICS-like sectors from the ETF look-through):
   - **AI layer blocks:** the other AI BBB basket names in the index, at index weights, on the
     layer paths of `docs/ai-market-bbb.md` (EPS, exit P/E, payout, cash conversion c; block P/E
     from today's prices and calendarised CY+1 EPS). AI earnings paths are set only there.
-  - **Energy:** the index's energy weight on the oil path (Oslo energy formula, Brent − 30), P/E
+  - **Energy:** the index's energy weight on the oil path (oil part of the Oslo energy formula, Brent − 30; no gas part), P/E
     from IXC; payout and cash conversion as Oslo energy (0.76 and 0.80; Step C).
   - **Rest** (≈ 70% of earnings): its own explicit EPS path per scenario `[A]`: Base = Year-1
     haircut on consensus (state it, now 3%), then trend nominal growth (now 5.5%); Bear and Bull
@@ -553,7 +571,7 @@ paths), and is it visible? Are the catalysts still right? Has a signpost been cr
 - Upstream Brent, NIBOR, GDP and HY figures copied from the current documents, not re-forecast.
 - Every fetched value has source, as-of date, unit and currency; inverted ETF ratios and USD-EPS /
   NOK-price mismatches handled; raw values in the appendix.
-- Earnings base is CY+1 consensus; block shares are earnings shares; B_cons stated.
+- Earnings base is CY+1 consensus; block shares are earnings shares; B_cons, G_cons and the gas share g stated.
 - World EPS path is the sum of its blocks (Step B); the rest path is explicit and its growth
   stated; AI paths read from `docs/ai-market-bbb.md`, not set here.
 - One retained-cash and payout rule for both indices (Step C); energy has the same payout and cash
