@@ -39,7 +39,7 @@ Kept by the `update-chain` skill; checked by
 | id | file | skill | type | as of | last change | affects | stale after | rev used | note |
 |---|---|---|---|---|---|---|---|---|---|
 | oil | docs/oil-market-bbb.md | oil-market-bbb | market | 2026-11-28 | 2026-11-28 | shipping, var | 2026-12-28 | 2026-11-26.1 | 18 Nov futures update (skill 2026-11-18.2: futures default + options odds): Base Brent 2027 84 → 80, 2028 77 → 73, crack 2027 70 → 64, jet 60 → 54; options: late-2027 Bear (65) ~37%, Bull (118) ~7%; 2029, mid-cycle, Bear, Bull kept |
-| shipping | docs/oil-shipping-bbb.md | oil-shipping-bbb | market | 2026-11-18 | 2026-11-13 | none | 2026-12-04 | 2026-11-18.1 | 18 Nov leading-view note (skill 2026-11-18.1): kept; traded FFA and shares (−15 to −25%) override the assessed TC premium; LR1 watch (retest rule). 13 Nov update |
+| shipping | docs/oil-shipping-bbb.md | oil-shipping-bbb | market | 2026-11-28 | 2026-11-28 | capt | 2026-12-28 | 2026-11-18.1 | 18 Nov leading-view note (skill 2026-11-18.1): kept; traded FFA and shares (−15 to −25%) override the assessed TC premium; LR1 watch (retest rule). 13 Nov update |
 | rig | docs/rig-market-bbb.md | rig-market-bbb | market | 2026-11-12 | 2026-11-12 | none | 2026-12-12 | 2026-11-18.1 | 18 Nov leading-view note (skill 2026-11-18.1): kept; fixtures-as-forwards within the minimum; watch UDW 2028–29 and jackups (driller shares −20 to −34%). 12 Nov full update |
 | supply | docs/supply-market-bbb.md | supply-market-bbb | market | 2026-11-21 | 2026-11-18 | dof | 2026-12-12 | 2026-11-18.1 | 21 Nov small update (kept unchanged): Equinor AHTS term tender, no award by 21 Nov (turn call £52k holds; reversal by 31 Jan); Subsea7 Q3 utilisation 84%, book-to-bill 0.5, NS CSV watch call flat. 18 Nov leading-view update: NS AHTS spot Base 2027 £60k → £52k on the turn call; watch calls Brazil PSV, NS CSV, NS PSV |
 | hy | docs/hy-market-bbb.md | hy-market-bbb | market | 2026-11-18 | 2026-11-18 | ai, equity, global-index | 2026-12-05 | 2026-11-18.2 | 18 Nov (skill 2026-11-18.2): Base NIBOR = market path (NOK swaps, gov curve): 2028–29 4.39 / 3.86 → 4.78 / 4.58; NIBOR window 4.38 → 4.72; Base window return 7.2 → 7.5; excess and E / R 0.254 unchanged; credit watch calls lean Bear. Credit values of 5 Nov |
@@ -91,7 +91,7 @@ Kept by the `update-chain` skill; checked by
 
 | document | reads | input as of | link | reads what |
 |---|---|---|---|---|
-| shipping | oil | 2026-11-18 | main | Crude and product prices, volumes, disruptions |
+| shipping | oil | 2026-11-28 | main | Crude and product prices, volumes, disruptions |
 | rig | oil | 2026-11-18 | main | Brent path, long end, mid-cycle |
 | supply | oil | 2026-11-18 | main | Oil path (FID and tender logic) |
 | supply | rig | 2026-11-12 | main | Rig activity for OSV demand |
@@ -495,7 +495,11 @@ it to `open`.
 | 2027-06-30 | approx | UK 2027 Spending Review (date not set): funds or not the path to 3% / 3.5% of GDP | defense | open |
 | 2027-07-15 | approx | SED T-16 Phase 7 (CPOC, 30 months firm, $90k ex-mobilisation confirmed in Q3) starts (mid-July 2027; sed v3.0) | sed | open |
 | 2026-11-18 | yes | Hafnia Q3 deck: product-tanker orderbook by year (Shipping BBB MR2 orderbook-trigger retest). Outcome (deck p.21, Vortexa, read from chart): MR 6.4 / 5.1 / 5.4 / 0.8m dwt 2026–29 (~128 / 102 / 108 / 16 MR2), MR2 2028+ ~124 vs the baseline's ~165 `[A]` (different basis; retest with Frontline's count at the shipping run) | shipping | done |
-| 2026-11-27 | approx | Frontline Q3 report (late Nov; date not confirmed): orderbook count by segment, company TCE | shipping | watch |
+| 2026-11-27 | approx | Frontline Q3 report (late Nov; date not confirmed): orderbook count by segment, company TCE. **Outcome:** read 19/20 Nov: orderbook VLCC 332, Suezmax 215, Aframax/LR2 216; Suezmax 2028–29 Base cut (shipping 28 Nov) | shipping | done |
+| 2026-12-31 | approx | Q4 VLCC contracting count against the 3% orderbook trigger (27 confirmed = 2.9%; 3.4% with Hengli) (shipping 28 Nov) | shipping | watch |
+| 2026-12-31 | yes | Brazil 12% crude export levy resolution expires (EU-bound advantage ends; Intermodal) (shipping 28 Nov) | shipping | watch |
+| 2027-01-15 | approx | DHT Q4 business update: Q1-27 booked share as a check on VLCC Q1 400 (shipping 28 Nov) | shipping | watch |
+| 2027-02-27 | approx | Frontline Q4 release: Suezmax orderbook retest (215) (shipping 28 Nov) | shipping, capt | open |
 | 2026-11-18 | yes | Samsung Electronics Investor Forum 2026 (Singapore, Morgan Stanley conference), memory session: 2027 HBM and LTA pricing comments Outcome (weekly 21 Nov): no public readout found; press: 2027 HBM sold out at target prices (consistent with smsn v4); stays a [?] signpost in the smsn document | smsn, ai, kospi | done |
 | 2026-12-04 | approx | NVIDIA Q3 FY27 10-Q (not filed by 26 Nov per EDGAR; due ~4 Dec, 40 days after the 25 Oct quarter end): guarantee calls, capacity buy-backs exercised, new guarantees and equity commitments in Q3 (vendor-financing flow and funded-customer credit signposts; cascade inventory); also the impaired private stake ($1.8bn), $74bn uncommenced leases, $9.5bn power and systems support, Caprez (related party), buy-back obligations 36 → 32 (nvda v1.7); also read with it: Commerce added Megaspeed (Singapore Nvidia cloud partner at the centre of the Huang affair) and Alibaba's Apex Enterprise Solutions to the Entity List (Telegraph/FT 24 Nov `[E]`; daily news 24 Nov); and NVIDIA told partners to halt AI server shipments to Malaysia, Singapore, Thailand and Indonesia under the new Commerce rule (FT 26 Nov `[E]`, no company statement; daily news 26 Nov) | ai, nvda, skh, smsn | watch |
 | 2026-12-04 | approx | NVIDIA 10-Q run (user, 23 Nov; moved 26 Nov: 10-Q not yet filed): with the 10-Q update, add competition (custom silicon, AMD) to `docs/nvda-analysis.md` as a labelled sensitivity and a watch call in Step 6b, not in Base, from `docs/review-nvda-competition.md`: gross margin −5 / −10 pp from 2028 and share −10 pp (Base 6.6% / 3.6% / 5.1% at $167.01); state the double-count caveat against the customer-funding Base and the exit P/E 15 | nvda | open |

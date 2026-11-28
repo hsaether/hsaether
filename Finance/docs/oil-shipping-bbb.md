@@ -1,142 +1,134 @@
-# Oil Shipping BBB — 13 November 2026
+# Oil Shipping BBB — 28 November 2026
 
-**Status: Final** (update run 13 Nov) · **18 Nov leading-view note** (skill `oil-shipping-bbb` **2026-11-18.1**; no call met the rule; values kept) · as of **13 Nov 2026** (market data to 6–12 Nov; shares 18 Nov) · **stale after 4 Dec 2026**
+**Status: Final** (weekly update run, Sat 28 Nov; skill `oil-shipping-bbb` **2026-11-18.1**) · as of **28 Nov 2026** (market data 13–27 Nov; shares and BWET 27 Nov) · Oil Market BBB 28 Nov read · **stale after 28 Dec 2026**
 
 ## Interface (values other documents read)
 
-As of 13 Nov 2026. Spot TCE in $k/day, market segment average (modern eco, non-scrubber), period average; asset values in $m. Ranges in the sections below.
+As of 28 Nov 2026. Spot TCE in $k/day, market segment average (modern eco, non-scrubber), period average; asset values in $m. Ranges in the sections below. Bold = changed at this run.
 
 | Item | Stub Q4-26 (all scenarios) | 2027 Bear / Base / Bull | 2028 | 2029 | Mid-cycle | Values $m: now NB / 5-yr / 10-yr · 5-yr mid-cycle Bear / Base / Bull · NB mid-cycle Base |
 |---|---|---|---|---|---|---|
-| VLCC | **630** | 70 / 180 / 480 | 26 / 50 / 150 | 24 / 36 / 90 | 36 / 44 / 55 | 131.5 / 210 / 190 · 93 / 121 / 160 · 130 |
-| Suezmax | **400** | 50 / 115 / 300 | 27 / 44 / 108 | 25 / 30 / 70 | 27 / 33 / 41 | 90.5 / 130 / 115 · 64 / 84 / 112 · 90 |
-| Aframax | **210** | 36 / 65 / 160 | 29 / 38 / 72 | 25 / 35 / 55 | 24 / 30 / 37 | 78 / 90 / 77 · 54 / 75 / 100 · 77 |
-| LR2 | **170** | 36 / 65 / 160 | 29 / 38 / 72 | 25 / 35 / 55 | 24 / 30 / 37 | ~80 `[A]` / 90 / 77 · 52 / 73 / 98 · 79 |
+| VLCC | 630 | 70 / 180 / 480 | 26 / 50 / 150 | 24 / 36 / 90 | 36 / 44 / 55 | 131.7 / 213.3 / 190 · 93 / 121 / 160 · 130 |
+| Suezmax | 400 | 50 / 115 / 300 | 27 / **39** / **96** | 25 / **27** / **62** | 27 / 33 / 41 | 90.7 / 138.3 / 120 · 64 / 84 / 112 · 90 |
+| Aframax | **245** | 36 / 65 / 160 | 29 / 38 / 72 | 25 / 35 / 55 | 24 / 30 / 37 | 78 / 91.3 / 77 · 54 / 75 / 100 · 77 |
+| LR2 | **190** | 36 / 65 / 160 | 29 / 38 / 72 | 25 / 35 / 55 | 24 / 30 / 37 | ~80 `[A]` / 91.3 / 77 · 52 / 73 / 98 · 79 |
 | LR1 | 120 | 28 / 45 / 100 | 23 / 30 / 48 | 20 / 28 / 38 | 20 / 25 / 31 | 62.5 / 68 / 48 `[E]` · 42 / 59 / 80 · 61 |
-| MR | **62** | 22 / 37 / 58 | 19 / 25 / 33 | 17 / 22 / 27 | 17 / 21 / 26 | 52.5 / 53 / 43 · 32 / 46 / 64 · 51 |
+| MR | 62 | 22 / 37 / 58 | 19 / 25 / 33 | 17 / 22 / 27 | 17 / 21 / 26 | 52.5 / 53.7 / 43.7 · 32 / 46 / 64 · 51 |
 | Base Year-1 quarters 2027 (Q1 / Q2 / Q3 / Q4) | VLCC 400 / 160 / 90 / 70 · Suezmax 230 / 115 / 65 / 50 · Aframax and LR2 114 / 63 / 43 / 40 · LR1 69 / 44 / 33 / 34 · MR 48 / 36 / 31 / 33 | — | — | — | — | — |
-| Nov–Dec 2026 market level (open days from mid-Nov) `[A]` | VLCC ~450–520 · Suezmax ~240–250 · Aframax ~140 · LR2 ~125 · LR1 ~100–110 · MR ~56 | — | — | — | — | — |
-| Period market (6–11 Nov) | 1-yr TC: VLCC 210–270, Suezmax 155–170 (Amor 15-month 160–180), Aframax 86–100, LR1 67–68.5, MR 39.5–43 · 3-yr: VLCC 125, Suezmax 77.25, Aframax 53.25, LR1 39.5, MR 27.75 | — | — | — | — | — |
-| Anchors | Newbuild-parity TCE: VLCC 44, Suezmax 33, Aframax 29, LR2 30, LR1 25, MR 21 · opex floor 8–10.5 | — | — | — | — | — |
-| Signpost states | TD3C Q1-27 paper ~$417k (Base signpost < $0.7m met; Bear < $300k not) · VLCC 1-yr > $250k on 2 of 3 sources · USTR/China port fees suspended to 9/10 Jan 2027 · Bab el-Mandeb 6.9 tankers/d · sanctioned-VLCC approvals: none (applications ~50 ships, all types) · Q4 VLCC contracting 2.3% of fleet (trigger 3%) | — | — | — | — | — |
+| **December 2026 market level (open days) `[A]`** | VLCC ~530 · Suezmax ~280 · Aframax ~210 · LR2 ~170 · LR1 ~110 · MR ~46 | — | — | — | — | — |
+| Period market (20–25 Nov) | 1-yr TC: VLCC 180–250, Suezmax 116.5–140, Aframax 61.5–80, LR1 53.5–62, MR 34–39.5 · 3-yr (Intermodal): VLCC 107.5, Suezmax 77, Aframax 50, LR1 39.5, MR 27.25 | — | — | — | — | — |
+| Anchors | Newbuild-parity TCE: VLCC 44, Suezmax 33, Aframax 29, LR2 30, LR1 25, MR 21 · opex floor 8–10.5 · cash breakeven (Frontline, next 12 months): VLCC 24.1, Suezmax 25.2, Aframax/LR2 20.6 | — | — | — | — | — |
+| Signpost states | TD3C Q1-27 paper ~$789k (Bear < 300k no; Bull > 1m no) · VLCC 1-yr > $250k on 0 of 3 sources (Intermodal at 250) · Suezmax 1-yr 135 / 140 (cut signpost < 130 not crossed) · port fees suspended to 9/10 Jan 2027 · Bab el-Mandeb 8.3 tankers/d · sanctioned-VLCC approvals: none · Q4 VLCC contracting 2.9% of fleet (trigger 3%) · orderbook trigger fired (Suezmax +4.8 pp, VLCC +2.7 pp) | — | — | — | — | — |
 
-**Turn calls and market reads (18 Nov 2026; skill 2026-11-18.1, Leading view and market-first hierarchy; probabilities are our own estimates). No call met the rule: Base kept.**
+**Turn calls and market reads (28 Nov 2026; Leading view and market-first hierarchy; probabilities are our own estimates). One call met the rule: Suezmax 2028–29 lowered.**
 
 | Path | Call vs Base | Prob. | Families | Base moved? | Reversal / confirmation |
 |---|---|---|---|---|---|
-| VLCC 2027 (Base 180) | At the traded market | 60% | L2 traded: TD3C Q1-27 paper ~417 vs Base Q1 400 (13 Nov) · L2 assessed: 1-yr TC 99–128% of Base, the post-fall source (Fearnleys) at 99% · L5 −1 (Frontline −25%, DHT −22% from mid-October) | No (consistent) | TD3C Cal-27 paper or Q1 below $300k (Bear signpost) |
-| Suezmax, Aframax/LR2 2027 | Higher (assessed TC 118–136% of Base) | 40% | L2 assessed +1 (Fearnleys after the fall: Suezmax 118%, Aframax 130%) · L2 traded −1 (TD20 Q1 thin at ~84; spot down 30–50%) · L5 −1 (Teekay Tankers −21%, International Seaways −22%) | No: the traded market and the equities contradict the assessments (hierarchy) | Two updated TC sources ≥ 120% of Base with the FFA Q1 rising |
-| LR1 2027 (Base 45) | Higher (~52) | 55% | L2 assessed +1 (1-yr 67 / 68.5, 133–136% of Base, two sources) · L2 traded +1 (TC5 Q4 paper 184.75; TC5 spot ~$212–227k) · L5 −1 (product tanker shares −15 to −25%) | No (watch: the retest rule — 1-yr ≥ 65 on two sources and TC5 > $150k into December — stays the trigger) | December TC5 and 1-yr TC |
-| MR, product tankers | Flat | 55% | L6 (Oil BBB 18 Nov: 2027 diesel crack 70 → 64 to the strip; product flows unchanged) · L5 −1 | No | — |
+| VLCC 2027 (Base 180; Q1 400) | At the traded market | 60% | L2 traded: TD3C Q1 paper ~$789k (BWET, 160–185 lots a month) ≈ 395–430 for the segment at the Xclusiv ratio (≈ 245 at TD34/TD3C 0.31) · L2 assessed (half weight, see scorecard): 1-yr 82–115% of Base over 12 months · L5 +½ (FRO +7%, DHT +5% vs S&P −0.4% since 18 Nov) | No (consistent) | TD3C Q1 paper < $0.5m (cut Q1 to ~300) or > $1m (Bull signpost) |
+| VLCC 2028–29 (Base 50 / 36) | Lower | 45% | L2 assessed: Intermodal 3-yr 125 → 107.5, forward 2028–29 at 0.82 × Base (one source) · L3: Q4 orders 27 (at the 3% trigger), +0.3 pp on 2029 growth · against L4: S&P at records (*Bangladesh Prosperity*, 2016, $210m) | No (watch) | Q4 contracting > 3% confirmed and a second 3-yr source ≤ 110 |
+| Suezmax 2027 (Base 115; Q1 230) | At Base | 55% | L2 assessed: 1-yr 87–104% of Base (three sources, all updated after the spot rise) · L2 traded (thin, 70 lots): TD20 Q1 ~$103–129k ≈ 140–195 for the segment, below Base Q1. The paper misses the war-risk routes (MEG–Med ~$619k, Black Sea ~$320k) that lift the segment average · L5 +½ (TNK +3%, INSW +5%) | No | Intermodal and Fearnleys 1-yr < 130 (cut 2027 to ~100) |
+| **Suezmax 2028–29 (Base 44 / 30)** | **Lower: 39 / 27** | 60% | L3: Frontline orderbook 215 (182 in Aug; schedule 178): 2028 compliant growth +8.6% → +11.6% (Compass 2028 deliveries 78) · L4: options declared at $93–98m (Teekay, Arcadia); Frontline's 3-yr fixture at $80k prices 87% of Base over its window · against: Intermodal 3-yr 77 (sticky; forward 1.41 × new Base) | **Yes** (−11% / −10%) | 2028 slippage > 15 ships, or Suezmax exits > 20 a year |
+| Aframax/LR2 2027 (Base 65) | At Base | 55% | L2 assessed: 1-yr 78–101% of Base (was 118–136%) · the USG spike is fading (TD25 −18% in week 48) · no Q1 paper `[?]` | No | — |
+| LR1 2027 (Base 45) | Higher (~50) | 45% | L2 assessed (half): 104–121% · L2 traded: TC5 Q4 FFA $210k (+14% since 5 Nov) · L6 −1 (cracks) | No (watch) | 1-yr ≥ 65 on two sources in December |
+| Products 2027–28 | Lower | 40% | L6 −1: diesel crack Base 2027 64 → 58, 2028 48 → 41; margins squeeze freight (Gibson 20 Nov) · L2 assessed MR 89–104% (no confirmation) | No (watch) | MR 1-yr < 34 on two sources |
 
-- **Market-first reading:** the traded freight market and the tanker shares have fallen with spot since mid-October, while the assessed period rates held. Under the hierarchy the traded market leads, so the assessed premium does not lift Base. VLCC Base sits at the traded paper.
-- **Data gap:** no FFA or broker report after 13 Nov was readable on 18 Nov (BWET holdings page empty; Fearnleys week 47 not online). The next run reads them first.
-- **Scorecard:** four calls opened 18 Nov; none closed.
+- **Market-first reading:** since 13 Nov the two market reads swapped places. The traded VLCC paper rose with the Gulf spot (TD3C Q1 +89%), while the assessed 1-yr TC fell on all three sources (−7% to −29%). Both now sit at or around Base for 2027 in the crude segments.
+- **Scorecard (18 Nov calls):** VLCC at the market — open (the paper moved to Base). Suezmax and Aframax higher — **miss** (the assessed premium is gone: 78–104% of Base). LR1 higher — **miss** (retest rule failed: 1-yr 62 / 53.5). MR flat — open. Hit rate 0/2 closed. **L2 assessed has two misses: its weight is halved in this run's calls.** No watch call moved Base, so no Base error.
 
-- Bold = stub changed at this run. "Now" asset values re-marked to Xclusiv 9 Nov (+0–6%). 2027–2029, Year-1 quarters, mid-cycle TCE and mid-cycle values are unchanged.
 - LR2 = Aframax from 2027 `[A]`. Product rows use labelled Baltic route proxies (see Metadata).
 
 ## Metadata
 
-- **Analysis date:** Fri 13 Nov 2026. Previous baseline 24 Oct 2026 (20 days). Window: stub Q4-26 + 2027–2029 (no roll).
-- **Why this run:** the USTR/China port-fee deadline (9–10 Nov) passed; open watch item CAPT *Amor* 15-month TC (6 Nov). During the run the skill's own **Year-1 FFA trigger fired** (TD3C Q1-27 paper −52%, TD20 Q1-27 −28%); it is tested in the Market check.
-- **Oil Market BBB used:** baseline **11 Nov 2026, Final** (Interface and "For downstream skills" read). Base Brent 2027 84; disruption status unchanged (contested, no deal). It flags nothing for shipping. Not stale (stale after 30 Nov).
+- **Analysis date:** Sat 28 Nov 2026. Previous baseline 13 Nov 2026 (15 days; 18 Nov leading-view note). Window: stub Q4-26 + 2027–2029 (no roll).
+- **Why this run:** weekly market-baseline run (user, 27 Nov). Oil Market BBB changed on 28 Nov and flags shipping (diesel crack paths, Russian volumes). During the run four triggers fired and were tested: Year-1 FFA (TD3C Q1 +89%, TD20 Q1 +23%), 1-yr TC (Intermodal Suezmax −21%, Aframax −20%), orderbook (Suezmax +4.8 pp, VLCC +2.7 pp) and the oil baseline.
+- **Oil Market BBB used:** baseline **28 Nov 2026, Final, pre-OPEC+** (Interface, readers note and latest change log; drivers for Russian refining and flows). Brent Base 80 / 73 / 72, mid-cycle 70; diesel crack 58 / 41 / 33. OPEC+ meets 29 Nov, after this run; an oil note follows on 30 Nov only if 2027 supply moves > 0.5 mb/d.
 - **Latest inputs:**
-  - BWET holdings (13 Nov; prices ~12 Nov).
-  - Fearnleys week 46 (11 Nov).
-  - Compass 9 Nov.
-  - Xclusiv 9 Nov (data to 6 Nov), 2 Nov and 26 Oct.
-  - Intermodal weeks 44 and 45 (data to 30 Oct and 6 Nov).
-  - Baltic tanker roundup week 45 (6 Nov).
-  - Gibson weekly 6 Nov (spot and Q4 FFA to 5 Nov).
-  - IMF PortWatch to 8 Nov.
-- **Not available at writing:** Gibson 13 Nov, Baltic week 46 and Xclusiv 16 Nov. The ~11 Nov segment levels are therefore estimated from Fearnleys route WS and the Baltic 6 Nov TCEs `[A]`.
-- **Oldest inputs:** McQuilling orderbook by segment (Feb; shape only, stale); Allied fleet counts (Jul); Frontline orderbook in vessels (11 Aug; stale for a count).
-- **Series (skill Benchmarks), unchanged:**
-  - Spot TCE = Xclusiv "average T/CE" for VLCC, Suezmax and Aframax. The Xclusiv VLCC average is the simple mean of its MEG–China, WAF–China and USG–China routes (checked 30 Oct and 6 Nov).
+  - BWET holdings (page dated 30 Nov; prices ~27 Nov).
+  - Baltic tanker roundups weeks 46–48 (13, 20, 27 Nov).
+  - Gibson weekly 13, 20 and 27 Nov (data 12, 19, 26 Nov).
+  - Fearnleys week 48 (25 Nov).
+  - Compass 16 and 23 Nov.
+  - Xclusiv 16 and 23 Nov (data to 13 and 20 Nov).
+  - Intermodal weeks 46 and 47 (data to 13 and 20 Nov).
+  - Frontline Q3 release (19 Nov; SEC 6-K 20 Nov).
+  - Hafnia Q3 (18 Nov, via press).
+  - IMF PortWatch to 22 Nov.
+  - Yahoo share prices 27 Nov.
+- **Not available at writing:** Xclusiv 30 Nov and Intermodal week 48 (due 30 Nov / 1 Dec). The 27 Nov segment levels are estimated from the Baltic week-48 route moves `[A]`.
+- **Oldest inputs:** McQuilling orderbook by segment (Feb; shape only); Allied fleet counts (Jul); Xclusiv dwt orderbook ratios (12 Oct).
+- **Series (skill Benchmarks), as before:**
+  - Spot TCE = Xclusiv "average T/CE" for VLCC, Suezmax and Aframax. The Xclusiv VLCC average is the simple mean of its MEG–China, WAF–China and USG–China routes (checked 20 Nov: (1,088.9 + 282.1 + 258.4) ÷ 3 = 543.2).
   - Products use labelled proxies: LR2 = ~60% dirty at the Aframax mark + ~40% clean (TC1/TC15); LR1 = TC5 × ~0.6; MR = Atlantic/Pacific baskets and TC7/TC18 paper.
   - Period rates: Intermodal (primary; table rebuilt row by row), Fearnleys and Compass (cross-checks). Asset values: Xclusiv.
-- **Stub method:** October segment average (weekly Xclusiv points 2–30 Oct) + November and December scaled by the paper's own path (BWET monthly contracts, Gibson Q4 FFA). The route-ratio method is a cross-check only.
+- **Stub method:** October segment average (weekly Xclusiv points) + November from the weekly points + December scaled by the paper's own path (BWET monthly contracts, Gibson Q4 FFA). The route-ratio method is a cross-check only.
 - Tags: `[F]` fact · `[E]` external forecast or secondary · `[A]` own assumption · `[?]` unknown.
 
 ## Conclusion
 
-- **Oil Shipping BBB: stub re-marked; all paths kept.**
-  - Stub Q4-26: VLCC 630, Suezmax 400, Aframax 210, LR2 170 and MR 62 move; LR1 120 is kept.
-  - Unchanged: 2027–2029 in every scenario, the Year-1 quarters, mid-cycle TCE and mid-cycle values.
-  - "Now" asset values re-marked to Xclusiv 9 Nov (+0–6%).
-- **USTR/China port fees: status quo, no shipping effect.**
-  - USTR suspended its Section 301 port fees and crane duties for two more months (to 23:59 ET on 9 Jan 2027). China extended its suspension of special port fees on US-linked ships, its shipping probe and the Hanwha countermeasures to 10 Jan 2027.
-  - No fleet split, routing change or TCE effect. Base never assumed fees. The Bull supply leg "fees return and split the fleet" moves to 10 Jan 2027.
-- **The crude market corrected hard after the midterms.**
-  - Segment averages, 30 Oct → 6 Nov: VLCC 829 → 731, Suezmax 570 → 340 (−40%), Aframax 303 → 176 (−42%) (Xclusiv; the Baltic confirms).
-  - The fall continued to ~11 Nov. TD34 fell to WS411 (≈ $430k) and Fearnleys puts Gulf of Oman VLCC returns at $350–400k.
-  - Brokers point to supply length: ballasters, relets, failed fixtures and Suezmax substitution in the Atlantic. Gibson: December paper −27% in the week after the 3 Nov midterms.
-- **The Year-1 FFA trigger fired; tested, Base 2027 kept.**
-  - The Q1-27 paper fell: TD3C ~$861k → ~$417k (−52%; 120–125 lots a month), TD20 ~$117k → ~$84k (−28%; 45 lots, thin).
-  - The 1-yr TC barely moved on the primary series (Intermodal VLCC −10%, Suezmax −6%, Aframax +1%, MR −4%, LR1 +12%). It sits at **99–136% of Base** over the same 12 months in every segment.
-  - The skill names the period market the main control on the paths, and it does not confirm the paper. The paper and the period market point in opposite directions, so no path moves.
-  - **VLCC Q1-27 (Base 400)** sits 7–80% above the Q1 paper-equivalent (~$220–375k). The range depends on whether the Gulf premium in TD3C persists. **Retest rule:** if the TD3C Q1 paper stays below ~$0.5m and two of three VLCC 1-yr sources fall below $200k by the next run, cut Q1 to ~300 and Base 2027 to ~155 (−14%).
-  - **No Base path moved, so none moved by more than the recalibration trigger.**
-- **Amor** (CAPT; 2026 dual-fuel Suezmax; 15 months from November at ~$160–180k gross) prices at **120–136% of Base** over the months it runs. It supports Base Suezmax 2027 (115) against the thin TD20 paper.
-- **Base, crude tankers:** the crisis structure lasts through H1-27 and unwinds in H2-27. The delivery wave (~290 VLCCs in 2027–29) then sets 2028–29, with 2029 the trough. **VLCC 180 → 50 → 36** (mid-cycle 44); **Suezmax 115 → 44 → 30** (mid-cycle 33).
-- **Base, product tankers:** rates rest on tonnage (clean LR2 participation low); Gulf product loadings recover (~3 mb/d in October, Vortexa via oil BBB). The 2028–29 delivery peak and LR2s returning to clean trade bring rates to near parity. **LR2 65 → 38 → 35; LR1 45 → 30 → 28; MR 37 → 25 → 22.** LR1 is flagged upward: its period market sits at 133–136% of Base.
-- **Main Bear catalyst (closer, not triggered):**
-  - An Iran–USA deal plus recession. Strikes have been on hold since 9 Nov; the Democrats won both chambers on 3 Nov (new Congress 3 Jan); Iran denies talks.
-  - Supply leg: Trafigura, Vitol, Mercuria and ADNOC have applied for US licences on ~50 sanctioned ships (none granted).
-- **Main Bull catalyst (further away, tail live):**
-  - US strikes before 3 Jan with retaliation against Gulf export infrastructure, or suspension of the Gulf of Oman STS hub. Attacks continue (37 ships in October; a tanker hit on 10 Nov), and the Houthis struck Riyadh on 8 Nov.
-  - Port fees return on 10 Jan 2027.
+- **Oil Shipping BBB changed: Suezmax 2028–29 lowered on the orderbook; Aframax and LR2 stub up; 2027 and mid-cycle kept.**
+  - **Suezmax Base 2028 44 → 39, 2029 30 → 27** (Bull 108 → 96, 70 → 62; Bear kept at the cash-breakeven floor). Frontline's count rose to **215 on order** (182 on 11 Aug; our schedule had 178). Rebased on Compass by year, 2028 compliant fleet growth rises from +8.6% to +11.6%. The orderbook trigger fired (+4.8 pp of fleet) and the move clears the minimum change (−11% / −10%).
+  - **Stub Aframax 210 → 245 and LR2 170 → 190:** an Atlantic spike before Thanksgiving (Xclusiv Aframax average 142.6 → 220.1 in the week to 20 Nov; Baltic TD25, TD26 and TD9 roughly doubled). VLCC 630, Suezmax 400, LR1 120 and MR 62 are kept: their re-estimates are within 5%.
+  - Kept: 2027 in every scenario, the Year-1 quarters, VLCC, Aframax/LR2 and product 2028–29, mid-cycle TCE and mid-cycle values. "Now" values re-marked to Xclusiv 23 Nov (+0–6%).
+- **The Year-1 FFA trigger fired upward; tested, 2027 kept.**
+  - TD3C Q1-27 paper ~$417k → **~$789k** (+89%; Jan / Feb / Mar 929 / 757 / 680). At the Xclusiv segment ratio (0.50) that is ~$395–430k for the segment: **Base Q1 400 sits at the paper.** The 13 Nov VLCC retest rule (cut Q1 to ~300) is closed unmet.
+  - TD20 Q1 ~$84k → ~$103k (+23%; 70 lots, still thin) ≈ 140–195 for the segment, below Base Q1 230. The period market (87–104% of Base) and the war-risk routes the paper does not cover keep Suezmax 2027 at 115.
+- **The 1-yr TC trigger fired downward (Suezmax, Aframax); tested, 2027 kept.** The 1-yr TC fell on all three sources (VLCC 180–250, Suezmax 116.5–140, Aframax 61.5–80). Over the 12 months from December it now sits at **78–115% of Base** in the crude segments (was 99–136%). The fall removes the premium that pointed above Base; it does not point below it.
+- **Oil input (28 Nov):** Brent kept; the diesel crack strip fell 26% in a month (Base 2027 64 → 58). Lower refining margins leave less room for freight, a downward pull on product rates (watch call, one family). Russian runs halved: more crude, fewer products for export, mildly positive for MR/LR ton-miles. Product paths kept.
+- **Base, crude tankers:** the crisis structure lasts through H1-27 and unwinds in H2-27. The delivery wave (~290 VLCCs and ~183 Suezmaxes in 2027–29) then sets 2028–29, with 2029 the trough. **VLCC 180 → 50 → 36** (mid-cycle 44); **Suezmax 115 → 39 → 27** (mid-cycle 33).
+- **Base, product tankers:** rates rest on tonnage. Only ~12% of the Aframax/LR2 fleet trades clean, near a record low (Gibson 20 Nov). Gulf clean rates hold on war risk, while rates outside the Gulf fell. The 2028–29 delivery peak and LR2s returning to clean trade bring rates to near parity. **LR2 65 → 38 → 35; LR1 45 → 30 → 28; MR 37 → 25 → 22.**
+- **Main Bear catalyst (no closer):**
+  - An Iran–USA deal plus recession. There is no deal, and Iran wants the US blockade lifted first.
+  - Supply leg: OFAC may target 50–80 sanctioned-tanker deals case by case (S&P, 10 Nov); none granted.
+- **Main Bull catalyst (closer, not triggered):**
+  - Trump is inclined to resume strikes after New Year without a deal (22 Nov). Two tankers were hit near Hormuz, a projectile exploded near a tanker west of Dubai (26 Nov) and the Jazan refinery was briefly disrupted. Fujairah STS and fixing continue.
+  - Port fees can return on 10 Jan 2027.
 
 ## Stub Q4-26
 
-Identical in all scenarios: October actual (Xclusiv weekly points) + November–December scaled by the paper. Weights 31 / 30 / 31 days.
+Identical in all scenarios: October actual (Xclusiv weekly points) + November from the weekly points + December scaled by the paper. Weights 31 / 30 / 31 days. **Forecast vs actual (13 Nov estimate → now):** VLCC November ~595 → ~607, December ~447 → ~535; Suezmax ~295 → ~305 and ~250 → ~280; Aframax ~165 → ~200 and ~140 → ~210.
 
-- **VLCC 630** (range 590–690):
-  - **October 839:** 786.2 / 936.6 / 883.4 / 761.4 / 829.4 (2–30 Oct) `[F]`.
-  - **November ~595:**
-    - 31 Oct–6 Nov ~780 (829 → 731.5 `[F]`); 7–13 Nov ~620; rest ~520.
-    - ~11 Nov segment ≈ 565 `[A]`: MEG–China ~1.07m, WAF–China ~350k and USG–China ~275k (Fearnleys WS 11 Nov, Baltic TD22 $41.67m on 10 Nov, scaled to the Xclusiv route basis).
-    - Rest of November = 0.92 × the current segment: the BWET TD3C November contract ($204.1/t ≈ $1.09m) less the ~$1.22m fixed so far, against TD3C now ~$1.07m.
-  - **December ~447:** BWET TD3C December $161.7/t ≈ $0.86m, i.e. 0.79 × TD3C now.
-  - **Q4 = 627 → 630.** The move is −10%, at the minimum change. The direction is confirmed: Fearnleys on 11 Nov reports "another downward rate correction".
+- **VLCC 630 kept** (re-estimate 660, +5%, below the minimum change; range 620–690):
+  - **October 839** `[F]` (2–30 Oct weekly points).
+  - **November ~607:**
+    - Weekly points 6 / 13 / 20 Nov: 731.5 / 521.9 / 543.2 `[F]`; 27 Nov ~558 `[A]` (Xclusiv routes moved by the Baltic week-48 changes: TD3C +1.9%, TD15 +2.6%, TD22 +6.8%).
+    - Day-weighted: 1–6 Nov ~780, 7–13 ~610, 14–20 ~533, 21–27 ~551, 28–30 ~558.
+  - **December ~535:** BWET TD3C December $197.05/t ≈ $1,054k, i.e. 0.94 × TD3C now. Applied to the MEG–China leg (~1,110 → ~1,043); the WAF and USG legs held at ~289 / ~276 `[A]` (no paper).
+  - **Q4 = 661.**
   - **Cross-checks:**
-    - BWET Q4 TD3C ≈ $1.11m × segment/TD3C 0.52–0.57 = 575–630.
-    - Gibson Q4 FFA ($1,177k, 5 Nov) × 0.57 = 671.
-- **Suezmax 400** (range 370–460):
-  - **October 646:** 619.9 / 699.9 / 700.1 / 638.4 / 570.1 `[F]`.
-  - **November ~295:** 6 Nov 339.8 `[F]`; ~11 Nov ~240 `[A]` (TD20 WS430 → WS300, TD6 below WS450, MEG "pile up").
-  - **December ~250:** BWET TD20 Nov / Dec $65.5 / $60.3 per t ≈ $181k / $161k, about flat to TD20 spot (~$150–157k).
-  - **Q4 = 398 → 400.**
-  - **Cross-check:** TD20 Q4 paper ($283k BWET; $297k Gibson) × segment/TD20 1.37–1.64 = 388–487. The stub sits at the low end because the Atlantic led the fall.
-- **Aframax 210** (range 190–260):
-  - **October 326:** 276.9 / 384.7 / 328.3 / 336.1 / 303.1 `[F]`.
-  - **November ~165:** 6 Nov 175.5 `[F]`; ~11 Nov ~143 `[A]` (Fearnleys UK/Cont WS250, Euromed WS270, Caribs/USG WS285; Kuwait–Singapore and Asia firmer).
-  - **December ~140:** the TD25 Q4 paper ($155.25k, Gibson 5 Nov) implies Nov–Dec ≈ 0.95 × TD25 spot.
-  - **Q4 = 211 → 210.**
-  - **Cross-check:** TD25 Q4 × segment/TD25 1.65–2.1 = 257–328. Not used: TD25 has diverged from its segment.
-- **LR2 170** `[A]` (range 150–195):
-  - Dirty ~60% × 210 = 126.
-  - Clean ~40% = 44.6: the 24 Oct clean component scaled by the Q4 TC1/TC15 average (−11%). Baltic 6 Nov: TC1 $292k, TC20 $297k, TC15 $79k.
-  - Total 170.6 → 170.
-- **LR1 kept at 120:** TC5 Q4 FFA $184.75k (Gibson 5 Nov) × ~0.6 = 111 (−7.6%, below the minimum change). Spot is still firm: TC5 $212k (Baltic) / $227k (Gibson); TC8 $224k.
-- **MR 62** (range 55–70):
-  - October ~73.5 (Atlantic basket ~68, Pacific basket ~79).
-  - Nov–Dec ~56: TC7 Q4 FFA $70.0k and TC18 $51.0k (Gibson 5 Nov), net of their October averages.
-  - Q4 ≈ 62 (+13%). The 6 Nov Atlantic basket was $72.0k (Baltic) and Pacific $85.5k (Xclusiv).
-- **Confidence:** medium for VLCC and Suezmax (the ~11 Nov level is estimated); low for Aframax and products.
+    - Gibson Q4 FFA $1,224.5k (26 Nov) × segment/TD3C 0.50 = 612.
+    - Frontline Q4 VLCC spot booked $562.6k on 68% of days (19 Nov, discharge-to-discharge; full quarter expected lower on ballast days).
+- **Suezmax 400 kept** (re-estimate 410, +3%; range 380–440):
+  - **October 646** `[F]`.
+  - **November ~305:** 6 / 13 / 20 Nov 339.8 / 227.2 / 251.1 `[F]`; 27 Nov ~291 `[A]` (Baltic Suezmax routes +16% on average in week 48: TD20 +19%, TD27 +26%, TD33 +10%, TD6 +9%).
+  - **December ~280:** BWET TD20 December $64.77/t ≈ TD20 spot in $/t (WS380). Fearnleys (25 Nov) calls it a "market peak" and expects charterer restraint, so the segment is held just below the latest level `[A]`.
+  - **Q4 = 411.**
+- **Aframax 245** (from 210; range 235–260):
+  - **October 326** `[F]`.
+  - **November ~200:** 6 / 13 / 20 Nov 175.5 / 142.6 / 220.1 `[F]` (+54% in a week: confirmed by Baltic week 47, where TD25, TD26 and TD9 roughly doubled, and by Gibson TD25 76 → 192). 27 Nov ~220 `[A]`: North Sea and Med up (TD7 +11%, TD19 +4% on the Friday basis), USG down (TD25 −19%, TD9 −9%, TD26 −4%), Asia ~$100k (Gibson).
+  - **December ~210** `[A]` (range 180–250): the TD25 Q4 FFA rose to $181.5k (26 Nov) from $155.25k (5 Nov), which puts December near or above TD25 spot. Fearnleys and Gibson see USG deflating and the North Sea and Med firm.
+  - **Q4 = 246 → 245** (+17%; it clears the minimum change).
+- **LR2 190** `[A]` (from 170; range 175–205):
+  - Dirty ~60% × 245 = 147.
+  - Clean ~40% = 44.6: the TC1/TC15 average is flat since 13 Nov (TC1 $298k → $309k, TC15 $63k → $61k; Baltic).
+  - Total 191.6 → 190. With Gibson's ~12% of the Aframax/LR2 fleet trading clean, a 70/30 split would give ~205: the sensitivity is noted, the method is kept.
+- **LR1 kept at 120:** TC5 Q4 FFA $210k (Gibson 26 Nov) × ~0.6 = 126 (+5%). Spot TC5 $207k (Baltic) / $221k (Gibson); TC8 $222k. Hafnia booked its Q4 LR1 days at $97.8k on 64% of days (13 Nov), a lagging cross-check below the stub.
+- **MR kept at 62** (re-estimate 61):
+  - October ~73.5 (Atlantic ~68, Pacific ~79).
+  - November ~63: Atlantic basket 72.8 / 60.6 / 36.4 (6 / 13 / 20 Nov, Xclusiv) and 52.3 (27 Nov, Baltic); Pacific 85.5 / 83.7 / 56.2, then ~47 `[A]` (TC7 −23% in week 48).
+  - December ~46 `[A]`: TC7 Q4 FFA $60.25k implies December ~$50k; TC18 Q4 $50.25k implies ~$32k (both net of their October and November averages).
+- **Confidence:** medium for VLCC and Suezmax (27 Nov estimated; December on paper); low for Aframax (volatile Atlantic) and products.
 
 ## Scenario definitions
 
 | Scenario | Weight (convention) | Oil BBB scenario used | Catalyst(s) | Mechanism | Earliest | Signposts |
 |---|---|---|---|---|---|---|
-| **Bear** | 25% | Oil Bear, **demand variant** (Iran–USA deal + recession) | **Demand:** a deal lifts the blockade; shuttles, STS and Cape routing end; the Red Sea reopens; recession cuts cargoes. **Supply:** deliveries on time; Iranian shadow VLCCs return; attacked ships come back from repair; a wide US licence programme returns sanctioned VLCCs to compliant trade even without a deal | Ton-days fall faster than volumes recover. The delivery wave meets slack demand; rates below newbuild parity in 2028–29 | Q1 2027 (licences: any time) | Ceasefire > 60 days · STS/shuttle share < 2% of the VLCC fleet · STS time < 7 days · Bab el-Mandeb tankers > 18/d · VLCC 1-yr TC < $90k · TD3C Q1-27 FFA < $300k/d · PMIs < 48 · **> 30 sanctioned VLCCs approved for mainstream trade** |
-| **Base** | 50% | Oil Base (armed normalisation; no deal; Gulf and Gulf of Oman contested) | ME oil reaches market via East–West/Yanbu and escorted shuttles with STS; episodic attacks; no deal. ME output outside Iran back to pre-war by mid-2027 (EIA via oil BBB); Gulf products repaired through 2027; ~1 bn bbl restocking. US licences for sanctioned tankers stay small (< 30 VLCCs) | Shuttle and STS inefficiency (+6% VLCCs per mb/d on MEG–Far East; ~10-day STS) and attack downtime last through H1-27 and ease in H2-27. US→Asia long-haul capped by freight and a narrower Brent–WTI. Restocking (~3–4% of the VLCC fleet a year) partly absorbs ~290 VLCC deliveries in 2027–29 | Ongoing | VLCC 1-yr TC below $150k by Q2-27 · TD3C Q1-27 FFA below $0.7m by end-Dec (met) · STS time back to 5–7 days · Bab el-Mandeb tankers 8–15/d · VLCC exits ≥ 10 in 2028 and ≥ 25 in 2029 · LR2 dirty share < 50% during 2027 · sanctioned VLCCs approved < 30 |
-| **Bull** | 25% | Oil Bull (US strikes before 3 Jan; retaliation against Saudi/Gulf export infrastructure; escort/STS system fails) | **Demand:** the escort and shuttle system fails (Sohar/Fujairah STS hub suspended); Gulf barrels replaced by Atlantic long-haul; cargo splitting and STS persist. **Supply:** attacked tankers idle ~2 months each; yard slippage; **USTR/China port fees return on 10 Jan 2027** and split the fleet | Ton-days rise while volumes fall, as in Mar–Oct 2026. Inefficiency absorbs the delivery wave until 2028 | Nov 2026 (strikes); 10 Jan 2027 (fees) | Hormuz crude < 8 mb/d for two weeks · STS hub suspended · Saudi export facility hit with lasting loss · Bab el-Mandeb tankers < 5/d · VLCC 1-yr TC > $250k on all sources · TD3C Q1-27 FFA > $1m/d · port fees reinstated |
+| **Bear** | 25% | Oil Bear, **demand variant** (Iran–USA deal + recession) | **Demand:** a deal lifts the blockade; shuttles, STS and Cape routing end; the Red Sea reopens; recession cuts cargoes. **Supply:** deliveries on time; Iranian shadow VLCCs return; attacked ships come back from repair; a wide US licence programme returns sanctioned VLCCs to compliant trade even without a deal | Ton-days fall faster than volumes recover. The delivery wave meets slack demand; rates below newbuild parity in 2028–29, at cash breakeven | Q1 2027 (licences: any time) | Ceasefire > 60 days · STS/shuttle share < 2% of the VLCC fleet · STS time < 7 days · Bab el-Mandeb tankers > 18/d · VLCC 1-yr TC < $90k · TD3C Q1-27 FFA < $300k/d · PMIs < 48 · **> 30 sanctioned VLCCs approved for mainstream trade** |
+| **Base** | 50% | Oil Base (armed normalisation; no deal; Gulf and Gulf of Oman contested) | ME oil reaches market via East–West/Yanbu and escorted shuttles with STS; episodic attacks; no deal. ME output outside Iran near pre-war by mid-2027 (oil BBB); Gulf products repaired through 2027; ~1 bn bbl restocking. US licences for sanctioned tankers stay small (< 30 VLCCs) | Shuttle and STS inefficiency (+6% VLCCs per mb/d on MEG–Far East; ~10-day STS) and attack downtime last through H1-27 and ease in H2-27. Restocking (~3–4% of the VLCC fleet a year) partly absorbs ~290 VLCC and ~183 Suezmax deliveries in 2027–29 | Ongoing | VLCC 1-yr TC below $150k by Q2-27 · TD3C Q1-27 FFA $0.3–1m · STS time back to 5–7 days · Bab el-Mandeb tankers 8–15/d · VLCC exits ≥ 10 in 2028 and ≥ 25 in 2029 · LR2 dirty share < 50% during 2027 · sanctioned VLCCs approved < 30 |
+| **Bull** | 25% | Oil Bull (renewed strikes; retaliation against Saudi/Gulf export infrastructure; escort/STS system fails) | **Demand:** the escort and shuttle system fails (Sohar/Fujairah STS hub suspended); Gulf barrels replaced by Atlantic long-haul; cargo splitting and STS persist. **Supply:** attacked tankers idle ~2 months each; yard slippage; **USTR/China port fees return on 10 Jan 2027** and split the fleet | Ton-days rise while volumes fall, as in Mar–Oct 2026. Inefficiency absorbs the delivery wave until 2028 | Jan 2027 (strikes after New Year); 10 Jan 2027 (fees) | Hormuz crude < 8 mb/d for two weeks · STS hub suspended · Saudi export facility hit with lasting loss · Bab el-Mandeb tankers < 5/d · VLCC 1-yr TC > $250k on all sources · TD3C Q1-27 FFA > $1m/d · port fees reinstated |
 
 **Mapping note `[A]`:**
 - The **oil Bear supply variant** (OPEC+ market share with contango) is a crude-tanker Bull risk inside the oil Bear; it is not the shipping Bear.
-- **Oil Base (11 Nov)** has faster supply recovery outside Iran under the same no-deal mechanism. For tankers that means more cargoes with the bypass and STS inefficiency intact, which is what Base 2027 rests on.
+- **Oil Base (28 Nov)** keeps Brent 80 / 73 / 72 under the same no-deal mechanism; the lower crack path (58 / 41) changes no shipping scenario, only the product watch call.
 - **Sanctioned-tanker licences** sit outside the oil scenarios. They are a shipping supply catalyst that adds tonnage, not barrels.
 - **Port fees** are a shipping supply catalyst (fleet fragmentation). They are combined with oil Base or Bull.
 
@@ -148,16 +140,17 @@ Identical in all scenarios: October actual (Xclusiv weekly points) + November–
 | Bear | Suezmax | 50 (38–62) | 27 (22–32) | 25 (21–29) | 34.0 | 27 (24–30) |
 | Bear | Aframax | 36 (28–44) | 29 (24–34) | 25 (21–29) | 30.0 | 24 (21–27) |
 | **Base** | **VLCC** | **180 (145–230)** | **50 (40–62)** | **36 (30–44)** | **88.7** | **44 (40–50)** |
-| **Base** | **Suezmax** | **115 (95–140)** | **44 (37–52)** | **30 (26–35)** | **63.0** | **33 (30–37)** |
+| **Base** | **Suezmax** | **115 (95–140)** | **39 (33–46)** | **27 (23–31)** | **60.3** | **33 (30–37)** |
 | **Base** | **Aframax** | **65 (53–80)** | **38 (32–45)** | **35 (30–40)** | **46.0** | **30 (27–33)** |
 | Bull | VLCC | 480 (350–650) | 150 (110–190) | 90 (70–110) | 240.0 | 55 (50–62) |
-| Bull | Suezmax | 300 (220–400) | 108 (80–135) | 70 (55–85) | 159.3 | 41 (37–46) |
+| Bull | Suezmax | 300 (220–400) | 96 (71–120) | 62 (49–75) | 152.7 | 41 (37–46) |
 | Bull | Aframax | 160 (120–200) | 72 (58–88) | 55 (45–65) | 95.7 | 37 (33–41) |
 
 - The 2028–29 crude paths rest on exits consistent with Base rates and on growth measured on the compliant fleet (see Fleet supply).
-- **Segment order in 2029 Base (VLCC 36 > Aframax 35 > Suezmax 30)** is a supply effect. Aframax/LR2 has the smallest orderbook and the oldest, most sanctioned fleet (25%, Gibson), so its 2029 compliant growth is ~+3% against ~+5.6% for Suezmax. Mid-cycle keeps the normal order.
-- **New VLCC orders** (21 in Q4 so far, mostly 2029–30 delivery) add ~+0.65 pp to 2029 fleet growth. That is ~−3% on the 2029 rate, below the minimum change; noted.
-- **Bull 2029 flagged:** VLCC 90 / Suezmax 70 need crisis inefficiency to last through 2029.
+- **Suezmax 2028–29 (changed):** +37 ships on order against the old schedule (215 vs 178) raise 2028 compliant growth by 3.0 pp and 2029 by 0.5 pp. At ~3% of rate per pp of balance (between the Suezmax and VLCC 2028 steps), 2028 falls 44 → 39 and 2029 30 → 27 (82% of parity, as VLCC). **Bear stays at 27 / 25:** at Frontline's Suezmax cash breakeven (25.2k) extra deliveries are met by exits. Base 2029 (27) now sits 2k above Bear.
+- **Segment order in 2029 Base (VLCC 36 > Aframax 35 > Suezmax 27)** is a supply effect. Aframax/LR2 has the smallest orderbook (17%) and the oldest, most sanctioned fleet (25%, Gibson); Suezmax has the largest relative to its fleet after VLCC (33.5%). Mid-cycle keeps the normal order.
+- **New VLCC orders** since 13 Nov (6: three for 2029, three for 2030) add ~+0.3 pp to 2029 fleet growth, ~−1.5% on the 2029 rate, below the minimum change; noted. The schedule (336) stays consistent with Frontline's 332 plus the later orders.
+- **Bull 2029 flagged:** VLCC 90 / Suezmax 62 need crisis inefficiency to last through 2029.
 
 ## Product tankers — spot TCE $k/day, point (range)
 
@@ -174,18 +167,16 @@ Identical in all scenarios: October actual (Xclusiv weekly points) + November–
 | Bull | MR | 58 (46–70) | 33 (28–38) | 27 (23–31) | 39.3 | 26 (23–29) |
 
 - LR2 = Aframax from 2027 `[A]`.
-- **The product rally is a tonnage story** (Xclusiv/Signal, 1 Aug–15 Oct vs a year earlier) `[E]`:
-  - Seaborne product shipments −10.9%; clean-trading LR2s −39% (158 ships); clean LR1s −9.6%; crude-trading Aframaxes +20%.
-  - Argus: 113 LR2s switched clean → dirty in Jan–Aug.
-  - Base assumes they return to clean trade in H2-27. The Aframax correction may start that early: Gibson (6 Nov) expects condensate stems ex-NWOZ to be covered by LR2s.
-- **LR1 flagged upward:**
-  - The 1-yr TC rose to 67 / 68.5 (Intermodal / Compass, +12%), 133–136% of Base over the same 12 months. TC5 spot is still ~$210–230k, and the LR1 orderbook is the lightest product orderbook (~15%).
-  - Kept, because the paper is flat to lower (TC5 Q4 −3%) and Gibson reports LRs softening.
-  - **Retest rule:** raise LR1 2027 (45 → ~52) if the 1-yr TC holds ≥ 65 on two sources and TC5 spot stays above $150k into December.
+- **The product market is a tonnage story** `[E]`:
+  - Gibson (20 Nov): ~12% of the Aframax/LR2 fleet trades clean, near a record low; MRs lifted 55% of all clean cargo in October (48% in 2025). Seaborne clean exports 18.4 mb/d in October, ~5% below the 2025 average.
+  - Base assumes LR2s return to clean trade in H2-27. Gibson: "dirty earnings still well above clean in most regions", so that support is not yet at risk.
+- **Supply `[E]`:** 116 MRs and 73 LR2s delivered in 2026 to date, more than in all of 2025; 163 MRs (8% of the fleet) and 82 LR2s (11%) are due by end-2027 (Gibson 20 Nov). This is in line with Base growth (+4% net in 2027).
+- **Margins `[E]`:** Asian gasoline cracks ~$1/bbl, Asian gasoil ~$53/bbl (from $87 in mid-September), European gasoil $61/bbl. Clean rates outside the Gulf fell (USG MR ~$26k, TC15 $60k from $175k in mid-October, TC7 ~$40k); Gulf rates, where war risk sets the price, held. This is the product watch call (Leading view).
+- **LR1:** the retest rule (1-yr ≥ 65 on two sources) failed: Intermodal 66.25 → 62, Compass 68.5 → 53.5. The 1-yr still sits at 104–121% of Base, and TC5 is firm; LR1 stays a watch call.
 
 ## Year 1 by quarter ($k/day)
 
-Shape `[A]`, unchanged; each row averages to the scenario's 2027 value.
+Shape `[A]`; each row averages to the scenario's 2027 value.
 
 | Scenario | VLCC Q1 / Q2 / Q3 / Q4 | Suezmax | Aframax | LR2 | LR1 | MR |
 |---|---|---|---|---|---|---|
@@ -194,122 +185,121 @@ Shape `[A]`, unchanged; each row averages to the scenario's 2027 value.
 | Bull | 800 / 500 / 350 / 270 | 500 / 300 / 220 / 180 | 260 / 160 / 115 / 105 | 260 / 160 / 115 / 105 | 150 / 100 / 80 / 70 | 75 / 58 / 50 / 49 |
 
 - **VLCC Q1 (Base 400) against the Q1 paper:**
-  - BWET TD3C Jan / Feb / Mar ≈ $476k / $399k / $376k → Q1 ≈ $417k on TD3C `[A]` (120–125 lots a month).
-  - At the crisis segment/TD3C ratio (0.53–0.64) that is ~$220–270k for the segment. If the Gulf premium fades, as the paper's own 60% fall implies (ratio 0.75–0.9), it is ~$310–375k.
-  - Base is 7–80% above the paper and is flagged with a retest rule (see Conclusion). The 12-month period market (99–128% of Base) does not confirm the paper.
-- **Suezmax Q1 (Base 230):** BWET TD20 Jan / Feb / Mar ≈ $120k / $78k / $55k → Q1 ≈ $84k on TD20 (45 lots, thin), ~$115–140k for the segment at 1.37–1.64. Base is 65–100% above the paper, while the period market (1-yr 118–129%, *Amor* 120–136%) is above Base. Kept; this is the widest paper/period disagreement in the baseline.
+  - BWET TD3C Jan / Feb / Mar ≈ $929k / $757k / $680k → Q1 ≈ $789k on TD3C `[A]` (160 / 185 / 185 lots).
+  - Segment equivalent: ×0.50 (the Xclusiv segment/TD3C ratio, 20 Nov) = ~395; with the Atlantic legs held at ~250–290 = ~430; ×0.31 (TD34/TD3C, 27 Nov) = ~245. On the benchmark basis Base sits at the paper.
+  - The Gulf premium is wide: TD3C $1.10m vs TD34 (Gulf of Oman) $336k. If it collapses, the paper's Q1 falls with it; that is the Bear signpost (< $300k).
+- **Suezmax Q1 (Base 230):** BWET TD20 Jan / Feb / Mar ≈ $145k / $99k / $65k → Q1 ≈ $103k on TD20 (fitted formula) or ~$129k on the Gibson eco basis `[A]` (70 lots a month). At segment/TD20 1.37–1.52 that is ~140–195. Base is 18–64% above the paper (65–100% on 13 Nov), while the 12-month period market is at 87–104% of Base. Kept (see turn calls).
 - **Other segments:** fade with inefficiency; MR, Aframax/LR2 and LR1 get a Q4 seasonal uptick. No Q1 paper for TD25 or TC routes `[?]`.
 
 ## Market check
 
 | Segment | Spot latest | 1-yr TC | 3-yr TC | FFA rest-Q4 / Q1-27 / Cal | Base 2027 / 3-yr avg | Gap > 20% |
 |---|---|---|---|---|---|---|
-| VLCC | Xclusiv avg 731.5 (6 Nov) `[F]`; ~565 est. (~11 Nov) `[A]`; TD3C 1,304 (Baltic 6 Nov) / 1,366 (Gibson 5 Nov); TD34 620 (6 Nov), WS411 ≈ 430 (10 Nov) `[A]` | 270 (Intermodal 6 Nov); 254.25 (Compass 9 Nov); 210 (Fearnleys 11 Nov) | 125 (Intermodal) | TD3C Q4 1,177 (Gibson 5 Nov) `[F]`; Nov / Dec 1,094 / 855 `[A]`; Q1 417 `[A]`; Cal `[?]` | 180 / 88.7 | Yes: Q1 paper (1); 1-yr at 120–128% on two sources (2) |
-| Suezmax | Xclusiv avg 339.8 (6 Nov); TD20 224.5 (Baltic) / 238.75 (Gibson); TD6 513 (6 Nov); ~240 est. | 170 (Intermodal); 156.25 (Compass); 155 (Fearnleys); *Amor* 15-month 160–180 gross (6 Nov) | 77.25 | TD20 Q4 297 `[F]`; Nov / Dec 181 / 161 `[A]`; Q1 84 `[A]` (thin) | 115 / 63.0 | Yes (2) |
-| Aframax | Xclusiv avg 175.5 (6 Nov); TD25 107.5 (Baltic) / 115.75 (Gibson); TD19 100.3; TD7 242.6; Asia ~175 | 100 (Intermodal); 95 (Fearnleys); 86.25 (Compass) | 53.25 | TD25 Q4 155.25 `[F]`; Q1 `[?]` | 65 / 46.0 | Yes (2) |
-| LR2 | TC1 292 (Baltic) / 308 (Gibson); TC20 297; TC15 79 (6 Nov) | — (Aframax used) | — | `[?]` | 65 / 46.0 | As Aframax |
-| LR1 | TC5 212 (Baltic) / 227 (Gibson); TC8 224 | 67 (Intermodal); 68.5 (Compass) | 39.5 | TC5 Q4 184.75 `[F]` | 45 / 34.3 | Yes (2) |
-| MR | Atlantic basket 72.0 (Baltic) / 72.8 (Xclusiv); Pacific 85.5 (Xclusiv); TC7 71.75, TC18 70.75 (Gibson) | 43 (Intermodal); 39.5 (Compass) | 27.75 | TC7 Q4 70.0; TC18 Q4 51.0 `[F]` | 37 / 28.0 | No |
+| VLCC | Xclusiv avg 543.2 (20 Nov) `[F]`; ~558 est. (27 Nov) `[A]`; TD3C 1,100 (Baltic 27 Nov) / 1,152 (Gibson 26 Nov); TD34 336 (27 Nov) | 250 (Intermodal 20 Nov); 184.5 (Compass 23 Nov); 180 (Fearnleys 25 Nov) | 107.5 (Intermodal) | TD3C Q4 1,224.5 (Gibson 26 Nov) `[F]`; Dec 1,054 `[A]`; Q1 789 `[A]`; Cal `[?]` | 180 / 88.7 | No (1-yr 82–115%) |
+| Suezmax | Xclusiv avg 251.1 (20 Nov); ~291 est.; TD20 197.6 (Baltic) / 209.75 (Gibson); TD6 334.9 | 135 (Intermodal); 140 (Fearnleys); 116.5 (Compass) | 77 | TD20 Q4 298.75 `[F]`; Dec 178 `[A]`; Q1 103 `[A]` (70 lots) | 115 / 60.3 | Q1 paper (1); 3-yr forward (2) |
+| Aframax | Xclusiv avg 220.1 (20 Nov); ~220 est.; TD25 147.5 (Baltic) / 157 (Gibson); TD7 253.3; TD19 163.1; TD26 318.7; TD9 263.8; Asia ~100 | 80 (Intermodal); 75 (Fearnleys); 61.5 (Compass) | 50 | TD25 Q4 181.5 `[F]`; Q1 `[?]` | 65 / 46.0 | No |
+| LR2 | TC1 309.4 (Baltic) / 326 (Gibson); TC20 288.6; TC15 61.2 (27 Nov) | — (Aframax used) | — | `[?]` | 65 / 46.0 | As Aframax |
+| LR1 | TC5 206.9 (Baltic) / 221 (Gibson); TC8 221.9 | 62 (Intermodal); 53.5 (Compass) | 39.5 | TC5 Q4 210 `[F]` | 45 / 34.3 | Intermodal 121% (2) |
+| MR | Atlantic basket 52.3 (Baltic 27 Nov; 36.4 on 20 Nov); Pacific 56.2 (Xclusiv 20 Nov); TC7 36.0, TC18 52.75 (Gibson 26 Nov); TC14 44.8; TC2 6.6 | 39.5 (Intermodal); 34 (Compass) | 27.25 | TC7 Q4 60.25; TC18 Q4 50.25 `[F]` | 37 / 28.0 | No |
 
 (1) See Year 1 by quarter.
 
-(2) **Period rates against Base over the months they run** (skill rule: from the delivery month, here December; *Amor* from November):
-- **Months used `[A]`:** Dec-26 at the stub's December level (VLCC ~447, Suezmax ~250, Aframax ~140, LR1 ~100, MR ~56).
+(2) **Period rates against Base over the months they run** (skill rule: from the delivery month, here December; the Frontline fixture from October):
+- **Months used `[A]`:** Dec-26 at the December level (VLCC ~530, Suezmax ~280, Aframax ~210, LR1 ~110, MR ~46).
 - **Windows:** 12 months = Dec + 2027 Q1–Q3 + Oct–Nov 2027. 36 months = Dec + 2027 + 2028 + Jan–Nov 2029.
 
 | Segment | 1-yr TC (sources) | Base Dec-26 → Nov-27 | 1-yr ÷ Base | 3-yr TC | Base Dec-26 → Nov-29 | 3-yr ÷ Base |
 |---|---|---|---|---|---|---|
-| VLCC | 210 / 254.25 / 270 | 211.4 | 99% / 120% / 128% | 125 | 100.1 | 125% |
-| Suezmax | 155 / 156.25 / 170; *Amor* 160–180 (15 months: Base 131.3) | 131.7 | 118% / 119% / 129%; *Amor* 122–137% gross | 77.25 | 69.1 | 112% |
-| Aframax | 86.25 / 95 / 100 | 73.3 | 118% / 130% / 136% | 53.25 | 48.9 | 109% |
-| LR1 | 67 / 68.5 | 50.5 | 133% / 136% | 39.5 | 36.3 | 109% |
-| MR | 39.5 / 43 | 38.9 | 102% / 111% | 27.75 | 28.9 | 96% |
+| VLCC | 180 / 184.5 / 250 | 218.3 | 82% / 85% / 115% | 107.5 | 102.4 | 105% |
+| Suezmax | 116.5 / 135 / 140 | 134.2 | 87% / 101% / 104% | 77; Frontline fixture 80 from Oct (Base Oct-26 → Sep-29: 92.3) | 67.4 | 114%; fixture 87% |
+| Aframax | 61.5 / 75 / 80 | 79.2 | 78% / 95% / 101% | 50 | 50.9 | 98% |
+| LR1 | 53.5 / 62 | 51.3 | 104% / 121% | 39.5 | 36.6 | 108% |
+| MR | 34 / 39.5 | 38.1 | 89% / 104% | 27.25 | 28.7 | 95% |
 
 - **Reading:**
-  - The period market prices the next 12 months at 99–136% of Base in every segment. Spot and the Q1 paper fell 30–50% in two weeks, but the 1-yr TC moved only between −10% and +12%.
-  - The gaps opened mainly because the window lost a high stub month while TC assessments held.
-  - Gaps > 20% are explained by assessment lag: Intermodal was unchanged in the latest week and Compass rose $1k while spot fell. Fearnleys, the only source updated after the 9–11 Nov fall, is the lowest and sits at 99% (VLCC), 118% (Suezmax) and 130% (Aframax).
-- **Which way the gaps should close:** from above, if spot stays near current levels through December. If the TC holds while spot recovers, Base 2027 (and LR1) is low. Neither direction is confirmed by two independent sources, so **no path moves**.
-- **VLCC 3-yr 125%:** one source (Intermodal), sticky since its 16 Oct jump. The term structure below puts it at 1.18 × Base for 2028–29, below the 20% gap.
-- **Company cross-check:** not read this run (DHT/Frontline Q3 company TCE) `[?]`.
-- **MR2 resales with TC attached** (Xclusiv 9 Nov): *CS Fujairah* / *CS Rotterdam*, 12–15 months at $23.8k / $21.5k. Fixing date unknown; not used as a market mark.
+  - The 12-month period market prices the next year at 78–121% of Base; in the crude segments 78–115%, down from 99–136% on 13 Nov. The 1-yr fell 7–29% while spot recovered: assessments caught up with the early-November fall.
+  - The only gap above 20% is LR1 on Intermodal (121%); Compass (104%) does not confirm it. Under the halved L2-assessed weight, LR1 stays a watch call.
+  - The 36-month market sits at 95–114% of Base. Suezmax 114% on Intermodal is a sticky assessment (77–77.25 since 6 Nov while its 1-yr fell $35k); Frontline's real 3-yr fixture at $80k prices 87% of Base over its window (fixing date unknown, likely Q3).
+- **Which way the gaps should close:** the TC sources have converged on Base for 2027. The remaining question is 2028–29, where Intermodal's term structure (below) splits by segment.
+- **Company cross-check (lagging):** Frontline Q4 spot booked VLCC $562.6k / Suezmax $324.3k / LR2-Aframax $190.8k on 68–69% of days (19 Nov). Hafnia Q4: 74% of days at $55.1k; LR1 64% at $97.8k; MR 71% at $49.7k (13 Nov).
 
-**Period-market term structure `[A]`** (Intermodal 6 Nov). Forward TC for Dec-27 → Nov-29: F = (3 × TC3 − TC1) ÷ 2. Base over the same window: (Q4-27 × 1 + 2028 × 12 + 2029 × 11) ÷ 24.
+**Period-market term structure `[A]`** (Intermodal 20 Nov). Forward TC for Dec-27 → Nov-29: F = (3 × TC3 − TC1) ÷ 2. Base over the same window: (Q4-27 × 1 + 2028 × 12 + 2029 × 11) ÷ 24.
 
 | $k/day | TC1 / TC3 | Implied F | Base, same window | F ÷ Base | Reading |
 |---|---|---|---|---|---|
-| VLCC | 270 / 125 | 52.5 | 44.4 | 1.18 | Above Base, inside 20%; one-source 3-yr |
-| Suezmax | 170 / 77.25 | 30.9 | 37.8 | 0.82 | Below Base |
-| Aframax (LR2 proxy) | 100 / 53.25 | 29.9 | 36.7 | 0.81 | Below Base |
-| LR1 | 67 / 39.5 | 25.75 | 29.25 | 0.88 | Slightly below |
-| MR | 43 / 27.75 | 20.1 | 24.0 | 0.84 | Below Base |
+| VLCC | 250 / 107.5 | 36.25 | 44.4 | 0.82 | Below Base, inside 20%; the 3-yr fell 125 → 107.5 (one source) |
+| Suezmax | 135 / 77 | 48.0 | 34.0 | 1.41 | Above Base: sticky 3-yr; contradicts the supply cut (see turn calls) |
+| Aframax (LR2 proxy) | 80 / 50 | 35.0 | 36.7 | 0.95 | At Base |
+| LR1 | 62 / 39.5 | 28.25 | 29.25 | 0.97 | At Base |
+| MR | 39.5 / 27.25 | 21.1 | 24.0 | 0.88 | Slightly below |
 
-- F is a direction check, not a level. Beyond Year 1 the period market sits at or below Base except VLCC. It does not support raising 2028–29.
+- F is a direction check, not a level; it swings with the 1-yr (Suezmax 0.82 on 13 Nov, 1.41 now on the same 3-yr).
 
 **Anchors `[A]`** (8% nominal, 25 years, 355 days; opex VLCC 10.5, Suezmax 9.5, Aframax 9.0, LR2 9.5, LR1 8.5, MR 8.0; scrap ~$510/ldt):
 
 | $k/day | VLCC | Suezmax | Aframax | LR2 | LR1 | MR |
 |---|---|---|---|---|---|---|
 | Newbuild-parity TCE | 44 | 33 | 29 | 30 | 25 | 21 |
-| Asset-implied TCE (5-yr value, 20 years left) | 69 | 46 | 34 | 35 | 27 | 23 |
+| Asset-implied TCE (5-yr value, 20 years left) | 70 | 48 | 35 | 35 | 27 | 23 |
 | 1-yr TC average 2024 / 2025 (Intermodal) `[F]` | 50.4 / 50.6 | 45.4 / 38.1 | 45.2 / 33.9 | — | 37.8 / 25.2 | 30.8 / 21.9 |
 | Opex-level floor | ~10.5 | ~9.5 | ~9 | ~9.5 | ~8.5 | ~8 |
 
-- The asset market prices a longer windfall than Base (asset-implied above parity in every crude segment), helped by ADNOC's buying.
-- **Long-run reference:** VLCC 10-year average ~$35k `[E]` (Clarksons via press). Company cash breakeven ~$24k/day (Frontline) `[F]`.
+- The asset market prices a longer windfall than Base (asset-implied above parity in every crude segment). About 90 VLCCs have been sold in 2026 against ~50 in all of 2025 (Compass) `[E]`.
+- **Long-run reference:** VLCC 10-year average ~$35k `[E]` (Clarksons via press). Cash breakeven next 12 months (Frontline, 19 Nov) `[F]`: VLCC $24.1k, Suezmax $25.2k, LR2/Aframax $20.6k.
 
 **Asset values (now) `[F]`:**
-- **Source:** Xclusiv 9 Nov (Korean newbuild prices; Japanese-built secondhand). LR1 5-yr: Intermodal October average. LR1 10-yr: KOBC (3 Sep) `[E]`.
-- **Intermodal LR1 5-yr:** the November average is 75.0 (+10%), from one source. It is held at 68 until a second source confirms.
+- **Source:** Xclusiv 23 Nov (Korean newbuild prices; Japanese-built secondhand). LR1 5-yr: Intermodal October average. LR1 10-yr: KOBC (3 Sep) `[E]`.
+- **Intermodal LR1 5-yr:** the November average is 75.0 (+10%), still one source; held at 68.
 - **Cross-checks:**
-  - Fearnleys (11 Nov): VLCC 215 / 190; Suezmax 135 / 110; Aframax/LR2 94.5 / 77; newbuild VLCC 130, Suezmax 87, Aframax 74, MR 49.5.
-  - Intermodal 5-yr, November averages: VLCC 220, Suezmax 150, Aframax 95.
-  - Compass (9 Nov): table misaligned in extraction; not used.
-- **S&P `[F]`** (Compass 9 Nov; Xclusiv 9 Nov):
-  - ADNOC L&S bought *Olympic Lady* (300k, 2017, eco) ~$185m, *Eurospirit* (320k, 2011) $153m, *Sponde* (158k, 2012) $110m and *Zouzou N* (150k, 2010) $103m. Trafigura bought *Sponde* in September for $74m.
-  - *Rising Sun 1* (297k, 2005) $126m.
-  - *Haima* (105k, 2009) $65m.
-  - MR2 resales *CS Singapore* / *CS Houston* (50k, 2027) $55–56m each.
-- **Mid-cycle values `[A]`** = (mid-cycle TCE − opex) × 355 days, discounted over 20 years at 8%, plus the present value of scrap.
+  - Fearnleys (25 Nov): VLCC 215 / 190; Suezmax 140 / 120; Aframax/LR2 96.5 / 79; newbuild VLCC 130, Suezmax 87, Aframax 74, MR 49.5.
+  - Intermodal (20 Nov): newbuild 132 / 91 / 79.5 / 52.5; 5-yr November averages VLCC 220, Suezmax 150, Aframax 95, LR1 75.
+  - Compass (23 Nov, realigned): VLCC 132 / 215 / 185; Suezmax 91 / 139 / 121.
+- **S&P `[F]`** (Compass 23 Nov; Xclusiv 16 and 23 Nov):
+  - *Bangladesh Prosperity* (308k, 2016 Dalian, eco, scrubber) to Sinokor $210m, prompt (bought for $85.8m in October 2025).
+  - *Olympic Lady* (300k, 2017) to ADNOC $185m.
+  - MR2 resales 4 × 50k (Qidong Qianyao, 2027–28) $50m each; *Kobe* / *Tokyo* (2009) $27.5m each; *Grand Ace6* (2007) $21–22m.
+- **Mid-cycle values `[A]`** = (mid-cycle TCE − opex) × 355 days, discounted over 20 years at 8%, plus the present value of scrap. Kept (mid-cycle TCE kept).
 - **Value risk:** US licences for sanctioned tankers would add old, mostly VLCC tonnage to the S&P market.
 
 ## Drivers
 
 ### Oil input and translation
 
-From `docs/oil-market-bbb.md` (11 Nov, Final; Interface and "For downstream skills"). Base Brent 2027 84; stub 97.1; crack paths unchanged. The oil run judged nothing material for shipping.
+From `docs/oil-market-bbb.md` (28 Nov, Final, pre-OPEC+; Interface, readers note, change log, crude-supply and refining drivers). The oil run flags shipping: crack paths and Russian volumes.
 
-| Oil input (oil BBB, 11 Nov) | Shipping effect |
+| Oil input (oil BBB, 28 Nov) | Shipping effect |
 |---|---|
-| Disruption status unchanged: contested, no deal, blockade stays. Kpler Hormuz 7.82 mb/d (week to 8 Nov, ~46% of pre-war; scope unclear). FGE: crude 80–85% and products 35–40% of pre-war | Bypass, shuttle and STS inefficiency intact, which is Base's H1-27 assumption. No change |
-| EIA (STEO 10 Nov): ME shut-ins 2.5 mb/d in October (10.9 at the May peak); ME output outside Iran back to pre-war by mid-2027. HSBC: Saudi 8.3 mb/d Q4-26, 9.8 in 2027. JPMorgan: ME exports ~20.7 mb/d in October; surplus 1.1 / 1.4 mb/d (Sep / Oct) | More crude cargoes in 2027: supports the 2027 volume leg (+7%). Normalisation of routing is the Bear risk; Base keeps it for H2-27 |
-| Vortexa: Gulf product loadings ~3 mb/d in October (from ~1 in May). ARA gasoil imports 400 kb/d (35% Saudi) | Long-haul clean cargoes MEG → Europe recovering: supports LR2/LR1 (period LR1 up) |
-| Russia: refining −30% (drones; up to ~1.5 mb/d of runs cut; Reuters 10 Nov); diesel export plan 2.15 Mt (Nov); tankers dropping US destinations | Fewer short-haul Russian diesel cargoes; Europe replaces from MEG/US/India. Mildly positive for MR/LR ton-miles; the US diesel deal is unlikely to move volume (Gibson) |
-| Attacks continue: tanker hit 10 Nov; 37 ships attacked in October; Houthi missiles damaged the Aramco Tower in Riyadh (8 Nov) | Downtime and owner reluctance persist; Bull tail live |
-| Brent–WTI narrowing (5.45 same-month; 2027 strip 3.9) | US crude export arbitrage narrows: less USG → Asia VLCC long-haul (TD22 −28% in a week) |
-| Oil Bear catalyst closer (strikes on hold since 9 Nov; midterms; Russia–Ukraine talks); Bull further away | Shipping Bear closer in timing; not triggered |
+| Disruption contested, no deal; blockade stays. Kpler Hormuz 9.25 mb/d (7 days to 24 Nov, 54% of 17.14; 7.82 on 8 Nov). IEA (13 Nov): Gulf oil exports 18.4 mb/d in October (−26%), crude 15.0 (82% of pre-war) | More barrels through the strait with bypass, shuttle and STS intact: supports MEG VLCC demand (Fearnleys: front-end list thinned). Base's H1-27 inefficiency assumption holds |
+| Russian refining runs 2.6–2.7 mb/d (half of 30 Oct, Rystad): ~2 mb/d more crude available for export, ~0.9–1.0 mb/d less diesel output `[A]` | Crude: mostly shadow-fleet Baltic/Black Sea liftings, little compliant demand. Products: Europe, Africa and Latin America replace Russian diesel from the US, MEG and India, mildly positive for MR/LR ton-miles. Not quantified (November Russian exports not verified `[?]`) |
+| Diesel crack Base 2027 64 → 58, 2028 48 → 41 (front −26% in a month; US distillate stocks +5.6 mb, US runs 95.7%) | Refiners have less room to pay freight (Gibson 20 Nov). A downward pull on product rates in 2027–28: watch call (L6 only); high US runs support US product exports (MR transatlantic) |
+| Brent Base 80 / 73 / 72, mid-cycle 70 kept. Brent–WTI front 12.4 at F27 expiry (G27 8.9); 2027 strip 4.5 (Base 6.0) | The wide prompt spread opened the transatlantic arbitrage: the USG Aframax/Suezmax spike of weeks 47–48 (Intermodal). The narrow 2027 strip caps USG → Asia long-haul, as in Base |
+| Saudi October crude 9.2 mb/d; OPEC 22.8; US output a record 14.07 mb/d. OPEC+ 29 Nov expected to hold Q1-27 targets | More Atlantic and Saudi cargoes. OPEC+ outcome read at the next run |
+| Attacks: two tankers hit near Hormuz (Iran: mines); projectile near a tanker west of Dubai (26 Nov); Jazan refinery disrupted; drones at Ras Tanura; Trump inclined to strikes after New Year | Downtime and owner reluctance persist; Bull tail closer |
+| IEA: ~2 mb/d surplus in Q4-26; Vortexa floating storage 79.3 mb (−5.5% w/w, 20 Nov) | Restocking cargoes continue (Base); storage unwinding releases a little tonnage |
 
 ### Trade flows and demand (ton-days / ton-miles per scenario and year)
 
 - **VLCC `[E]`:**
-  - **Fearnleys (11 Nov):** "another downward rate correction". A reported USG/China at $36m was later denied. TD34 WS411 and a Fujairah/Japan fixture at WS360 (on a ship discharging in Fujairah); returns $350–400k/day. 45 fixed (−5), 99 available in the MEG (+1).
-  - **Gibson (6 Nov):** Gulf of Oman and east-bound fixtures below benchmarks; WAF charterers switching to Suezmaxes; the USG/Brazil market "had yet to establish a clear floor".
-  - **Intermodal (10 Nov):** subdued cargo demand, mounting availability and Suezmax competition; Bahri Week reduces visible fixing.
-  - **Reading `[A]`:** supply length and Atlantic weakness, with Gulf volumes intact. It fits Base's Q4-26 → Q1-27 step down; it is not yet a demand loss.
+  - **Fearnleys (25 Nov):** activity picked up for early December; Fujairah/East WS332.5 and Fujairah/Korea WS335, up from last done; the front-end list "thinned considerably"; the Atlantic is left to Suezmaxes and Aframaxes. 49 fixed (−7), 98 available in the MEG (0).
+  - **Intermodal (24 Nov):** segment TCE +4% w/w; the Middle East led on more cargoes and a shrinking tonnage pool; Brazilian exports support the Atlantic (Jan–Oct +21.9% y/y, EU-bound +19.3%, India nearly tripled).
+  - **Gibson (26 Nov):** AG steady with a firm undertone; WAF and USG quiet; a Petrobras fixture lowered sentiment. Gibson (20 Nov): Gulf-to-China earnings about a quarter below the October peak; Aramco cut December Arab Light for Asia to −$7 (a six-year low); Iraq offers Basrah at > $30/bbl discounts inside the Gulf.
+  - **Frontline (19 Nov):** global loadings above pre-war levels; tanker demand in time at sea at record levels.
+  - **Reading `[A]`:** the correction has stopped (segment 522 → 543 → ~558). Gulf volumes rise with Kpler; ordinary VLCC earnings outside the Gulf (TD34 ~$305–336k) are a third of TD3C. It fits Base's Q4-26 → Q1-27 step down.
 - **Suezmax `[E]`:**
-  - Atlantic oversupply: TD20 −38%, TD27 −45%, TD33 −52% in the week to 6 Nov (Baltic).
-  - CPC under pressure after failed fixtures (TD6 −29%).
-  - Fearnleys (11 Nov): Aframaxes price Suezmaxes out of USG transatlantic, VLCCs compete for Atlantic volumes, 17 ships ETS within 5 days for TD20, and "supply side length dictates persistent softness".
+  - USG spillover from Aframaxes lifted the Atlantic: TD20 WS307 → 331 → 380, TD27 313 → 389 (Baltic).
+  - Fearnleys (25 Nov): "charterers pouncing now on a market peak would be peculiar"; VLCC tonnage builds east of Suez cap Fujairah.
+  - Gibson: higher Black Sea war-risk premiums; 43 Suezmax deliveries in 2026 to 13 Nov.
 - **Aframax `[E]`:**
-  - The Med and North Sea collapsed (TD19 −55%, TD7 −38%; Baltic 6 Nov).
-  - Fearnleys (11 Nov): the Med "bottom has been established", while the North Sea has more room to soften.
-  - Asia ~$175k (Gibson); Kuwait–Singapore still ~$385k (Xclusiv).
+  - US crude exports before Thanksgiving: TD25 WS295 → ~618 → 501, TD26 310 → ~1,001 → 961, TD9 302 → ~871 → 796 (Baltic weeks 46–48).
+  - North Sea and Med followed (TD7 WS352.5, TD19 WS397.5); Asia soft at ~$100k, "approaching a floor" (Gibson).
+  - Gibson (13 Nov): over 115 vessels joined the Aframax fleet in 2026 (LR2s switching dirty plus newbuildings).
 - **Products `[E]`:**
-  - MEG LR2/LR1 stable at high levels (TC1 ~$292–308k, TC5 ~$212–227k); TC15 Med–East down to $79k.
-  - AG MRs tight (TC17 WS600); UKC/Med MRs past peak.
-  - Gibson (6 Nov) on the midterms: tighter Russia sanctions are more likely; the US diesel deal is less likely to deliver.
-- **China (crude):** no new arrivals data `[?]`.
-- **Demand in ton-days, change vs prior year `[A]`** (unchanged; inefficiency counted here only):
+  - Gulf rates held on war risk: TC1 ~$309–326k, TC5 ~$207–221k; TC15 Med–East $61k.
+  - Atlantic MR volatile: basket 72.8 → 60.6 → 36.4 → 52.3 (6–27 Nov); TC2 $6.6k; USG rebounded (TC14 $44.8k).
+  - China CPP exports ~850 kb/d in October (−25% m/m); ~16 Mt quota left for November–December; early-November loadings below October (Gibson 20 Nov).
+  - IEA sees 2027 gasoline and diesel demand ~1 mb/d below 2025 (via Gibson).
+- **China (crude):** imports at the highest since March (Gibson 13 Nov) `[E]`.
+- **Demand in ton-days, change vs prior year `[A]`** (inefficiency counted here only):
 
 | % y/y | 2027 | 2028 | 2029 |
 |---|---|---|---|
@@ -320,93 +310,83 @@ From `docs/oil-market-bbb.md` (11 Nov, Final; Interface and "For downstream skil
 | Product Base | +4 | +2 | +2 |
 | Product Bull | +6 | +2 | +1 |
 
-- **Oil BBB 11 Nov test:** the faster supply recovery outside Iran supports the 2027 volume leg. Routing is unchanged, so the inefficiency leg holds; net crude Base 2027 stays at about +1.
+- **Oil BBB 28 Nov test:** Brent and flows are within the Base mechanism; the lower crack and Russia's lower runs offset each other for product ton-miles. Demand rows kept.
 
 ### Trade rules: USTR/China port fees
 
-- **Outcome `[F]`:**
-  - **USTR:** the notice of 9 Nov (Federal Register 10 Nov, doc. 2026-22867) suspends the Section 301 maritime actions for two more months, effective 9 Nov to 23:59 ET on 9 Jan 2027. That covers the Annex I–III port fees on Chinese-operated or -owned and Chinese-built vessels, and the Annex V.A duties on ship-to-shore cranes and cargo-handling equipment. "To allow for further negotiation with China"; ~60 comments received. USTR "will consider before January 10, 2027" whether to continue; Holland & Knight advises treating 10 Jan as a live deadline.
-  - **China:** the Ministry of Transport (9 Nov, approved by the State Council after the eighth round of consultations) extended to 10 Jan 2027 its suspension of special port fees on US-linked vessels (US-built, US-flagged or ≥ 25% US-owned) and of its shipping probe. The Hanwha Ocean countermeasures stay suspended (Maritime Executive).
-- **Effect on tankers:** none on effective tonnage, routing or TCE in any segment.
-  - Chinese-built, -owned or -operated tankers keep calling at US ports without fees; US-linked tankers keep calling at Chinese ports.
-  - Base never assumed fees; the stub and paths are unchanged.
-- **Bull leg deferred to 10 Jan 2027.** Reinstated fees would fragment the fleet again: US-linked VLCCs out of China discharges, Chinese-built and -owned tonnage out of US loadings, as in October 2025. That lowers effective supply on USG–Asia and MEG–China.
-- **Signposts:** the Trump–Xi meeting (~18–19 Nov, APEC Shenzhen); a USTR notice before 9 Jan. Gibson (6 Nov): changes to Section 301 measures "look unlikely" under the new Congress because the powers sit with the White House.
+- **Status `[F]`:** USTR's Section 301 port fees and crane duties are suspended to 23:59 ET on 9 Jan 2027; China's special port fees, shipping probe and Hanwha countermeasures to 10 Jan 2027 (USTR notice 9 Nov, Federal Register 10 Nov; China MoT 9 Nov). The Trump–Xi meeting (18–19 Nov) gave no port-fee readout.
+- **Effect:** none on effective tonnage, routing or TCE; Base never assumed fees. The Bull supply leg "fees return and split the fleet" stays dated 10 Jan 2027.
 
 ### Chokepoints (transits vs normal, extra sailing days, fleet share absorbed)
 
-IMF PortWatch, tanker transits per day (AIS), latest data 8 Nov `[F]`:
+IMF PortWatch, tanker transits per day (AIS), latest data 22 Nov `[F]`:
 
-| Chokepoint | 2023 Jan–Oct | 2026 Jan–Feb (pre-war) | 12–18 Oct | 26 Oct–1 Nov | 2–8 Nov | Effect |
+| Chokepoint | 2023 Jan–Oct | 2026 Jan–Feb (pre-war) | 2–8 Nov | 9–15 Nov | 16–22 Nov | Effect |
 |---|---|---|---|---|---|---|
-| Hormuz | 57.4 | 37.0 | 0.6 | 1.4 | 1.0 | AIS dark: use Kpler (7.82 mb/d, week to 8 Nov, via oil BBB) |
-| Gulf of Oman STS hub (Sohar, Fujairah) and northern Gulf STS | — | — | Attacks on STS (Oct) | — | Not suspended; Fujairah fixing continues (Gibson) | ~40% bypass (Sep), > 1 mb/d STS; +6% VLCCs per mb/d (Clarksons); ~10 days per STS |
-| Bab el-Mandeb | 26.2 | 12.5 | 10.0 (554 kt/d) | 8.6 (411 kt/d) | 6.9 (343 kt/d) | Falling: −31% in the latest week vs 12–18 Oct, −21% over two weeks; trigger needs > 20% held two weeks (one week so far). Bull < 5/d |
-| Suez | 25.6 | 15.9 | 15.9 | 17.0 | 15.4 (780 kt/d) | Steady |
-| Panama | 12.9 | 12.8 | 13.0 | 11.3 | 12.1 (329 kt/d) | Normal; El Niño dry-season risk from late November |
-| Cape of Good Hope | 9.1 (686 kt/d) | 15.1 (893 kt/d) | 19.3 (993 kt/d) | 19.4 | 15.9 (956 kt/d) | Back to the pre-war 2026 level: fewer Atlantic and westbound voyages after the Atlantic correction. Still ~1.7× 2023 |
+| Hormuz | 57.4 | 37.0 | 1.0 | 0.4 | 0.3 | AIS dark: use Kpler (9.25 mb/d, 7 days to 24 Nov, via oil BBB) |
+| Gulf of Oman STS hub (Sohar, Fujairah) | — | — | Not suspended | Fujairah fixing continues | Fujairah/East WS332.5 (Fearnleys 25 Nov) | Kpler: 2.60 mb/d STS in the Gulf of Oman (11 Nov, via oil BBB); +6% VLCCs per mb/d (Clarksons); ~10 days per STS |
+| Bab el-Mandeb | 26.2 | 12.5 | 6.9 (343 kt/d) | 8.9 (421 kt/d) | 8.3 (392 kt/d) | Back in the Base band (8–15); trigger not fired (−17% vs 12–18 Oct, not held > 20%) |
+| Suez | 25.6 | 15.9 | 15.4 (780 kt/d) | 15.0 (655 kt/d) | 15.0 (715 kt/d) | Steady |
+| Panama | 12.9 | 12.8 | 12.1 (329 kt/d) | 13.3 (285 kt/d) | 12.7 (309 kt/d) | Normal; El Niño may restrict it in H1-27 (Gibson) |
+| Cape of Good Hope | 9.1 (686 kt/d) | 15.1 (893 kt/d) | 15.9 (956 kt/d) | 17.3 (1,121 kt/d) | 18.1 (915 kt/d) | Rising again with Atlantic → East flows; ~2× 2023 |
 
 ### Effective tonnage (per segment, share of fleet unavailable)
 
 | Item | VLCC | Suezmax | Aframax/LR2 | LR1/MR | Source |
 |---|---|---|---|---|---|
-| Attack damage and downtime | > 3% of the VLCC fleet damaged since March (cumulative); Base 1–2% out at any time `[A]` | Black Sea war risk zone | Some | Some | Nortilus (16 Oct); oil BBB (37 ships attacked in October) `[E]` |
-| Sanctioned / shadow | 164 sanctioned; 153 OFAC-only; Iran owns 38 | 116; 28 OFAC-only | 322 (25%); 42 OFAC-only | ~40 CPP MRs OFAC-only | Gibson 16 Oct `[E]`. US-sanctioned ships 1,568 incl. 462 crude tankers (4 Nov; Bloomberg via gCaptain) `[E]` |
-| US licences for sanctioned tankers | Applications for ~50 ships (all types, incl. 2 mb supertankers) by Trafigura, Vitol, Mercuria, ADNOC; none granted; case by case (8 Nov). Realistic VLCC returns 14–24 (Kpler, Braemar, Arrow; 20 Oct) | None realistic (Arrow) | None realistic (Arrow) | Few | gCaptain/Bloomberg 8 Nov; Splash247 20 Oct `[E]` |
-| ≥ 20 years (now → at full delivery) | 18.3% → 29.6% | 22.0% → 32.7% | 22.0% → 39.5% | Panamax/LR1 22.6%, Handy/MR1 37.3% | Frontline (28 Aug) `[F]`; Xclusiv 12 Oct `[F]` |
+| Attack damage and downtime | > 3% of the VLCC fleet damaged since March (cumulative); Base 1–2% out at any time `[A]` | Black Sea war risk zone | Some | ~15 clean tankers attacked in October–early November | Nortilus (16 Oct); Gibson (20 Nov); Frontline: "a meaningful number of vessels out of service" `[E]` |
+| Sanctioned / shadow | 164 sanctioned; 153 OFAC-only; Iran owns 38 | 116; 28 OFAC-only | 322 (25%); 42 OFAC-only | ~40 CPP MRs OFAC-only | Gibson 16 Oct `[E]`. Tankers sanctioned by US/UK/EU: 1,225 at end-September (S&P) `[E]` |
+| US licences for sanctioned tankers | Applications for ~50 ships (all types) by Trafigura, Vitol, Mercuria, ADNOC; OFAC may target 50–80 deals, case by case; none granted. Realistic VLCC returns 14–24 (Kpler, Braemar, Arrow) | None realistic (Arrow) | None realistic (Arrow) | Few | gCaptain/Bloomberg 8 Nov; S&P 10 Nov; Splash247 20 Oct `[E]` |
+| Recycling route for sanctioned ships | GMS and Best Oasis hold OFAC approval to negotiate for sanctioned tonnage | Same | Same | Same | Intermodal week 46 `[E]` |
+| ≥ 20 years (now → at full delivery) | 18.4% → 27.9% | 21.7% → 29.8% | 22.1% → 38.6% | Panamax/LR1 22.6%, Handy/MR1 37.3% | Frontline (19 Nov) `[F]`; Xclusiv 12 Oct `[F]` |
 | Shuttle / STS / escort | Shuttle and STS (+6% per mb/d); ~40% of Gulf crude bypassing (Sep) | Yanbu STS | ~14 LR2s in shuttle (Aug) | Small | Clarksons; Kpler; Citi `[E]` |
-| Clean ↔ dirty | — | — | Clean LR2s −39% (158); 113 switched Jan–Aug | Clean LR1s −9.6%; crude-trading Panamaxes +18.6% | Xclusiv/Signal 19 Oct; Argus 15 Oct `[E]` |
+| Clean ↔ dirty | — | — | ~12% of the Aframax/LR2 fleet clean (near record low) | MRs lift 55% of clean cargo | Gibson 20 Nov `[E]` |
 | Port fees | None (suspended to 9/10 Jan 2027) | None | None | None | USTR 9 Nov; China MoT 9 Nov `[F]` |
 
 - **Reading `[A]`:**
-  - The ~50 ships in licence talks span all types. If ~30 were VLCCs and all were granted, the Bear supply signpost (> 30 VLCCs) would be reached. That is not the case yet.
-  - 14–24 VLCCs is 2–3% of the compliant VLCC fleet, inside Base's < 30 cap. 30 would loosen the 2027–28 VLCC balance by ~4 pp; 100 by ~13 pp.
-- **Base `[A]`, unchanged:**
-  - Attack downtime (1–2%) and shuttle/STS inefficiency last through H1-27 and ease in H2-27.
-  - LR2s clean up in H2-27 (+~5% clean supply).
-  - Sanctioned ships beyond a licensed few stay outside compliant trade.
+  - 14–24 licensed VLCCs would be 2–3% of the compliant VLCC fleet, inside Base's < 30 cap. 30 would loosen the 2027–28 VLCC balance by ~4 pp; 100 by ~13 pp.
+  - The recycling licences make Base's 2028–29 exits easier for sanctioned ships; they do not change effective supply now.
+- **Base `[A]`:** attack downtime (1–2%) and shuttle/STS inefficiency last through H1-27 and ease in H2-27; LR2s clean up in H2-27 (+~5% clean supply); sanctioned ships beyond a licensed few stay outside compliant trade.
 
 ### Fleet and orderbook register
 
-Updated 13 Nov. As-of date in each cell; `[?]` = not sourced. Fleet = total fleet unless stated.
+Updated 28 Nov. As-of date in each cell; `[?]` = not sourced. Fleet = total fleet unless stated.
 
 | Segment | Fleet (vessels; m dwt) | Orderbook (vessels; % fleet) | Delivered 2026 YTD | Schedule: rest-26 / 27 / 28 / 29 / 30+ | New orders: Q3-26 / Q4-26 so far | Scrapped: Q3-26 / Q4-26 so far / earlier | ≥ 20 yrs now / at full delivery | Sanctioned / outside compliant trade | Newbuild $m; earliest slot |
 |---|---|---|---|---|---|---|---|---|---|
-| VLCC | ~907 `[A]` (304 ÷ 33.5%); 277.1m dwt (Allied, Jul) `[F]` | **304** (Frontline, 11 Aug; stale) `[F]`; ~310–325 ≈ 34–36% incl. Q4 orders less deliveries `[A]`; 32.5% by dwt (Xclusiv, 12 Oct) | ~37 `[A]` (31 to 12 Oct, Xclusiv; ~6 since, Compass) | ~5 / 62 / 125 / 106 / 38 `[A]` (sum 336). Compass (9 Nov) 5 / 68 / 107; Clarksons 64 / 102; BRS 60 / 127 | ≥ 22 reported / **21 confirmed** (Scorpio 2, JP Morgan 2, Venergy 2 + 2 opt, Bahri 3 `[A]`, Stealth 2, CSET 10) + ≤ 4 unconfirmed (Hengli) | 1 / none / 7 in 2022–26 (Drewry) `[E]` | 18.3% / 29.6% (Frontline, 28 Aug) `[F]` | 164 sanctioned, 153 OFAC-only (Gibson, 16 Oct) `[E]`; licences: none granted (8 Nov) | 131.5 (Xclusiv 9 Nov, Korea); 130 (Fearnleys 11 Nov); Hanwha 133–133.5 (2030); Scorpio 135 at Hengli; China late 2028, Korea 2030 |
-| Suezmax | ~634 `[A]` | **182** (Frontline, 11 Aug) `[F]` ≈ 28.7% `[A]`; 29.6% by dwt (12 Oct) | 26 to mid-Jul `[F]`; ~7 delivered 19 Oct–9 Nov (Compass) | ~8 / 45 / 60 / 50 / 15 `[A]` (incl. Liquimar 3). Compass (9 Nov) 8 / 50 / 78 | ≥ 8 (+1 shuttle) / 3 (Liquimar, New Hantong, $84m, 2029–30) + 2 unconfirmed (Hengli) | 0 / none / 16 in 2022–26 `[E]` | 22.0% / 32.7% `[F]` | 116, 28 OFAC-only `[E]`; none realistic under licences (Arrow) | 90.5 (Xclusiv); 87 (Fearnleys); New Hantong 84 |
-| Aframax/LR2 | **1,239**; 136.9m dwt (Allied, Jul) `[F]` | **221** (Frontline, 11 Aug) `[F]` + 8 Q4 orders ≈ 18.5% `[A]`; 20.7% by dwt (12 Oct) | 47 to mid-Jul `[F]`; ~88 for 2026 (Breakwave) `[E]`; ~16 delivered 19 Oct–9 Nov (Compass) | ~16 / 60 / 67 / 55 / 17 `[A]`. Compass (9 Nov) 16 / 81 / 82; McQuilling (Feb) 89 / 79 / 37+ | ≥ 22 (+2 opt) / **8 confirmed** (Nanjing Tankers 4 × 114k DSIC 2029; Stealth 2 × 115k HD Hyundai $78m 2029–30; Laskaridis 2 × 114k Hengli 2028) + ≤ 4 LR2 unconfirmed (Hengli) | 2 / none / 23 in 2022–26 `[E]` | 22.0% / 39.5% `[F]` | 322 = 25%, 42 OFAC-only `[E]` | 78 (Xclusiv); LR2 ~80 `[A]`; China 2028–29 |
-| LR1/Panamax | **438; 32.0m dwt** (McQuilling, Feb; stale) `[E]` | 13.6% (Galbraiths, Aug) `[E]` + 6 Emarat ≈ 15% `[A]` | `[?]` | McQuilling 26 / 16 / 18+; Compass (9 Nov) 3 / 30 / 20; + Emarat 6 (2029–30) | ≥ 6 / 6 (Emarat, New Hantong) `[F]` | 0 / none / `[?]` | 22.6% (Xclusiv, 12 Oct) `[F]` / `[?]` | `[?]` | 62.5 (Xclusiv, Korea); China ~55 `[E]` |
-| MR (incl. MR1) | **2,978**; 132.0m dwt (Allied, Jul) `[F]` | MR2 19.7% by dwt (Xclusiv, 12 Oct) `[F]`; MR2 304 = 15.3% by number (McQuilling, Feb; stale) `[E]` | 63 MR2 to mid-Jul `[F]` | MR2 152 / 111 / 41+ (McQuilling, Feb) + ~135 ordered since → 2028+ ~165 `[A]` | ≥ 39 (+2 opt) / **16** (Top Ships 4; Central Mare 2; Leon 2 at $52.9m, 2029; Navios 2; TORM 2; Jiangsu Haifeng 4; sizes realigned `[A]`) + 2 × 40k MR1 | ~4 Handy/MR1 + 1 MR / none / `[?]` | Handy/MR1 37.3% (Xclusiv, 12 Oct) `[F]` | ~40 CPP MRs OFAC-only `[E]` | 52.5 (MR2, Xclusiv); 49.5 (Fearnleys) |
+| VLCC | ~918 `[A]` (~907 in Aug + ~12 delivered − 1); 277.1m dwt (Allied, Jul) `[F]` | **332** (Frontline, 19 Nov) `[F]` ≈ 36.2% `[A]` (304 = 33.5% on 11 Aug); 32.5% by dwt (Xclusiv, 12 Oct) | 35 to 13 Nov (Gibson) `[E]`; ~37 by end-November `[A]` | ~5 / 62 / 125 / 106 / 38 `[A]` (sum 336 ≈ 332 + orders reported after 19 Nov). Compass (23 Nov) 5 / 68 / 107; Clarksons 64 / 102; BRS 60 / 127 | ≥ 22 / **27 confirmed** (see log) + ≤ 4 unconfirmed (Hengli) | 1 / none / 7 in 2022–26 (Drewry) `[E]` | 18.4% / 27.9% (Frontline, 19 Nov) `[F]` | 164 sanctioned, 153 OFAC-only (Gibson, 16 Oct) `[E]`; licences: none granted | 131.7 (Xclusiv 23 Nov, Korea); 130 (Fearnleys); Hanwha 136 (2029); New Times 130 (2030); COSCO Yangzhou 142, Dalian 147.25 (2029–30) |
+| Suezmax | ~642 `[A]` | **215** (Frontline, 19 Nov) `[F]` ≈ 33.5% `[A]` (182 = 28.7% on 11 Aug); 29.6% by dwt (12 Oct) | 43 to 13 Nov (Gibson) `[E]` | **8 / 50 / 78 / 55 / 24** `[A]`: Compass (23 Nov) for 2026–28, remainder split to sum 215 | ≥ 8 (+1 shuttle) / **7** (Liquimar 3; Teekay 2 + 2 opt; Arcadia 2) + 2 unconfirmed (Hengli) | 0 / none / 16 in 2022–26 `[E]` | 21.7% / 29.8% `[F]` | 116, 28 OFAC-only `[E]`; none realistic under licences (Arrow) | 90.7 (Xclusiv); 87 (Fearnleys); Teekay 93 (DH, 2030); Arcadia 98 (HD Hyundai, 2028–29) |
+| Aframax/LR2 | 1,239; 136.9m dwt (Allied, Jul) `[F]`; ~1,255 now `[A]` | **216** (Frontline, 19 Nov) `[F]` ≈ 17.2% `[A]` (221 = 17.8% on 11 Aug); 20.7% by dwt (12 Oct) | LR2 73 to 20 Nov (Gibson) `[E]`; ~88 Aframax/LR2 for 2026 (Breakwave) `[E]` | ~16 / 60 / 67 / 55 / 17 `[A]` (sum 215 ≈ 216). Compass (23 Nov) 16 / 81 / 82; Gibson 82 LR2s Dec-26 to end-2027 | ≥ 22 (+2 opt) / **14 confirmed** (see log) + ≤ 4 LR2 unconfirmed (Hengli) | 2 / none / 23 in 2022–26 `[E]` | 22.1% / 38.6% `[F]` | 322 = 25%, 42 OFAC-only `[E]` | 78 (Xclusiv); 74 (Fearnleys); Wah Kwong 74 (Dalian, 2030); LR2 ~80 `[A]`; China 2028–29 |
+| LR1/Panamax | **438; 32.0m dwt** (McQuilling, Feb; stale) `[E]` | 13.6% (Galbraiths, Aug) `[E]` + 8 Q4 orders ≈ 15.5% `[A]` | `[?]` | McQuilling 26 / 16 / 18+; Compass (23 Nov) 3 / 30 / 20; + Q4 orders 8 (2029–30) | ≥ 6 / **8** (Emarat 6; GEM 2) `[F]` | 0 / none / `[?]` | 22.6% (Xclusiv, 12 Oct) `[F]` / `[?]` | `[?]` | 62.5 (Xclusiv, Korea); GEM 66 (K Shipbuilding, 2029) |
+| MR (incl. MR1) | **2,978**; 132.0m dwt (Allied, Jul) `[F]` | MR2 19.7% by dwt (Xclusiv, 12 Oct) `[F]`; Hafnia/Vortexa MR 6.4 / 5.1 / 5.4 / 0.8m dwt for 2026–29 (deck, 18 Nov) `[E]` | 116 MRs to 20 Nov (Gibson) `[E]` | Hafnia/Vortexa ~128 / 102 / 108 / 16 MR2 (2026–29) + Q4 orders `[E]`; McQuilling (Feb) 152 / 111 / 41+; Gibson 163 MRs (8%) Dec-26 to end-2027 | ≥ 39 (+2 opt) / **22** (see log) + 2 × 40k MR1 | ~4 Handy/MR1 + 1 MR / none / `[?]` | Handy/MR1 37.3% (Xclusiv, 12 Oct) `[F]` | ~40 CPP MRs OFAC-only `[E]` | 52.5 (MR2, Xclusiv and Intermodal); 49.5 (Fearnleys); Haifeng 53 (2029) |
 
 **Aggregates `[F/E]`:**
-- **Xclusiv (12 Oct, main segments, dwt):** fleet 738.9m; deliveries 32.6m in 2026 to date; scheduled 50.7m (2027), 61.2m (2028), 67.5m (2029+); 19.8% ≥ 20 years.
+- **Frontline (19 Nov):** orderbook for VLCC + Suezmax + Aframax/LR2 = 27.0% of the existing fleet (763 ships); 32.7% of that fleet ≥ 20 years at full delivery.
+- **Xclusiv (12 Oct, main segments, dwt):** fleet 738.9m; scheduled 50.7m (2027), 61.2m (2028), 67.5m (2029+); 19.8% ≥ 20 years.
 - **All tankers > 25k dwt (Allied, Jul):** 6,302 ships / 693.05m dwt; orderbook 1,267 / 173.32m dwt.
 - **Hafnia/Vortexa (28 Aug) `[E]`:** 161m dwt delivers in 2027–29 against 106m dwt of exits.
-- **BIMCO (Aug/Sep) `[E]`:** crude orderbook 27–28%, > 70% delivering 2028+.
 
 **Schedule check `[A]`:**
-- **VLCC 2027 / 2028 by source:** Compass 68 / 107, Clarksons 64 / 102, BRS 60 / 127; Base 62 / 125 follows BRS. On Compass/Clarksons 2028 is ~2 pp tighter and 2029 looser; the average is unchanged.
-- **Suezmax 2027 / 2028:** Compass 50 / 78 vs Base 45 / 60, i.e. ~+3 pp in 2028 on Compass `[A]`. Not applied: one source, timing rather than total.
-- **Aframax/LR2 2027:** Compass 81 vs Base 60. This is timing.
-- No year moves by the minimum change.
-- **To do:** re-base the schedule on Frontline's Q3 orderbook count (late Nov) with the Compass, Clarksons and BRS spread.
+- **VLCC:** Frontline's 332 matches the schedule (336 incl. orders reported after its count). 2027 / 2028 by source: Compass 68 / 107, Clarksons 64 / 102, BRS 60 / 127; Base 62 / 125 follows BRS.
+- **Suezmax (rebased):** 178 → 215. Frontline's count is 33 above August while reported Q3–Q4 deals total ~15–18: ~15–18 orders are unreported (Chinese yards likely) `[A]`. 2028 now follows Compass (78).
+- **Aframax/LR2:** Frontline 216 matches the schedule (215); Compass 2027 81 vs Base 60 is timing.
+- **MR2:** Hafnia/Vortexa puts 2028+ at ~124 against the baseline's ~165 `[A]` (McQuilling plus orders since; different basis). Base MR growth 2028–29 (+4% / +2.5%) sits between; the gap is < 1 pp a year, below the minimum change.
 
 **Contracting and demolition log, Q4-26 so far** (reported deals; a minimum count):
 
 | Segment | Confirmed (broker tables) | Unconfirmed `[?]` | Demolitions |
 |---|---|---|---|
-| VLCC | 21: Scorpio 2 (Hengli, 2028, $135m); JP Morgan 2 (Hanwha, 320k, 2030, $133–133.5m; Intermodal wk 44 and Xclusiv 9 Nov; = "Global Meridian" in Xclusiv 2 Nov `[A]`); Venergy 2 + 2 options (Hengli, 306k, 2029); Bahri 3 (IMI; Xclusiv 2 Nov, size realigned from a misaligned table `[A]`); Stealth 2 (Hanwha, 320k, 2030, $133m); CSET 10 (6 COSCO HI Yangzhou + 4 DSIC, 309k, LNG-ready, 2029–30; Intermodal wk 45) | Up to 4 more at Hengli (Chinese press, 14 Oct; Venergy's 2 may be part of the 6 reported) | None |
-| Suezmax | 3 (Liquimar, 157k, New Hantong, $84m, 2029–30) | 2 at Hengli | None |
-| Aframax/LR2 | 8: Nanjing Tankers 4 (114k, DSIC, 2029); Stealth 2 (115k, HD Hyundai, $78m, 2029–30); Laskaridis 2 (114k, Hengli, 2028) | Up to 4 LR2 at Hengli | None |
-| LR1/Panamax | 6 (Emarat, 74k, New Hantong, 2029–30) | — | None |
-| MR | 16 (see register) + 2 × 40k (Kitanihon) | — | None |
+| VLCC | 27: Scorpio 2 (Hengli, 2028, $135m); JP Morgan 2 (Hanwha, 2030, $133–133.5m); Venergy 2 + 2 opt (Hengli, 2029); Bahri 3 (IMI); Stealth 2 (Hanwha, 2030, $133m); COSCO Shipping Energy 10 (6 COSCO HI Yangzhou $142m + 4 Dalian $147.25m, 2029–30; prices from Xclusiv 16 Nov); **DHT 1** (Hanwha, 2029, scrubber); **Advantage 2** (320k, Hanwha, $136m, 2029, options declared); **Thenamaris 2** (303k, New Times, $130m, 2030); **Neda 1 + 1 opt** (303k, New Times, 2030) | Up to 4 more at Hengli (Chinese press, 14 Oct) | None |
+| Suezmax | 7: Liquimar 3 (157k, New Hantong, $84m, 2029–30); **Teekay 2 + 2 opt** (157k, DH, $93m, 2030); **Arcadia 2** (157k, HD Hyundai, $98m, 2028–29, options declared) | 2 at Hengli | None |
+| Aframax/LR2 | 14: Nanjing Tankers 4 (114k, DSIC, 2029; = "CMG Nanjing 4 × 115k Dalian 2030" in Xclusiv 16 Nov `[A]`); Stealth 2 (115k, HD Hyundai, $78m); Laskaridis 2 (114k, Hengli, 2028); **Wah Kwong 2** (114k, Dalian, $74m, 2030); **Chartworld 2** (114k, New Hantong, 2029); **Aegean 2** (114k ice-class product, COSCO HI Yangzhou, 2030) | Up to 4 LR2 at Hengli | None |
+| LR1/Panamax | 8: Emarat 6 (74k, New Hantong, 2029–30); **GEM 2** (74k, K Shipbuilding, $66m, 2029, options) | — | None |
+| MR | 22: the 16 of 13 Nov + **JHI 2** (50k, K Shipbuilding, 2029) + **Stamford 4** (49.9k, Nantong CIMC, 2029; Intermodal; Xclusiv lists them as LPG `[?]`); + 2 × 40k (Kitanihon) | Yangzijiang Maritime 4 × 50k (Jiangsu Haifeng, $53m, 2029) may be the "Jiangsu Haifeng 4" of 13 Nov | None ≥ 25k (Xclusiv weeks 46–47: two small chemical tankers) |
 
-- **Contracting trigger (> 3% of a segment fleet in a quarter, vessel count):** not fired.
-  - VLCC 2.3% (2.8% with the unconfirmed); close, watch.
-  - Suezmax 0.5%; Aframax/LR2 0.6%; LR1 1.4%; MR 0.5%.
-- **Orderbook trigger (> 2 pp):** not testable on a consistent basis this run.
-  - VLCC on a vessel count: +21 orders − ~6 deliveries since 24 Oct ≈ +1.6 pp `[A]`.
-  - Re-test on Frontline's Q3 count (late Nov) and Hafnia's Q3 deck (18 Nov) for MR2.
+- **Contracting trigger (> 3% of a segment fleet in a quarter, vessel count, confirmed deals):** not fired.
+  - VLCC 27 ÷ ~918 = **2.9%** (3.4% with the unconfirmed): at the trigger; the next order fires it.
+  - Suezmax 1.1%; Aframax/LR2 1.1%; LR1 1.8%; MR 0.7%.
+- **Orderbook trigger (> 2 pp; Frontline vessel counts, 11 Aug → 19 Nov, total fleet):** **fired** for Suezmax (28.7% → 33.5%, +4.8 pp) and VLCC (33.5% → 36.2%, +2.7 pp); Aframax/LR2 17.8% → 17.2% (−0.6 pp).
+  - Tested: the VLCC schedule already held the orders (336), so no path moves. The Suezmax schedule rose 178 → 215, which lowers Base 2028–29 (see Crude tankers).
 - **Slippage:** not testable yet; the 2027 schedule above is the January reference.
 
 ### Fleet supply (fleet growth per segment and year; scrapping per scenario)
@@ -415,15 +395,14 @@ Updated 13 Nov. As-of date in each cell; `[?]` = not sourced. Fleet = total flee
 |---|---|---|---|
 | VLCC deliveries / exits from compliant trade | 62 / 5 | 125 / 10 | 106 / 25 |
 | VLCC growth of the compliant fleet | +7.5% (~757 → 814) | +14.1% (→ 929) | +8.7% (→ 1,010) |
-| Suezmax deliveries / exits (compliant growth) | 45 / 5 (+7.4%, ~539 → 579) | 60 / 10 (+8.6%) | 50 / 15 (+5.6%) |
+| Suezmax deliveries / exits (compliant growth) | **50 / 5 (+8.3%, ~539 → 584)** | **78 / 10 (+11.6%, → 652)** | **55 / 15 (+6.1%, → 692)** |
 | Aframax/LR2 deliveries / scrapping (net) | 60 / 15 (+3.5%) | 67 / 15 (+4.0%) | 55 / 20 (+2.6%) |
 | LR1/MR net growth (scrapping 1.5 / 1.0 / 1.5%) | +4% | +4% | +2% (LR1 ~+2%, MR ~+2.5%) |
 
-- **Compliant-fleet basis:** nominal fleet minus sanctioned ships; all deliveries enter compliant trade. VLCC ~757 compliant at start-2027 (917 − 160); Suezmax ~539.
-- **Exits consistent with each scenario's rates:** the VLCC demolition record of 38 (2018) came at earnings near opex; only 7 VLCCs were scrapped in 2022–26, and all 2026 VLCC/Suezmax removals were sanctioned ships. Base exits 5 / 10 / 25.
+- **Compliant-fleet basis:** nominal fleet minus sanctioned ships; all deliveries enter compliant trade. VLCC ~757 compliant at start-2027; Suezmax ~539.
+- **Exits consistent with each scenario's rates:** the VLCC demolition record of 38 (2018) came at earnings near opex; only 7 VLCCs were scrapped in 2022–26, and all 2026 VLCC/Suezmax removals were sanctioned ships. Base exits 5 / 10 / 25 (VLCC) and 5 / 10 / 15 (Suezmax; more likely if 2029 sits near cash breakeven).
 - **Product scrapping:** run-rate ~0.5–0.6% a year; Base uses 1.0–1.5% (LR1/MR) and 15–20 Aframax/LR2 a year.
 - **Scrapping by scenario `[A]`:** Bear VLCC 20 / 50 / 60 (near cash breakeven, as in 2018); Bull 5 / 5 / 10; Base as above.
-- **Q4 orders this run:** 2029 VLCC growth +8.1% → +8.7% (+0.65 pp), Aframax/LR2 2028–29 +0.2–0.4 pp. Both are below the minimum change on the rate.
 
 ### Balance check (demand − effective fleet growth, per segment, scenario and year)
 
@@ -431,113 +410,110 @@ Inefficiency is counted only in demand (ton-days).
 
 | pp change in tightness `[A]` | 2027 | 2028 | 2029 | Rate path consistent? |
 |---|---|---|---|---|
-| VLCC Bear (compliant basis; ~40 Iranian VLCCs back in 2027 and ~20 in 2028) | −8 − 10.8 = **−18.8** | 1 − 11.3 = **−10.3** | 2 − 4.3 = **−2.3** | Yes: 70 → 26 → 24, near Frontline's ~$24k cash breakeven, where 50–60 VLCCs scrapped a year is plausible (2018) |
+| VLCC Bear (compliant basis; ~40 Iranian VLCCs back in 2027 and ~20 in 2028) | −8 − 10.8 = **−18.8** | 1 − 11.3 = **−10.3** | 2 − 4.3 = **−2.3** | Yes: 70 → 26 → 24, at Frontline's $24.1k cash breakeven, where 50–60 VLCCs scrapped a year is plausible (2018) |
 | VLCC Base (compliant basis) | +1 − 7.5 = **−6.5** | 3 − 14.1 = **−11.1** | 2 − 8.7 = **−6.7** | Yes: 630 stub → 180 (Q4-27 70) → 50 → 36. 2029 is the trough at ~80% of parity, where exits of ~25 begin |
 | VLCC Bull (scrapping 5 / 5 / 10) | 5 − 7.5 = **−2.5** | 0 − 14.7 = **−14.7** | 1 − 10.2 = **−9.2** | **Flagged:** 480 → 150 → 90 needs crisis inefficiency to last through 2029 |
-| Suezmax Base (compliant basis) | 1 − 7.4 = **−6.4** | 3 − 8.6 = **−5.6** | 2 − 5.6 = **−3.6** | Yes: 400 stub → 115 → 44 → 30 (91% of parity) |
-| Suezmax Bear | −8 − ~8.3 = **~−16** | 1 − ~6.8 = **~−6** | 2 − ~4 = **~−2** | Yes: 50 → 27 → 25 |
-| Aframax/LR2 Base | 2 − 3.5 = **−1.5** | 2 − 4.0 = **−2.0** | 2 − 2.6 = **−0.6** | Yes: 210 stub → 65 (Q4-27 40) → 38 → 35 |
+| Suezmax Base (compliant basis) | 1 − 8.3 = **−7.3** | 3 − 11.6 = **−8.6** | 2 − 6.1 = **−4.1** | Yes: 400 stub → 115 → **39 → 27** (82% of parity, ~2k above cash breakeven) |
+| Suezmax Bear | −8 − ~9.2 = **~−17** | 1 − ~9.8 = **~−9** | 2 − ~4.5 = **~−2.5** | Yes: 50 → 27 → 25 (at cash breakeven; extra deliveries met by exits) |
+| Suezmax Bull (scrapping 5 / 5 / 10) | 5 − 8.3 = **−3.3** | 0 − 12.5 = **−12.5** | 1 − 6.8 = **−5.8** | **Flagged:** 300 → 96 → 62 needs crisis inefficiency through 2029 |
+| Aframax/LR2 Base | 2 − 3.5 = **−1.5** | 2 − 4.0 = **−2.0** | 2 − 2.6 = **−0.6** | Yes: 245 stub → 65 (Q4-27 40) → 38 → 35 |
 | LR1/MR Base | 4 − 4 − 3 (LR2s back to clean) = **−3** | 2 − 4 − 2 = **−4** | 2 − 2 = **0** | Yes: LR1 120 stub → 45 → 30 → 28; MR 62 → 37 → 25 → 22 |
 
 - **How 2028–29 were set:**
-  - Crude: Q4-27 exits at 70 (1.6× parity). A −11 pp year takes 2028 to ~50, and a further −7 pp takes 2029 to ~36 (~80% of parity).
+  - Crude: Q4-27 exits at 70 (1.6× parity). A −11 pp year takes VLCC 2028 to ~50, and a further −7 pp takes 2029 to ~36 (~80% of parity). Suezmax now follows the same trough depth (27 = 82% of parity) after its larger 2028 delivery year.
   - In the 2010–13 and 2017–18 delivery waves VLCC earnings fell to ~50–65% of newbuild parity `[E, background]`. Base stays above that history because ~18% of the fleet is sanctioned, Cape/Red Sea routing persists and restocking runs into 2028.
   - Products: the 2029 balance is about flat at the observed scrapping run-rate.
-- **Re-test this run:**
-  - The period market prices 36 months from December at 96–125% of Base. The term structure for 2028–29 sits at 0.81–1.18 × Base.
-  - New orders shift 2029 by < 1 pp.
-  - Licence talks remain inside Base's cap.
-  - **Kept.**
-- **Mid-cycle kept (VLCC 44 / Suezmax 33).** 2029 is the trough, not the norm: deliveries fall from 2030 and ~30% of the fleet is ≥ 20 years old at full delivery. The exit at mid-cycle values assumes a 2030–31 recovery; the IAF bridge should name it.
-- **Non-linearity:** the market starts at extreme utilisation (VLCC spot ~15× its 10-year average even after the correction). No published utilisation series was read `[?]`.
+- **Re-test this run:** the 36-month period market sits at 95–114% of Base; the term structure for 2028–29 at 0.82–1.41 × Base (Suezmax high on a sticky 3-yr). New VLCC orders shift 2029 by ~0.3 pp. Licence talks remain inside Base's cap. VLCC, Aframax/LR2 and product 2028–29 kept; Suezmax lowered.
+- **Mid-cycle kept (VLCC 44 / Suezmax 33).** 2029 is the trough, not the norm: deliveries fall from 2030 and ~28–30% of the crude fleet is ≥ 20 years old at full delivery (Frontline). The exit at mid-cycle values assumes a 2030–31 recovery; the IAF bridge should name it.
+- **Non-linearity:** the market starts at extreme utilisation (VLCC spot ~16× its 10-year average). No published utilisation series was read `[?]`.
 
 ## Signposts and monitoring
 
-| Signpost | Threshold (Bear / Bull) | Now (13 Nov) | Direction since 24 Oct |
+| Signpost | Threshold (Bear / Bull) | Now (28 Nov) | Direction since 13 Nov |
 |---|---|---|---|
-| Hormuz flows (Kpler, via oil BBB) | Bear ≥ 13 crude without escort · Bull < 8 crude for two weeks | 7.82 mb/d (week to 8 Nov; scope unclear, ~46% of pre-war); week to 4 Nov missing | Touched on an unlike series (oil BBB: not confirmed) |
-| Tanker attacks / STS | Bull: STS hub suspended | 37 ships attacked in October; tanker hit 10 Nov; Fujairah fixing continues | → Bull tail live; not suspended |
-| Saudi export infrastructure | Bull: facility hit with lasting loss | Houthi missiles damaged the Aramco Tower, Riyadh (8 Nov); no lost export barrels | → Bull, not crossed |
-| Iran–USA | Bear: deal > 60 days · Bull: new strikes | Strikes on hold (9 Nov; "no immediate plans"); Democrats won both chambers (Congress 3 Jan); Iran denies talks; blockade stays | → Bear (closer, not triggered) |
-| US licences for sanctioned tankers | Bear > 30 VLCCs approved · Base < 30 | Applications for ~50 ships of all types (Trafigura, Vitol, Mercuria, ADNOC); none granted (8 Nov) | → Bear (applications filed) |
-| Bab el-Mandeb tankers (PortWatch) | Bear > 18/d · Bull < 5/d | 6.9/d (2–8 Nov) | ↓ (−3.1/d); toward Bull |
-| VLCC 1-yr TC | Bear < 90k · Bull > 250k on all sources | 270 (Intermodal 6 Nov) / 254.25 (Compass 9 Nov) / 210 (Fearnleys 11 Nov) | ↓ (−4 to −10%); still above 250k on two of three |
-| VLCC segment average (info: stub) | — | 731.5 (6 Nov); ~565 est. (~11 Nov) | ↓ |
-| TD3C Q1-27 paper (TD3C TCE) | Bear < 300k · Base < 700k by end-Dec · Bull > 1m | ~417k `[A]` (BWET 13 Nov; 120–125 lots a month) | ↓↓ (−52%); Base signpost met early; 117k above Bear. Retest rule set |
-| TD34 (Gulf of Oman–China; info) | — | WS411 ≈ $430k (10 Nov) `[A]`; WS360 fixture (Fujairah/Japan) | ↓ (−35% since 23 Oct) |
-| Suezmax 1-yr TC | Suezmax 2027 → ~100 if < ~130k on Intermodal/Fearnleys | 170 (Intermodal) / 155 (Fearnleys) / 156.25 (Compass); *Amor* 15-month 160–180 | ↓ slightly; supports Base 2027 |
-| TD20 Q1-27 paper (info; thin) | Suezmax 2027 review if it falls further | Jan ~120k, Q1 ~84k `[A]` (45 lots) | ↓ (−28%); reviewed: kept (period market above Base) |
-| LR1 1-yr TC | Raise LR1 2027 if ≥ 65 on two sources and TC5 > 150k into December | 67 (Intermodal) / 68.5 (Compass); TC5 ~$212–227k | ↑ (+12%); watch |
-| USTR/China port fees | Bull: fees reinstated | Suspended to 9 Jan (USTR, 23:59 ET) / 10 Jan 2027 (China), Hanwha countermeasures included | Deferred two months |
-| China product exports | Bull for Pacific clean if quotas rise | Not read `[?]` | Open |
-| Russian diesel | Bear for MR if > 0.6 mb/d | Refining −30% (drones); export plan 2.15 Mt (Nov); US destinations dropped | Lower Russian exports; mildly Bull for MR/LR ton-miles |
-| Panama tanker transits | Bull for MR/LR1 ton-miles: < 10/d for two weeks | 12.1/d (2–8 Nov) | Normal |
-| VLCC orderbook/fleet | Bear > 40% of total fleet | ~34–36% `[A]` (count); 32.5% by dwt (12 Oct) | ↑ |
-| VLCC contracting per quarter | Bear > 3% of fleet (~27 ships) | Q4: 21 confirmed (2.3%) + ≤ 4 unconfirmed (2.8%) | ↑ close to trigger |
-| Aframax/LR2 orderbook | Bear > 25% of fleet | ~18.5% (vessels) `[A]`; 20.7% by dwt (12 Oct) | Base |
+| Hormuz flows (Kpler, via oil BBB) | Bear ≥ 13 crude without escort · Bull < 8 crude for two weeks | 9.25 mb/d (7 days to 24 Nov; 54% of pre-war) | ↑ from 7.82; away from Bull |
+| Tanker attacks / STS | Bull: STS hub suspended | Two tankers hit near Hormuz; projectile near a tanker west of Dubai (26 Nov); Fujairah fixing continues | → Bull tail live; not suspended |
+| Saudi export infrastructure | Bull: facility hit with lasting loss | Jazan refinery briefly disrupted (26 Nov); Ras Tanura drones intercepted (25 Nov); no lost export barrels | → Bull, not crossed |
+| Iran–USA | Bear: deal > 60 days · Bull: new strikes | No deal; Trump inclined to resume strikes after New Year (22 Nov); Iran wants the blockade lifted first | → Bull (closer); Bear no closer |
+| US licences for sanctioned tankers | Bear > 30 VLCCs approved · Base < 30 | None granted; OFAC may target 50–80 deals (S&P 10 Nov) | → Bear (pipeline named), not crossed |
+| Bab el-Mandeb tankers (PortWatch) | Bear > 18/d · Bull < 5/d | 8.3/d (16–22 Nov) | ↑ from 6.9; back in the Base band |
+| VLCC 1-yr TC | Bear < 90k · Bull > 250k on all sources | 250 (Intermodal 20 Nov) / 184.5 (Compass 23 Nov) / 180 (Fearnleys 25 Nov) | ↓ (−7% / −27% / −14% since the 13 Nov inputs) |
+| TD3C Q1-27 paper (TD3C TCE) | Bear < 300k · Bull > 1m | ~789k `[A]` (BWET 27 Nov; 160–185 lots a month) | ↑↑ (+89%); 211k below Bull |
+| VLCC segment average (info: stub) | — | 543.2 (20 Nov); ~558 est. (27 Nov) | ↑ from 521.9 (13 Nov) |
+| TD34 (Gulf of Oman–China; info) | — | WS336.94 ≈ $336k (27 Nov); TD34/TD3C 0.31 | ↓ then flat (WS411 on 10 Nov → 309 → 337) |
+| Suezmax 1-yr TC | Suezmax 2027 → ~100 if < ~130k on Intermodal and Fearnleys | 135 (Intermodal) / 140 (Fearnleys) / 116.5 (Compass) | ↓ (−21% / −10% / −25%); 5–10k above the signpost |
+| TD20 Q1-27 paper (info; thin) | Suezmax 2027 review if it falls below ~$80k | Q1 ~103k `[A]` (70 lots) | ↑ (+23%) |
+| Suezmax orderbook (new) | Bear for 2028–29 if > 36% of fleet | 215 ≈ 33.5% (Frontline 19 Nov) | ↑ (+33 since August); trigger fired; Base lowered |
+| LR1 1-yr TC | Raise LR1 2027 if ≥ 65 on two sources in December | 62 (Intermodal) / 53.5 (Compass); TC5 ~$207–221k | ↓; retest rule failed |
+| MR 1-yr TC (new) | Product watch call: lower if < 34 on two sources | 39.5 (Intermodal) / 34 (Compass) | ↓ (−9% / −14%) |
+| USTR/China port fees | Bull: fees reinstated | Suspended to 9 Jan (USTR, 23:59 ET) / 10 Jan 2027 (China) | → |
+| China product exports | Bull for Pacific clean if quotas rise | ~850 kb/d in October (−25%); 16 Mt quota left; November plans +25%, early loadings below October | Open |
+| Russian diesel | Bear for MR if > 0.6 mb/d | Russian runs 2.6–2.7 mb/d (half); November exports not verified | ↓ Russian exports; mildly Bull for MR/LR ton-miles |
+| Panama tanker transits | Bull for MR/LR1 ton-miles: < 10/d for two weeks | 12.7/d (16–22 Nov) | Normal |
+| VLCC orderbook/fleet | Bear > 40% of total fleet | 332 ≈ 36.2% (Frontline 19 Nov) | ↑ (+2.7 pp since August) |
+| VLCC contracting per quarter | Bear > 3% of fleet (~28 ships) | Q4: 27 confirmed (2.9%) + ≤ 4 unconfirmed (3.4%) | ↑ at the trigger |
+| Aframax/LR2 orderbook | Bear > 25% of fleet | 216 ≈ 17.2% (Frontline 19 Nov) | ↓ (−0.6 pp) |
 | VLCC exits from compliant trade | Bear ≥ 50 a year near cash breakeven · Bull ≤ 5 | None reported in Q4 | Base needs 10 (2028) and 25 (2029) |
-| Product and Aframax/LR2 scrapping | Bear < 0.5% a year from 2028 at parity · Bull > 3% | ~0.5–0.6% a year (2026); none reported in Q4 | Base needs 1.0–1.5% / 15–20 |
-| Product orderbook for 2029 | Bear > 15m dwt · Bull < 10m dwt | ~13m dwt `[A]` | Rising |
-| LR2s trading dirty | Bear for clean < 40% | > 50% dirty (Signal, 15 Oct); no new data `[?]` | → (Aframax correction may pull LR2s back to clean) |
-| LR1 contracting and orderbook | Bear for LR1 > 16% or Q4 orders > 3% | ≈ 15%; Q4 orders 6 (1.4%) | Watch |
-| AG VLCC fixtures / list (Fearnleys) | Bull: sharp fall in liftings | 45 fixed in the week (−5); 99 available in the MEG next 30 days (+1) (11 Nov) | → Base |
-| Cape of Good Hope tankers (info) | — | 15.9/d (2–8 Nov) | ↓ (Atlantic correction) |
+| Product and Aframax/LR2 scrapping | Bear < 0.5% a year from 2028 at parity · Bull > 3% | ~0.5–0.6% a year (2026); none ≥ 25k in Q4 | Base needs 1.0–1.5% / 15–20 |
+| Product orderbook for 2029 | Bear > 15m dwt · Bull < 10m dwt | ~13m dwt `[A]`; Hafnia/Vortexa MR 0.8m dwt for 2029 | → |
+| LR2s trading dirty | Bear for clean < 40% clean LR2s | ~12% of the Aframax/LR2 fleet trades clean (Gibson 20 Nov) | → more LR2s dirty |
+| LR1 contracting and orderbook | Bear for LR1 > 16% or Q4 orders > 3% | ≈ 15.5%; Q4 orders 8 (1.8%) | Watch |
+| AG VLCC fixtures / list (Fearnleys) | Bull: sharp fall in liftings | 49 fixed in the week (−7); 98 available in the MEG next 30 days (25 Nov) | → Base |
+| Cape of Good Hope tankers (info) | — | 18.1/d (16–22 Nov) | ↑ |
 
-**Watch before the next update (stale after 4 Dec):**
-- Xclusiv 16 and 23 Nov (the VLCC, Suezmax and Aframax levels behind the stub).
-- BWET Q1 TD3C/TD20 contracts and Fearnleys/Intermodal/Compass 1-yr TC, for the two retest rules (VLCC Q1, LR1).
-- US licences for sanctioned tankers (number of VLCCs).
-- Trump–Xi meeting (~18–19 Nov) and any USTR notice before 9 Jan.
-- Attacks on STS and Saudi infrastructure; any US decision before 3 Jan.
-- Hafnia Q3 deck (18 Nov; product orderbook by year); Frontline Q3 orderbook (late Nov).
-- New Oil Market BBB after OPEC+ (29 Nov).
+**Watch before the next update (stale after 28 Dec):**
+- OPEC+ 29 Nov and any oil note (30 Nov) that flags shipping.
+- Xclusiv 30 Nov and 7 Dec (the December levels behind the stub).
+- BWET Q1 TD3C/TD20 contracts and the three 1-yr TC sources (Suezmax signpost < 130k; MR < 34).
+- Q4 VLCC contracting against the 3% trigger (27 confirmed).
+- US licences for sanctioned tankers; US–Iran decisions before and after New Year; attacks on STS and Saudi infrastructure.
+- USTR notice before 9 Jan.
 
 ## For IAF
 
 - **Stub Q4-26 open days (market basis):**
 
-| Segment | Stub Q4-26 | Δ vs 24 Oct | Nov–Dec market level `[A]` |
+| Segment | Stub Q4-26 | 13 Nov value | December 2026 level `[A]` (open days) |
 |---|---|---|---|
-| VLCC | **630** | −70 | ~450–520 |
-| Suezmax | **400** | −65 | ~240–250 |
-| Aframax | **210** | −95 | ~140 |
-| LR2 | **170** | −50 | ~125 |
-| LR1 | 120 | — | ~100–110 |
-| MR | **62** | +7 | ~56 |
+| VLCC | 630 | 630 | ~530 |
+| Suezmax | 400 | 400 | ~280 |
+| Aframax | **245** | 210 | ~210 |
+| LR2 | **190** | 170 | ~170 |
+| LR1 | 120 | 120 | ~110 |
+| MR | 62 | 62 | ~46 |
 
-  - The stub is a quarter average, and October (realised) sits well above November–December. Open days that fall from mid-November should use the Nov–Dec level, or the company's own stub factor on the quarter mark.
+  - The stub is a quarter average, and October (realised) sits well above December. Open days from 1 December should use the December level, or the company's own stub factor on the quarter mark.
   - Booked days stay at booked rates.
-- **2027–2029, Year-1 quarters and mid-cycle unchanged, so V_T is unchanged.** Asset values "now" rose 0–6% (Xclusiv 9 Nov).
+- **2027, the Year-1 quarters and mid-cycle are kept, so V_T is kept.** Suezmax Base 2028 44 → 39 and 2029 30 → 27 (Bull 108 → 96, 70 → 62) change Years 2–3 for Suezmax owners. Asset values "now" rose 0–6% (Xclusiv 23 Nov).
 - **Flags for valuation:**
-  - VLCC Q1-27 Base (400) is above the traded Q1 paper (segment-equivalent ~$220–375k), so test the Q1 open days at ~300 as a sensitivity.
-  - LR1 2027 may be raised at the next run (period at 133–136% of Base).
-- **CAPT (on hold):** Suezmax and Aframax/LR2 open-day marks fell (Nov–Dec ~245 / ~140). The *Amor* TC at 120–136% of Base supports the Base Suezmax 2027. No path change.
-- **Hafnia:** LR2 stub down 50, MR up 7, LR1 kept. 2027+ unchanged; LR1 upside flag.
-- **Growth-capex hurdle:** unchanged. A VLCC newbuild at $131.5m needs ~$57k/day sustained to earn k = 12%; Base mid-cycle is 44. Hanwha's 2030 slots at $133m confirm the price.
+  - VLCC Q1-27 Base (400) now sits at the traded Q1 paper on the benchmark basis; at the TD34 ratio the paper implies ~245, so the Q1 sensitivity at ~300 stays useful.
+  - Suezmax Q1-27 Base (230) is above the thin TD20 paper (~140–195).
+- **CAPT (on hold):** Aframax/LR2 stub 210 → 245; Suezmax 2028–29 lower (39 / 27); December levels Suezmax ~280, Aframax/LR2 ~210.
+- **Hafnia:** product paths and the LR1 and MR stubs kept; the LR2 stub rose 170 → 190, but Hafnia has no open LR2 days. Its open-day marks move from the Nov–Dec levels (LR1 105, MR 56) to the December levels (LR1 ~110, MR ~46) for the remaining December days only.
+- **Growth-capex hurdle:** a VLCC newbuild at $131.7m needs ~$57k/day sustained to earn k = 12%; Base mid-cycle is 44. Q4 orders at $130–147m (Hanwha 136, New Times 130, COSCO 142–147) confirm the price; Suezmax orders at $93–98m against the $90.7m benchmark.
 
 ## Change log
 
-- **18 Nov 2026 — leading-view note (skill 2026-11-18.1, method change), kept unchanged:** market-first hierarchy (traded FFA, then assessed TC, then shares): the assessed TC premium is contradicted by the traded market and the shares (−15 to −25%); LR1 watch; Oil BBB 18 Nov (crack 2027 70 → 64) read.
-- **13 Nov 2026 (update; port-fee deadline, *Amor*):** stub re-marked after the post-midterm crude correction (VLCC 700 → 630, Suezmax 465 → 400, Aframax 305 → 210, LR2 220 → 170, MR 55 → 62; LR1 kept); "now" values re-marked; port fees suspended to 9/10 Jan 2027 (no effect). The Year-1 FFA trigger fired (TD3C Q1 −52%, TD20 −28%) and was tested: 2027–29 and mid-cycle kept because the period market (99–136% of Base) disagrees; retest rules for VLCC Q1 and LR1 set. No Base path moved.
-- **24 Oct 2026 (update):** stub re-marked (VLCC 850 → 700, Aframax 245 → 305) on the new stub method (October segment average + paper path); period market tested over the months a charter runs; paths kept.
+- **28 Nov 2026 — weekly update (skill 2026-11-18.1), BBB changed:** Suezmax Base 2028 44 → 39, 2029 30 → 27, Bull 108 → 96, 70 → 62 (Frontline orderbook 215 vs 178 in the schedule; orderbook trigger fired); stub Aframax 210 → 245, LR2 170 → 190; values re-marked (Xclusiv 23 Nov). Year-1 FFA (TD3C Q1 +89%) and 1-yr TC (−20%) triggers tested: 2027 kept. VLCC and LR1 retest rules closed unmet; L2-assessed weight halved.
+- **18 Nov 2026 — leading-view note (skill 2026-11-18.1, method change), kept unchanged:** market-first hierarchy; the assessed TC premium was contradicted by the traded market and the shares; LR1 watch; Oil BBB 18 Nov read.
+- **13 Nov 2026 (update; port-fee deadline, *Amor*):** stub re-marked after the post-midterm crude correction (VLCC 700 → 630, Suezmax 465 → 400, Aframax 305 → 210, LR2 220 → 170, MR 55 → 62); port fees suspended to 9/10 Jan 2027; Year-1 FFA trigger (TD3C Q1 −52%) tested; no Base path moved.
 
 ## Appendix: sources
 
 | Source | Content (raw values) | Observed / published |
 |---|---|---|
-| `docs/oil-market-bbb.md` | Interface and "For downstream skills": Base Brent 2027 84; disruption status; Kpler Hormuz 7.82 mb/d; FGE; Vortexa Gulf product loadings ~3 mb/d; Russian refining −30%; attacks; Brent–WTI | 11 Nov 2026 |
-| [Holland & Knight, "USTR Extends Section 301 Maritime Fee, Cargo Handling Equipment Duty Suspension to January 9"](https://www.hklaw.com/en/insights/publications/2026/11/ustr-extends-section-301-maritime-fee) | USTR proposal 23 Oct; final notice effective 9 Nov, Federal Register 10 Nov (doc. 2026-22867); suspension to 23:59 ET 9 Jan 2027 / HTS date 10 Jan 2027; Annexes I–III fees and Annex V.A duties; ~60 comments; "will consider before January 10, 2027" | Nov 2026 |
-| [Shipping Telegraph, "US and China extend pause on reciprocal port fees by two months"](https://shippingtelegraph.com/port-news/us-and-china-extend-pause-on-reciprocal-port-fees-by-two-months/) | USTR (Greer) and China MoT (9 Nov, State Council, eighth round of consultations): both suspensions to 9/10 Jan 2027; China's probe suspended | 10 Nov |
-| [Maritime Executive, "China follows US in continuing suspension of fees on shipping"](https://maritime-executive.com/article/china-follows-us-in-continuing-suspension-of-fees-on-shipping) (search summary) | China also extends suspension of Hanwha Ocean countermeasures and critical-mineral waivers | ~10 Nov (secondary) |
-| [Gibson, "Mid Term Fallout"](https://www.gibsons.co.uk/report/mid-term-fallout/) | Midterms (Democrats both chambers); December tanker FFA −27%; regional commentary. Table (eco, non-scrubber, 5 Nov): TD3C WS1,221 / $1,366,000, Q4 FFA WS1,065 / $1,177,000; TD20 WS430 / $238,750, Q4 $297,000; TD25 WS399 / $115,750, Q4 $155,250; TC1 WS1,005 / $308,250; TC5 WS1,025 / $227,250, Q4 $184,750; TC18 $70,750, Q4 $51,000; TC7 $71,750, Q4 $70,000. Bunkers Fujairah 869, Singapore 855, Rotterdam 717 $/t. Clean text "TC1 75 × WS400 / TC5 55 × WS450" conflicts with its table (not used) | 5 Nov / 6 Nov |
-| [Baltic Exchange tanker report week 45](https://www.balticexchange.com/en/data-services/WeeklyRoundup/tanker/news/2026/tanker-report-week-45.html) (in-app browser) | TD3C WS1,220.63 / $1,303,616; TD34 WS586.43 / $619,969; TD15 WS564.38 / $561,731; TD22 < $58m / ~$451,000; TD20 WS430 / ~$224,500; TD27 WS382.22 / ~$198,400; TD33 WS292.78 / ~$172,200; TD6 WS664.44 / ~$513,400; TD7 WS350 / ~$242,600; TD19 WS300 / ~$100,300; TD26 WS408 / ~$122,000; TD9 WS397 / ~$111,100; TD25 WS399 / ~$107,500; TD28 $10.15m / ~$206,200; TC1 WS1,005 / $292,000; TC20 $19.29m / $297,300; TC15 $9.25m / $79,200; TC5 WS1,025 / $212,300; TC8 $14.75m / $223,700; TC17 WS896 / $113,900; TC2 $13,600; TC14 $60,800; TC21 $60,600; MR Atlantic basket $72,000 (from $82,100); TC6 $88,100; TC23 $78,500. Week 46 not published at writing (404) | 6 Nov |
-| Xclusiv Shipbrokers Weekly, 26 Oct / 2 Nov / 9 Nov (PDFs via Hellenic Shipping News) | Segment averages: VLCC 761,352 / 829,398 / 731,473; Suezmax 638,377 / 570,090 / 339,785; Aframax 336,059 / 303,147 / 175,504. VLCC routes 9 Nov: MEG–China 1,285,922, WAF–China 493,106, USG–China 415,390. Suezmax routes 9 Nov: WAF–Cont 207,106, BSea–Med 472,463, MEG–Med 672,326, Guyana–ARA 186,278. Aframax routes 9 Nov: North Sea 219,773, Kuwait–Singapore 385,505, Carib–USG 89,559, SEA–Aus 174,820, Cross-Med 92,619, USG–UKC 83,176, ECMex–USG 97,129. Products 9 Nov: TC1 294,560, TC15 73,546, TC20 292,594, TC5 212,207; MR Atlantic 72,782, Pacific 85,542. Values 9 Nov: newbuild 131.5 / 90.5 / 78 / 62.5 / 52.5; VLCC resale 230, 5-yr 210, 10-yr 190; Suezmax 150 / 130 / 115; Aframax 105 / 90 / 77; MR2 60 / 53 / 43. S&P (*Rising Sun 1* $126m, *Sponde* $110m, *Haima* $65m, MR2 resales). Newbuilding tables (sizes and buyers realigned `[A]`); no tanker demolitions | Data to 23 Oct / 30 Oct / 6 Nov |
-| Intermodal Weekly Market Report weeks 44 and 45 (PDFs via Hellenic Shipping News) | 1-yr / 3-yr TC, rebuilt row by row (each row checks on its 2024/2025 averages and diff): 6 Nov VLCC 270,000 / 125,000; Suezmax 170,000 / 77,250; Aframax 100,000 (−2,500) / 53,250; Panamax/LR1 67,000 (+7,000) / 39,500; MR 43,000 (+2,000) / 27,750; Handy 31,250 / 19,000. 30 Oct: VLCC 270,000 (−25,000) / 125,000 (−4,000); Suezmax 170,000; Aframax 102,500 / 53,250; Panamax 60,000; MR 41,000 / 27,250. Newbuilding: JP Morgan 2 VLCC Hanwha $133m 2030; Venergy 2 + 2 × 306k Hengli 2029; CSET 6 + 4 VLCC (COSCO Yangzhou, DSIC) 2029–30; Stealth 2 VLCC Hanwha $133m 2030 and 2 LR2 HD Hyundai $78m 2029–30; Laskaridis 2 LR2 Hengli 2028; Leon 2 × 50k COSCO Guangdong $52.9m 2029. 5-yr values November average: VLCC 220, Suezmax 150, Aframax 95, LR1 75 | Data to 30 Oct / 6 Nov |
-| Compass Maritime Weekly, 9 Nov (PDF) | 12-month TC: VLCC 254,250 (253,250 last week); Suezmax 156,250; Aframax 86,250; LR1 68,500; MR 39,500. Deliveries 2026 / 2027 / 2028: VLCC 5 / 68 / 107; Suezmax 8 / 50 / 78; Aframax 16 / 81 / 82; Panamax 3 / 30 / 20. S&P to ADNOC L&S: *Eurospirit* $153m, *Olympic Lady* ~$185m, *Sponde* $110m, *Zouzou N* $103m. Values table misaligned (not used) | 9 Nov |
-| Fearnleys Weekly week 46 (fearnpulse.com, in-app browser) | VLCC commentary (TD22 $41.67m Baltic; $36m report denied; TD34 WS411; Fujairah/Japan WS360; $350–400k/day); Suezmax and Aframax commentary. Spot WS: MEG/West 625, MEG/Japan 1,025, MEG/Singapore 1,050, WAF/FEast 375, WAF/USAC 300, Sidi Kerir/WMed 390, N.Afr/Euromed 270, UK/Cont 250, Caribs/USG 285. 1-yr TC eco/scrubber: VLCC 210,000 (−10,000), Suezmax 155,000 (−10,000), Aframax 95,000 (−5,000). VLCCs fixed 45, available MEG 99. Newbuild 130 / 87 / 74 / 49.5; 5/10-yr VLCC 215 / 190, Suezmax 135 / 110, Aframax/LR2 94.5 / 77. "Brent Spot" not used | 11 Nov |
-| Amplify BWET holdings (in-app browser) | TD3C lots / value: Nov 127 / $25,920,319; Dec 122 / $19,724,960; Jan 120 / $11,316,600; Feb 125 / $10,074,375; Mar 125 / $9,556,875 → $204.10 / 161.68 / 94.31 / 80.60 / 76.46 per t → TCE ≈ 1,094 / 855 / 476 / 399 / 376k `[A]` ((price × 270,000 − $2.6m) ÷ 48). TD20: Nov 45 / $2,947,995; Dec 20 / $1,205,000; Jan 45 / $2,230,245; Feb 45 / $1,729,980; Mar 45 / $1,469,745 → $65.51 / 60.25 / 49.56 / 38.44 / 32.66 per t → TCE ≈ 181 / 161 / 120 / 78 / 55k `[A]` (3.826 × price − 69.6, fitted on the 24 Oct conversions) | Holdings 13 Nov |
-| IMF PortWatch API | Daily tanker transits and capacity (weekly averages above) | To 8 Nov |
-| [gCaptain / Bloomberg, "Oil traders in talks with US to get sanctioned ships back to sea"](https://gcaptain.com/oil-traders-in-talks-with-us-to-get-sanctioned-ships-back-to-sea/) | Trafigura, Vitol, Mercuria, ADNOC seek licences for ~50 of ~1,600 sanctioned ships; none granted; US-sanctioned ships 1,568 incl. 462 crude tankers (4 Nov) | 8 Nov |
-| CAPT announcement via `docs/capt-analysis.md` (news note 8 Nov) | *Amor* (2026 dual-fuel Suezmax) 15-month TC from Nov 2026, revenue $73.1–82.2m (~$160–180k/day gross), subject to vetting | 6 Nov |
-| Carried from earlier baselines (details in git) | Frontline Q2 release (orderbook 304 / 182 / 221; age shares); Allied (fleet counts); Hafnia Q2 deck (dwt schedule); BRS/Clarksons/Signal (VLCC schedule); BIMCO, Drewry, Galbraiths (scrapping, sanctioned shares); McQuilling via Scorpio 20-F; Gibson 16 Oct (sanctioned by segment); Xclusiv 12 Oct (dwt orderbook ratios, deliveries) and 19 Oct (Signal product data, Liquimar, Emarat); Splash247 20 Oct (licence programme counts); Clarksons shuttle model; Argus (LR2 switching) | Feb–Oct 2026 |
-| Rejected or not used | Gibson clean text WS400/450 (conflicts with its table and the Baltic). Compass values table (misaligned). Intermodal LR1 5-yr November average 75 (+10%, single source; held). Xclusiv TC2/TC6 text (template error). Fearnleys "Brent Spot". Clarksons "2027 USG–China FFA $213k" from search (undated) | — |
+| `docs/oil-market-bbb.md` | Interface, readers note, change log, crude-supply and refining drivers: Brent Base 80 / 73 / 72, mid-cycle 70; crack 58 / 41 / 33 (2027 was 64, 2028 was 48); jet 48 / 33; Kpler Hormuz 9.25 mb/d (to 24 Nov); IEA Gulf exports 18.4 / crude 15.0 (October); Russian runs 2.6–2.7 mb/d; Brent–WTI front 12.36, G27 8.88, 2027 strip 4.5; OPEC+ 29 Nov expected hold | 28 Nov 2026 |
+| Amplify BWET holdings (in-app browser) | TD3C lots / value: Nov 127 / $27,779,726; Dec 137 / $26,995,576; Jan 160 / $27,972,000; Feb 185 / $26,665,900; Mar 185 / $24,148,975 → $218.74 / 197.05 / 174.83 / 144.14 / 130.53 per t → TCE ≈ 1,176 / 1,054 / 929 / 757 / 680k `[A]` ((price × 270,000 − $2.6m) ÷ 48). TD20: Nov 45 / $3,064,545; Dec 25 / $1,619,125; Jan 70 / $3,924,550; Feb 70 / $3,084,480; Mar 70 / $2,467,570 → $68.10 / 64.77 / 56.07 / 44.06 / 35.25 per t → TCE ≈ 191 / 178 / 145 / 99 / 65k `[A]` (3.826 × price − 69.6) | Page dated 30 Nov (prices ~27 Nov) |
+| [Baltic Exchange tanker reports weeks 46–48](https://www.balticexchange.com/en/data-services/WeeklyRoundup/tanker/news/2026/tanker-report-week-48.html) (in-app browser) | Week 48 (27 Nov): TD3C WS1,033.75 / $1,100,100; TD34 WS336.94 / $336,098; TD15 WS300 / $279,851; TD22 $36.5m / $270,834; TD20 WS380 / ~$197,600; TD27 WS389.44 / ~$206,400; TD33 WS328.89 / ~$203,100; TD6 WS454.78 / ~$334,900; TD7 WS352.5 / ~$253,300; TD19 WS397.5 / ~$163,100; TD26 WS961.11 / ~$318,700; TD9 ~WS796 / ~$263,750; TD25 ~WS501 / ~$147,489; TD28 $7.57m / ~$147,900; TC1 WS1,053 / $309,400; TC20 $18.59m / $288,600; TC15 $7.73m / $61,200; TC5 WS994 / $206,900; TC8 $14.44m / $221,900; TC17 WS921 / $118,800; TC2 WS153 / $6,600; TC14 WS336 / $44,800; TC21 $1.11m / $41,200; MR Atlantic basket $36,400 → $52,300; TC6 $61,100; TC23 $48,700; BDTI 5,109. Week 47 (20 Nov): TD3C WS1,015.63 / $1,079,794; TD34 WS309.38 / $305,337; TD20 WS330.56 / $165,677; TD25 WS596 / $180,100; TD26 WS631.11 / $219,200; TD9 WS623 / $197,400; TD7 WS288.33 / $183,937; TD19 WS352.22 / $134,100; TC1 $308,200; TC5 $206,800; MR basket $60,600 → $37,000. Week 46 (13 Nov): TD3C WS1,014.38 / $1,078,714; TD34 WS310.71 / $307,160; TD20 WS307.22 / $151,300; TD25 WS295 / $71,700; TD7 $141,300; TD19 $86,000. Week-47 TD25/TD26/TD7/TD19 Friday levels differ from the week-48 "previous" levels (~WS618 / 1,001 / 317 / 382); the latter are used for 27 Nov | 13 / 20 / 27 Nov |
+| [Gibson weekly](https://www.gibsons.co.uk/report/long-haul-by-default/) "Long Haul by Default", "Cracks are showing", "Crude Correction" (curl) | Eco, non-scrubber TCE (26 / 19 / 12 Nov): TD3C $1,152,250 / 1,130,000 / 1,128,500, Q4 FFA $1,224,500 / 1,196,750 / 1,127,500; TD20 $209,750 / 177,250 / 160,000, Q4 $298,750 / 297,250 / 286,750; TD25 $157,000 / 192,250 / 76,250, Q4 $181,500 / 180,000 / 158,000; TC1 $326,000 / 323,750 / 313,000; TC5 $221,000 / 220,000 / 223,250, Q4 $210,000 / 199,250 / 183,250; TC18 $52,750 / 35,250 / 66,000, Q4 $50,250; TC7 $36,000 / 46,750 / 67,500, Q4 $60,250. Bunkers 26 Nov: Fujairah VLSFO 791, Singapore 801, Rotterdam 667 $/t. Text: ~12% of Aframax/LR2 fleet clean; MRs 55% of clean cargo; 116 MRs and 73 LR2s delivered YTD, 163 MRs and 82 LR2s due to end-2027; ~15 clean tankers attacked; China CPP ~850 kb/d (Oct), 16 Mt quota left; 35 VLCC and 43 Suezmax deliveries YTD (13 Nov); IEA October surplus 1.7 mb/d. Clean text "TC1 75 × WS400 / TC5 55 × WS425" conflicts with its table (not used) | 13 / 20 / 27 Nov |
+| Fearnleys Weekly week 48 (fearnpulse.com, in-app browser) | VLCC: Fujairah/East WS332.5, Fujairah/Korea WS335; list thinned; 49 fixed, 98 available. Spot WS: MEG/West 650, MEG/Japan 1,050, MEG/Singapore 1,075, WAF/FEast 310, WAF/USAC 375, Sidi Kerir/WMed 390, N.Afr/Euromed 385, UK/Cont 350, Caribs/USG 875. 1-yr TC eco/scrubber: VLCC 180,000 (−10,000), Suezmax 140,000 (−10,000), Aframax 75,000 (−17,500). Newbuild 130 / 87 / 74 / 49.5; 5/10-yr VLCC 215 / 190, Suezmax 140 / 120, Aframax/LR2 96.5 / 79. "Brent Spot" not used | 25 Nov |
+| Xclusiv Shipbrokers Weekly, 16 and 23 Nov (PDFs via Hellenic Shipping News) | Segment averages 13 / 20 Nov: VLCC 521,923 / 543,172; Suezmax 227,213 / 251,148; Aframax 142,605 / 220,088. VLCC routes 20 Nov: MEG–China 1,088,938, WAF–China 282,130, USG–China 258,447. Suezmax 20 Nov: WAF–Cont 182,348, BSea–Med 319,947, MEG–Med 619,413, Guyana–ARA 177,037. Aframax 20 Nov: North Sea 214,162, Kuwait–Singapore 320,372, Carib–USG 290,451, SEA–Aus 111,499, Cross-Med 152,102, USG–UKC 188,145, ECMex–USG 334,245. Products 20 Nov: TC1 308,433, TC15 60,040, TC20 286,931, TC5 205,643; MR Atlantic 36,379 (60,617 on 13 Nov), Pacific 56,167 (83,711). TC2/TC6/TC8 text repeats TC1/TC5/TC20 (template error, not used). Values 23 Nov: newbuild 131.7 / 90.7 / 78.0 / 62.5 / 52.5; VLCC resale 236, 5-yr 213.3, 10-yr 190; Suezmax 159.3 / 138.3 / 120; Aframax 108.3 / 91.3 / 77; MR2 62 / 53.7 / 43.7 (16 Nov: 212.5 / 135 / 91 / 53.5). Newbuilding tables (sizes and buyers realigned `[A]`); no tanker demolitions ≥ 25k | Data to 13 / 20 Nov |
+| Intermodal Weekly Market Report weeks 46 and 47 (PDFs via Hellenic Shipping News) | 1-yr / 3-yr TC, rebuilt row by row (each row checks on its 2024/2025 averages and diff): 20 Nov VLCC 250,000 (−5,000) / 107,500; Suezmax 135,000 (−12,500) / 77,000; Aframax 80,000 (−10,000) / 50,000; Panamax/LR1 62,000 (−4,250) / 39,500; MR 39,500 (−4,000) / 27,250; Handy 32,500 / 20,000. 13 Nov: VLCC 255,000 / 107,500 (from 125,000); Suezmax 147,500 / 77,000; Aframax 90,000 / 53,000; LR1 66,250 / 39,500; MR 43,500 / 28,000. Newbuilding: DHT 1 VLCC Hanwha 2029; JHI 2 × 50k K Shipbuilding 2029; Advantage 2 × 320k Hanwha $136m 2029; Thenamaris 2 × 303k New Times $130m 2030; Neda 1 + 1 × 303k New Times 2030; Teekay 2 × 157k DH $93m 2030; Aegean 2 × 114k COSCO Yangzhou 2030; GEM 2 × 74k K Shipbuilding $66m 2029; Stamford 4 × 49.9k Nantong CIMC 2029. Newbuild prices 20 Nov 132 / 91 / 79.5 / 52.5. Best Oasis second cash buyer (after GMS) with OFAC approval for sanctioned tonnage. Brazil feature (ANP 4.71 mb/d Sep; exports Jan–Oct +21.9%) | Data to 13 / 20 Nov |
+| Compass Maritime Weekly, 16 and 23 Nov (PDFs) | 12-month TC 23 Nov (16 Nov): VLCC 184,500 (234,000); Suezmax 116,500 (136,250); Aframax 61,500 (61,250); LR1 53,500 (53,500); MR 34,000 (36,500). VLCC spot Brazil/China 275k, USG/China 260k, WAF/China 280k (week before 350 / 310 / 350k). Deliveries 2026 / 2027 / 2028: VLCC 5 / 68 / 107; Suezmax 8 / 50 / 78; Aframax 16 / 81 / 82; Panamax 3 / 30 / 20. S&P: *Bangladesh Prosperity* $210m (Sinokor), *Olympic Lady* $185m; ~90+ VLCCs sold in 2026 vs 50+ in 2025. Values table misaligned (realigned VLCC and Suezmax only) | 16 / 23 Nov |
+| [Frontline Q3 2026 release](https://www.sec.gov/Archives/edgar/data/913290/000091957426008221/p15160196_exh-1.htm) (SEC 6-K exhibit) | Orderbook 332 / 215 / 216 (VLCC / Suezmax / Aframax-LR2), 27.0% of the fleet; ≥ 20 years 18.4% / 21.7% / 22.1% now, 27.9% / 29.8% / 38.6% at full delivery. Q3 spot TCE 148,500 / 102,500 / 67,800. Q4 spot booked 562,600 (68%) / 324,300 (69%) / 190,800 (68%). Cash breakeven next 12 months 24,100 / 25,200 / 20,600. Suezmax (2016) 3-yr TC at $80,000 from October. Market view: loadings above pre-war, time at sea at records | 19 Nov (filed 20 Nov) |
+| Hafnia Q3 2026 (Baird Maritime, Finviz summaries) | Q4: 74% of earning days at $55,148 (13 Nov); LR1 64% at $97,841; MR 71% at $49,678; 10 MRs on order (2028–29). Orderbook by year from the deck (via register, 18 Nov): MR 6.4 / 5.1 / 5.4 / 0.8m dwt 2026–29 | 18 Nov |
+| IMF PortWatch API | Daily tanker transits and capacity (weekly averages above) | To 22 Nov |
+| Yahoo Finance (connector) | Closes 18 → 27 Nov: FRO 44.41 → 47.66; DHT 20.80 → 21.83; TNK 85.82 → 88.46; INSW 97.73 → 102.56; STNG 78.79 → 79.87; HAFN 8.92 → 8.97; TRMD 32.26 → 33.76; S&P 500 7,323.6 → 7,297.5. FRO 28 Oct 55.53 (−14% in a month vs S&P −6%): the 15% peer trigger did not fire | 27 Nov |
+| S&P Global via search summary (article 403) and gCaptain/Bloomberg | OFAC may target 50–80 sanctioned-tanker deals, case by case; 1,225 tankers sanctioned by US/UK/EU at end-September; ~50 ships in licence talks (Trafigura, Vitol, Mercuria, ADNOC); none granted | 8–10 Nov (secondary) |
+| Carried from earlier baselines (details in git) | Allied (fleet counts); Hafnia Q2 deck (dwt schedule); BRS/Clarksons/Signal (VLCC schedule); BIMCO, Drewry, Galbraiths (scrapping, sanctioned shares); McQuilling via Scorpio 20-F; Gibson 16 Oct (sanctioned by segment); Xclusiv 12 Oct (dwt ratios); Splash247 20 Oct (licence counts); Clarksons shuttle model; USTR/China port-fee notices (9–10 Nov) | Feb–Nov 2026 |
+| Rejected or not used | Gibson clean text WS400/425 (conflicts with its table and the Baltic). Compass Aframax/MR values (misaligned). Intermodal LR1 5-yr November average 75 (single source; held). Xclusiv TC2/TC6/TC8 text (template error). Fearnleys "Brent Spot". Xclusiv's "LPGC" label on Stamford's 4 × 49.9k (Intermodal says MR tankers) | — |
