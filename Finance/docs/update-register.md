@@ -41,7 +41,7 @@ Kept by the `update-chain` skill; checked by
 | oil | docs/oil-market-bbb.md | oil-market-bbb | market | 2026-11-28 | 2026-11-28 | shipping, var | 2026-12-28 | 2026-11-26.1 | 18 Nov futures update (skill 2026-11-18.2: futures default + options odds): Base Brent 2027 84 → 80, 2028 77 → 73, crack 2027 70 → 64, jet 60 → 54; options: late-2027 Bear (65) ~37%, Bull (118) ~7%; 2029, mid-cycle, Bear, Bull kept |
 | shipping | docs/oil-shipping-bbb.md | oil-shipping-bbb | market | 2026-11-28 | 2026-11-28 | capt | 2026-12-28 | 2026-11-18.1 | 18 Nov leading-view note (skill 2026-11-18.1): kept; traded FFA and shares (−15 to −25%) override the assessed TC premium; LR1 watch (retest rule). 13 Nov update |
 | rig | docs/rig-market-bbb.md | rig-market-bbb | market | 2026-11-28 | 2026-11-28 | none | 2026-12-28 | 2026-11-18.1 | 18 Nov leading-view note (skill 2026-11-18.1): kept; fixtures-as-forwards within the minimum; watch UDW 2028–29 and jackups (driller shares −20 to −34%). 12 Nov full update |
-| supply | docs/supply-market-bbb.md | supply-market-bbb | market | 2026-11-21 | 2026-11-18 | dof | 2026-12-12 | 2026-11-18.1 | 21 Nov small update (kept unchanged): Equinor AHTS term tender, no award by 21 Nov (turn call £52k holds; reversal by 31 Jan); Subsea7 Q3 utilisation 84%, book-to-bill 0.5, NS CSV watch call flat. 18 Nov leading-view update: NS AHTS spot Base 2027 £60k → £52k on the turn call; watch calls Brazil PSV, NS CSV, NS PSV |
+| supply | docs/supply-market-bbb.md | supply-market-bbb | market | 2026-11-28 | 2026-11-18 | dof | 2026-12-28 | 2026-11-18.1 | 21 Nov small update (kept unchanged): Equinor AHTS term tender, no award by 21 Nov (turn call £52k holds; reversal by 31 Jan); Subsea7 Q3 utilisation 84%, book-to-bill 0.5, NS CSV watch call flat. 18 Nov leading-view update: NS AHTS spot Base 2027 £60k → £52k on the turn call; watch calls Brazil PSV, NS CSV, NS PSV |
 | hy | docs/hy-market-bbb.md | hy-market-bbb | market | 2026-11-18 | 2026-11-18 | ai, equity, global-index | 2026-12-05 | 2026-11-18.2 | 18 Nov (skill 2026-11-18.2): Base NIBOR = market path (NOK swaps, gov curve): 2028–29 4.39 / 3.86 → 4.78 / 4.58; NIBOR window 4.38 → 4.72; Base window return 7.2 → 7.5; excess and E / R 0.254 unchanged; credit watch calls lean Bear. Credit values of 5 Nov |
 | equity | docs/equity-market-bbb.md | equity-market-bbb | market | 2026-11-20 | 2026-11-20 | global-index | 2026-12-06 | 2026-11-18.1 | 20 Nov leading-view note after the AI sell-off: World re-run (company analyses 19–20 Nov, AI BBB 18 Nov rows) Base 6.6 → 8.2%, E / R 0.065 → 0.137, pre-alert crossed (URTH 187.43 < 190.9 USD); Oslo 2.6 → 4.0% (price and krone); multiple watch 55%; SPY Dec-27 odds of ≤ −20% 14%. Full update with refreshed consensus by 6 Dec |
 | ai | docs/ai-market-bbb.md | ai-market-bbb | market | 2026-11-20 | 2026-11-18 | amzn, dnbtek, equity, global-index, googl, kospi, msft, mu, nvda, skh, smsn, tsm | 2026-12-16 | 2026-11-18.1 | 20 Nov leading-view note (kept unchanged): re-mark after the AI sell-off: all six 12.7%, compute 14.1% (clears), memory 17.2%; price below Base for compute (k at 0.94×) and memory (0.85×); order-cut watch 45% (only L5 new); Anthropic IPO above range (Bull-side); NVIDIA SEC probe signpost. 19 Nov note (kept unchanged): watch call H1 2028–30 order cut by funded buyers ×0.9 (45%; L4 new, L3/L5 spent on 18 Nov, L1/L2 against). 18 Nov leading-view update (skill 2026-11-18.1): re-mark 18 Nov; turn calls H2 2028–30 EPS .60/.40/.35 → .50/.32/.28 and H1 2028–30 .91/.88/.87 → .85/.82/.81; all six 9.2% → 8.8%, memory 21.6% → 13.7% (k at 0.95× new Base), compute 7.5%. Watch: H1 2027 up, K1 2028, T, H3. 11 Nov: K1 Base 1,170 / 1,170 |
@@ -93,8 +93,8 @@ Kept by the `update-chain` skill; checked by
 |---|---|---|---|---|
 | shipping | oil | 2026-11-28 | main | Crude and product prices, volumes, disruptions |
 | rig | oil | 2026-11-28 | main | Brent path, long end, mid-cycle |
-| supply | oil | 2026-11-18 | main | Oil path (FID and tender logic) |
-| supply | rig | 2026-11-12 | main | Rig activity for OSV demand |
+| supply | oil | 2026-11-28 | main | Oil path (FID and tender logic) |
+| supply | rig | 2026-11-28 | main | Rig activity for OSV demand |
 | hy | oil | 2026-11-18 | main | E&P row; scenario mapping |
 | hy | rig | 2026-11-12 | main | Oil Service row (drillers) |
 | hy | supply | 2026-11-18 | main | Oil Service row (OSV, subsea) |
@@ -367,7 +367,9 @@ it to `open`.
 | 2026-11-18 | approx | Trump–Xi meeting (18–19 Nov, APEC Shenzhen): export policy for AI chips; port-fee talks (USTR/China suspensions run to 9/10 Jan 2027) Outcome (weekly 21 Nov): no readout found with a chip or port-fee agreement; US "does not negotiate export controls"; no change | nvda, ai, shipping | done |
 | 2027-02-25 | approx | CoreWeave Q4 2026 report (date not announced): ~$9bn of prepayments received, financing; neocloud-funding signpost | ai | open |
 | 2026-11-20 | yes | DOF Q3 dividend $0.40 goes ex (paid 30 Nov); duplicate of the open row "DOF Q3 dividend USD 0.40 goes ex" (13 Nov) | dof | dropped |
-| 2027-02-18 | yes | DOF Q4 2026 report and Q4 dividend (paid ~5 Mar) | dof | open |
+| 2027-02-18 | yes | DOF Q4 2026 report and Q4 dividend (paid ~5 Mar) | dof, supply | open |
+| 2026-12-31 | approx | Seagems decision to buy the PLSV Safira (Petrobras lot 5, 4 years from Q4-28 at ~$281k) (supply 28 Nov) | supply, dof | watch |
+| 2027-02-11 | approx | Solstad Offshore Q4 2026 report (Yahoo date, unconfirmed) (supply 28 Nov) | supply | watch |
 | 2027-03-31 | approx | Vår–ConocoPhillips Norway completion (consideration $3.9bn: ~$2.5bn cash at completion + ~$1.4bn of 2026 tax paid H1 2027; Ministry of Energy approval) | var | open |
 | 2027-04-07 | yes | DOF annual report, with new broker fleet values | dof | open |
 | 2027-02-25 | approx | Tidewater Q4 2026 report (day rates, utilisation by region) | supply | open |
@@ -398,7 +400,7 @@ it to `open`.
 | 2027-03-11 | yes | TSMC 3Q26 dividend NT$9.0 goes ex (paid 8 Apr 2027) | tsm | watch |
 | 2026-11-27 | yes | Paratus Q3 report | plsv | dropped |
 | 2026-11-27 | yes | German 2027 budget adopted (Bundestag plenary 24–27 Nov; draft defence EUR 139.6bn, procurement > EUR 60bn) | defense, rhm | open |
-| 2026-11-27 | approx | Petrobras business plan 2027–31 (late Nov; date not announced). The decisive Brazil signpost after Lula's re-election (E&P vs refining split) | supply | open |
+| 2026-11-27 | approx | Petrobras business plan 2027–31 (late Nov; date not announced). The decisive Brazil signpost after Lula's re-election (E&P vs refining split) | supply | done |
 | 2026-11-25 | yes | Trustly Q3 report (and the >USD 40m equity injection closing in November) **Outcome (26 Nov):** Q3 adjusted EBITDA SEK 86.9m (doubled q/q), cash SEK 103.5m; equity raise closed at ~USD 60m; unqualified going concern: Distressed kept at 79 | hy-issuers, hy-funds | done |
 | 2026-11-30 | yes | Norse Atlantic Q3 report (moved from 25 Nov) and the financing or insolvency outcome: on 25 Nov "critical", Recovery Box, flights stopped `[E]`; Deep distress since 26 Nov (USD 52m 15% secured facility ~40 assumed; HH 0.80%, HH+ 2.10%). In a bankruptcy or payment default → In restructuring | hy-issuers, hy-funds | open |
 | 2026-11-30 | approx | DRAM/NAND monthly contract price print (November) — memory cycle signpost | ai, skh, smsn, kospi | open |
