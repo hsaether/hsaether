@@ -4,6 +4,22 @@ The running report of the update chain (`update-chain` skill): the weekly run on
 and the daily company news search on weekdays (Mode F). Newest entry first. The bookkeeping is in
 `docs/update-register.md`; the numbers are in the documents themselves.
 
+## Weekly run — Saturday 28 Nov 2026 (market baselines only; run from the chat session)
+
+**Scope (user, 27 Nov):** the seven market baselines in order — oil (with the TTF gas path), shipping, rig, supply, hy, equity, ai — and no company or fund analyses. The scheduled task did not start at 09:05; the user asked for the run in the chat session (~11:30). update-chain 2026-11-21.2.
+
+**Check (28 Nov):** list 1 had supply (Petrobras 2027–31 plan passed), hy (SSB Q3 national accounts), dnb and stb (stale; not run, company). Oil (stale after 30 Nov; gas path event 29 Nov), shipping, rig, equity and ai are run on the user's request. Deferred: hy-funds, kospi (own updates 30 Nov). On hold: defense, borr, capt, kog, rhm, shb.
+
+**Progress:**
+- `oil` changed (d95751e): Brent Base 80 / 73 / 72, mid-cycle 70 kept; diesel crack 2027–28 64 / 48 → 58 / 41 (Russian runs halved; crack trigger fired); **TTF gas path added** (Base €64 / 37 / 28, mid-cycle 26). Affects shipping, var. Pre-OPEC+ (29 Nov): oil note Mon 30 Nov if 2027 supply moves > 0.5 mb/d or Brent front ≤ 77.2 / ≥ 104.5.
+- `shipping` changed (e5a48da): Suezmax Base 2028–29 44 / 30 → 39 / 27 ($k; orderbook 215, trigger fired), Bull cut; products, VLCC and Aframax paths kept; stubs Aframax 210 → 245, LR2 170 → 190. Affects capt (on hold); Hafnia not material.
+- `rig` changed, affects none (f66864d): every Base rate, mid-cycle and value kept; UDW drillship Base MCU 2027 91 → 93% (Westwood Oct 95%, backlog 159.3), Bull 2027 475 → 450; jackup "lower" call cut to 30%. Transocean–Valaris votes passed, closing ~1 Dec.
+- `supply` kept unchanged (8937598): Petrobras PN 2027–31 (23 Nov; E&P ~$86bn, +12%; subsea lines +17%) confirms Base; COSL's 59 OSV orders (China), PLSV lot 5 (Safira ~$281k) and APMM's DOF buying assessed, no path moved. (Stopped once by the usage limit and resumed.)
+- `hy` changed (9b8793d): NIBOR Base 2028–29 4.78 / 4.58 → 4.49 / 4.31 (NOK swaps −11 to −26 bp; trigger), 2027 4.79 kept; GDP kept (SSB Q3 mainland +0.1% q/q; watch call 2027 lower, 45%); spreads 490 bp, defaults 3.0 / 3.5 / 3.5% kept; HY window return 7.5 → 7.3%; E / R 0.254 kept. Affects equity, ai, hy-funds, dnb, stb. **Norse Atlantic Airways AS bankrupt; event of default on the parent's USD 30m convertible (27 Nov)** → hy-issuers / hy-funds event, not run today.
+- `equity` changed (76bd45f): World Base 8.2 → 6.3% (rally; URTH 197.66, pre-alert no longer crossed; E / R 0.065); Oslo 4.0 → 2.1% — **oil/gas energy split adopted** (gas 28.5% of the energy block; −1.8 pp), skill bumped to 2026-11-28.1; Oslo exit P/B 1.78 → 1.71; NOK path kept. Affects ai, dnb, stb. (Stalled once and stopped once by the usage limit; resumed.)
+- `ai` changed (d6a448b): H1 compute 2027 up applied (EPS .92 → .97, revenue $730bn → 770bn; three families); K1 capex, H2 memory, H3 foundry and the rest kept; layer baskets at the 27 Nov close: all six 12.7 → 10.4%. Affects nvda (10-Q ~4 Dec).
+- **Added on the user's request:** fund-implied spread check (Nordnet 1-month NAV returns): FFK ~+17 bp, Sissener ~+14, FF HY ~+21 → Nordic market ~+15–20 bp in November (~505–510 bp); Heimdal N ~+90 bp, Pluss ~+80 bp → Heimdal's own names. Rule added to hy-market-bbb 2026-11-28.1 (331e9c2). Next: hy-issuers (Norse at Heimdal's 50, EHAB, Booster, Heimdal's other names), then hy-funds.
+
 ## Daily news — Friday 27 Nov 2026
 
 - **Updated:** `sed` 6.7% → 8.4%, **fails** at NOK 6.60 (Q3: net debt $12m above model, H2 distributions deferred until after Ventura) `[F]`.
