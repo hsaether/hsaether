@@ -19,6 +19,16 @@ and the daily company news search on weekdays (Mode F). Newest entry first. The 
 - `equity` changed (76bd45f): World Base 8.2 → 6.3% (rally; URTH 197.66, pre-alert no longer crossed; E / R 0.065); Oslo 4.0 → 2.1% — **oil/gas energy split adopted** (gas 28.5% of the energy block; −1.8 pp), skill bumped to 2026-11-28.1; Oslo exit P/B 1.78 → 1.71; NOK path kept. Affects ai, dnb, stb. (Stalled once and stopped once by the usage limit; resumed.)
 - `ai` changed (d6a448b): H1 compute 2027 up applied (EPS .92 → .97, revenue $730bn → 770bn; three families); K1 capex, H2 memory, H3 foundry and the rest kept; layer baskets at the 27 Nov close: all six 12.7 → 10.4%. Affects nvda (10-Q ~4 Dec).
 - **Added on the user's request:** fund-implied spread check (Nordnet 1-month NAV returns): FFK ~+17 bp, Sissener ~+14, FF HY ~+21 → Nordic market ~+15–20 bp in November (~505–510 bp); Heimdal N ~+90 bp, Pluss ~+80 bp → Heimdal's own names. Rule added to hy-market-bbb 2026-11-28.1 (331e9c2). Next: hy-issuers (Norse at Heimdal's 50, EHAB, Booster, Heimdal's other names), then hy-funds.
+- `hy-issuers` changed (bd2e700): Norse In restructuring (Heimdal mark 50; our recovery 10, range 0–25); Heimdal's November gap ~1.0 pp explained (Intrum, HX, market, Norse), −0.92 (HH) / −0.73 (HH+) pp a book-wide fall on 16–20 Nov with global CCC; EHAB off the held list; compacted 709 → 541.
+- `hy-funds` changed (29 Nov): stub spread 510 bp (fund-implied market +20 bp); Heimdal spread beta 1.2 (range 1.1–1.5); all five Attractive. **HH N on the line:** E / R 0.270 (106% of 0.254; 0.304 at beta 1); Marginal at beta ≥ ~1.3 or with the November own-book widening not earned back. HH+ 0.284, SIS 0.354, FF HY 0.493, FFK 0.536.
+
+**Summary:** Brent kept; diesel cracks and Suezmax cut; TTF gas path added; NIBOR 2028–29 −0.3 pp; World 6.3% and Oslo 2.1% (oil/gas split); AI compute 2027 up. Heimdal Høyrente (held) Attractive on the line after Norse and a book-wide November widening.
+
+**Needs you:** Heimdal Høyrente's verdict hinges on its spread beta (1.2 used; Marginal at ≥ 1.3) — the November reports (~4 Dec) decide it. Oil note Mon 30 Nov if OPEC+ moves 2027 supply > 0.5 mb/d. Nothing pushed.
+
+**Left for next run:** dnb and stb (stale; flagged by hy and equity), nvda (10-Q ~4 Dec, ai flag), var (gas path), capt (held).
+
+**Events in the next 14 days:** OPEC+ 29 Nov · Samsung DRAM contract print, Norse Q3 (may not appear), IQQK/kospi own update 30 Nov · Transocean–Valaris closing ~1 Dec · Heimdal Norse re-mark ~2 Dec · Heimdal/Fondsfinans November reports, anchor spread, NVIDIA 10-Q, FactSet ~4 Dec · EHAB vote 7 Dec · SED Q2 ex 7 Dec / paid 11 Dec · TSMC November revenue ~10 Dec · OPEC/IEA reports ~11 Dec · Micron FQ1 16 Dec · Riksbank 16 Dec · Norges Bank MPR 17 Dec.
 
 ## Daily news — Friday 27 Nov 2026
 
