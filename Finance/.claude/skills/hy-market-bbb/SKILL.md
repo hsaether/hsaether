@@ -5,8 +5,14 @@ description: Nordic HY Market BBB (HY BBB) — the Nordic high-yield bond market
 
 # Nordic HY Market BBB
 
-**Revision:** 2026-11-28.1 — bump on every change (date.counter). This file is the master and the
+**Revision:** 2026-11-29.1 — bump on every change (date.counter). This file is the master and the
 only copy; Claude Code loads it from `.claude/skills/hy-market-bbb/` in the Finance folder.
+
+Change note 2026-11-29.1 (user, 29 Nov 2026: "If spread is not widening, why is not return following
+NIBOR"). Fund credit loss: the residual for defaults not visible today now applies in **every year,
+2027 included** (2027 0.5×, from 2028 1.0×; it was 0 / 0.5 / 1.0), so with flat spreads and steady
+defaults the excess over NIBOR is a steady margin and the return follows NIBOR. The one-off spread
+MTM from today's stub spread back to the Base path is shown on its own line and named as one-off.
 
 Change note 2026-11-28.1 (user, 28 Nov 2026: "Forward looking uses this extremely basic and simple
 analysis"). Every run, and every fund-mode run, starts with the **fund-implied spread check**
@@ -962,22 +968,21 @@ and concentration are still recorded, with stated reasons:
          expedition ships, −26% in the month the resolutions were adopted);
        - **−40%** otherwise (operating companies, unsecured, or security of unclear value);
      - replace with the terms and prices when they are public.
-  5. **Residual for defaults not visible today:**
-     - 2027: 0 (one-year defaults are almost always visible as named stress beforehand);
-     - 2028: 0.5 × the residual; 2029: 1.0 × the residual.
+  5. **Residual for defaults not visible today** (revised 2026-11-29.1, user: the return must follow
+     NIBOR when spreads and defaults are steady):
+     - **2027: 0.5 × the residual** (about half of a year's defaults come from names that look
+       healthy at the start of the year; the other half is the named loss, item 3, so the two do not
+       double count); **2028 and later: 1.0 × the residual** (the named list thins out after Year 1).
+     - Check per fund: with flat Base spreads, the excess over NIBOR (return − NIBOR) should move by
+       less than ~0.3 pp from year to year apart from the one-off spread MTM; explain any larger step.
      - **Residual = the manager's own record of net credit cost** (item 7), floored at 0 and not
        blended with the market rate. Sister funds run by the same team share one record.
      - Bull: half the Base residual.
      - Show a sensitivity at a residual of 0.5 pp for every fund.
-     - **The 2027 zero is an untested assumption** (added 2026-10-18). The market reference charges
-       every year's full FTD × LGD, so a fund with no 2027 allowance is compared with a benchmark
-       that pays for a loss the fund is assumed not to have. Until it is tested:
-       - show for every fund the sensitivity **2027 allowance = 0.5 × market Base EL 2027 × q**
-         `[A]` (half of a year's defaults assumed to come from names that look healthy at the
-         start of the year), in "What would change the verdicts";
-       - test it with the default log's "visible at 1 Jan" column. When the log covers 12 months,
-         or at the NT report in February, set the 2027 allowance from the measured share of
-         defaults that were not visible, and log it as a method change.
+     - **The 2027 half is to be tested:** with the default log's "visible at 1 Jan" column. When the
+       log covers 12 months, or at the NT report in February, set the 2027 weight from the measured
+       share of defaults that were not visible, and log it as a method change. Keep the sensitivity
+       "2027 allowance = 0.5 × market Base EL 2027 × q" in "What would change the verdicts".
   6. **Bear catalyst loss on the performing book:**
      - The Bear catalysts (oil Bear path, recession) make names default that look healthy today.
        Which ones cannot be named, so the stress is q × Σ performing weight per row × (Bear − Base
@@ -1432,7 +1437,7 @@ Use by skill:
   against the market reference).
 - Reference fund: Arctic Return run on the same date and baseline; class and fee stated; carry
   spread from both estimates; step-up ratios against the market step-up shown for every HY fund.
-- Fund credit loss: Base loss only on named bonds (performing bonds zero); the same price, PD and
+- Fund credit loss: named bonds plus the residual (2027 0.5×, then 1.0×); excess over NIBOR steady with flat spreads, one-off spread MTM on its own line; the same price, PD and
   recovery for a bond in every fund; restructurings valued on their own; residual from the record
   shown with its length; Bear catalyst loss named by row.
 - Change log complete (previous → new) or explicit "kept unchanged".
