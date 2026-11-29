@@ -5,20 +5,22 @@ description: Nordic HY Market BBB (HY BBB) — the Nordic high-yield bond market
 
 # Nordic HY Market BBB
 
-**Revision:** 2026-11-29.1 — bump on every change (date.counter). This file is the master and the
+**Revision:** 2026-11-29.2 — bump on every change (date.counter). This file is the master and the
 only copy; Claude Code loads it from `.claude/skills/hy-market-bbb/` in the Finance folder.
+
+Change note 2026-11-29.2 (user, 29 Nov 2026: "The loss-level should reflect market segment and
+expectation of cycle and fundamentals of economy … These needs to be individual judged."). Fund
+credit loss on the **performing book** now follows the market's default path for the fund's
+segment (FTD × LGD from this baseline, sector-mapped, × the fund's quality q), not the manager's
+own record; the record is a cross-check, and departing from the market needs a founded judgement
+of the manager. Stressed bonds stay individually judged from today's mark (a further loss or a
+recovery opportunity). Holding today's named-loss level as a rule for future years is not used.
 
 Change note 2026-11-29.1 (user, 29 Nov 2026: "If spread is not widening, why is not return following
 NIBOR"). Fund credit loss: the residual for defaults not visible today now applies in **every year,
 2027 included** (2027 0.5×, from 2028 1.0×; it was 0 / 0.5 / 1.0), so with flat spreads and steady
 defaults the excess over NIBOR is a steady margin and the return follows NIBOR. The one-off spread
 MTM from today's stub spread back to the Base path is shown on its own line and named as one-off.
-
-Change note 2026-11-28.1 (user, 28 Nov 2026: "Forward looking uses this extremely basic and simple
-analysis"). Every run, and every fund-mode run, starts with the **fund-implied spread check**
-(Leading view): the tracked funds' 1- and 3-month NAV returns (Nordnet, public) less carry, the
-rate effect and named losses, divided by credit duration, give the spread move the market has
-already priced. It is the Nordic L2 reading between the monthly anchor prints.
 
 Change note 2026-11-18.2 (user, 18 Nov 2026: market-first for NIBOR, as for oil futures): the
 **Base NIBOR path is the market path** (NOK swaps against NIBOR, cross-checked with the government
@@ -968,21 +970,28 @@ and concentration are still recorded, with stated reasons:
          expedition ships, −26% in the month the resolutions were adopted);
        - **−40%** otherwise (operating companies, unsecured, or security of unclear value);
      - replace with the terms and prices when they are public.
-  5. **Residual for defaults not visible today** (revised 2026-11-29.1, user: the return must follow
-     NIBOR when spreads and defaults are steady):
-     - **2027: 0.5 × the residual** (about half of a year's defaults come from names that look
-       healthy at the start of the year; the other half is the named loss, item 3, so the two do not
-       double count); **2028 and later: 1.0 × the residual** (the named list thins out after Year 1).
-     - Check per fund: with flat Base spreads, the excess over NIBOR (return − NIBOR) should move by
-       less than ~0.3 pp from year to year apart from the one-off spread MTM; explain any larger step.
-     - **Residual = the manager's own record of net credit cost** (item 7), floored at 0 and not
-       blended with the market rate. Sister funds run by the same team share one record.
-     - Bull: half the Base residual.
-     - Show a sensitivity at a residual of 0.5 pp for every fund.
-     - **The 2027 half is to be tested:** with the default log's "visible at 1 Jan" column. When the
-       log covers 12 months, or at the NT report in February, set the 2027 weight from the measured
-       share of defaults that were not visible, and log it as a method change. Keep the sensitivity
-       "2027 allowance = 0.5 × market Base EL 2027 × q" in "What would change the verdicts".
+  5. **Performing book: defaults not visible today** (revised 2026-11-29.2, user: the loss level
+     reflects the market segment, the cycle and the economy, not one manager's history):
+     - **Expected loss = Σ performing weight per sector row × that row's FTD path × LGD × q**
+       (this baseline's Base / Bear / Bull paths; q = the fund's quality factor relative to the
+       market; the performing weight excludes the named at-risk bonds and restructurings, which are
+       valued on their own). Where the fund's sector split is not known, use the market row.
+     - **Timing: 2027 0.5 ×** (about half of a year's defaults come from names already visible as
+       stressed, and those are in item 3); **2028 and later 1.0 ×.** The loss then follows the cycle,
+       and the fund is charged on the same basis as the market reference (E / R 0.254).
+     - **The manager's record (item 7) is a cross-check, not the input.** A fund may be charged
+       less (or more) than the market rate only on a **founded, written judgement of the manager**:
+       a multi-year record against the market (not one year), how its stressed names were handled,
+       and why it should continue. State it; otherwise use the market rate.
+     - **Never** carry today's named-loss level forward as a rule for later years: that assumes an
+       incompetent manager without showing it.
+     - Check per fund: with flat Base spreads, the excess over NIBOR moves only with the default
+       cycle (the FTD path) and the one-off spread MTM; explain any other step above ~0.3 pp.
+     - Keep the sensitivity "2027 at 1.0 × the market rate" in "What would change the verdicts",
+       and test the 2027 half against the default log's "visible at 1 Jan" column (February NT report).
+     - **Stressed bonds are judged one by one** (items 1–4) from today's mark: the expected outcome
+       is a further loss or a recovery opportunity. A bond a manager holds all the way to a 100% loss
+       is flagged as a judgement issue for that manager (item 7).
   6. **Bear catalyst loss on the performing book:**
      - The Bear catalysts (oil Bear path, recession) make names default that look healthy today.
        Which ones cannot be named, so the stress is q × Σ performing weight per row × (Bear − Base
@@ -990,7 +999,7 @@ and concentration are still recorded, with stated reasons:
      - plus dry powder deployed in Bear × (Bear − Base market DR) × Bear LGD.
      - **Name the largest performing positions in the rows that carry it** (e.g. drillers and
        E&P in an oil Bear).
-  7. **The manager's record** (used only for the residual), per year (or year to date,
+  7. **The manager's record** (a cross-check on item 5 and the basis for a founded manager judgement), per year (or year to date,
      annualised), from the monthly reports:
      - fund gap = calendar-year return − start-of-year yield after fee, NOK-hedged (see the
        yield-basis quirk);
@@ -1437,7 +1446,7 @@ Use by skill:
   against the market reference).
 - Reference fund: Arctic Return run on the same date and baseline; class and fee stated; carry
   spread from both estimates; step-up ratios against the market step-up shown for every HY fund.
-- Fund credit loss: named bonds plus the residual (2027 0.5×, then 1.0×); excess over NIBOR steady with flat spreads, one-off spread MTM on its own line; the same price, PD and
+- Fund credit loss: named bonds individually from today's mark, plus the performing book at the market FTD × LGD × q (2027 0.5×, then 1.0×; a manager adjustment only when founded); excess over NIBOR follows the default cycle, one-off spread MTM on its own line; the same price, PD and
   recovery for a bond in every fund; restructurings valued on their own; residual from the record
   shown with its length; Bear catalyst loss named by row.
 - Change log complete (previous → new) or explicit "kept unchanged".
