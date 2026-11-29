@@ -1,15 +1,19 @@
-"""Vår Energi (VAR) IAF run - document figures for docs/var-analysis.md v1.0 (25 Nov 2026).
+"""Vår Energi (VAR) IAF run - document figures for docs/var-analysis.md v1.1 (29 Nov 2026).
 Run from this folder:  py var_run.py      (prints all tables; writes results.json beside it)
+Inputs: oil-market-bbb 28 Nov (Brent and TTF paths), equity-market-bbb 28 Nov (exit refs, NOK path).
 """
 import json
 import var_model as vm
 from var_model import (run, irr_pk, per_share_flows, xirr, VAL, EXIT, P_NOK, USDNOK, K, SHARES,
-                       BLOCKS, ASSET_R, PER, BRENT, TTF, BRENT_MID, TTF_MID, EURUSD, MWH_PER_BOE)
+                       BLOCKS, ASSET_R, PER, BRENT, TTF, BRENT_MID, TTF_MID, EURUSD, MWH_PER_BOE,
+                       PP_NET, Q3DIV)
 
 T = (EXIT - VAL).days / 365
 NOKPATH = {"Bear": lambda y: 1.12 if y <= 2027 else 1.09, "Bull": lambda y: .97,
            "Base": lambda y: 1.0}
-OSLO_PE = {"Bear": 10.5, "Base": 11.5, "Bull": 12.5}
+OSLO_PE = {"Bear": 10.5, "Base": 11.5, "Bull": 12.5}      # equity-market-bbb 28 Nov
+OSLO_PB = {"Bear": 1.43, "Base": 1.71, "Bull": 1.92}      # equity-market-bbb 28 Nov (gas split)
+OSLO_R = {"Bear": .080, "Base": .089, "Bull": .092}
 
 
 def pv(flows, r, t0=VAL):
@@ -37,7 +41,7 @@ for sc in ("Bear", "Base", "Bull"):
     # block value, mid-year adjusted) less after-tax interest on exit NIBD and the hybrid coupon
     unlev = sum(res["nav_blocks"].values()) * ASSET_R / (1 + ASSET_R) ** .5
     fcfn = (unlev - .055 * res["N_exit"] * .78 - 105) / res["shares"] * USDNOK
-    book = 157 + 1052 + 248.4 * P_NOK / USDNOK
+    book = 157 + PP_NET + 248.4 * P_NOK / USDNOK
     for r in res["rows"]:
         pbt = r["ebitdax"] - r["dda"] - r["expl"] - r["interest"]
         book += pbt - (r["tax_acc"] + r["tax_dk"]) - r["hybrid"] - r["decl"]
@@ -73,6 +77,22 @@ for sc, w in (("Bear", .25), ("Base", .5), ("Bull", .25)):
 print(f"Scenario-weighted reference (convention): IRR {xirr([(VAL, -P_NOK)] + sorted(dates.items()))*100:.1f}%")
 print(f"Share of Bull priced: {(P_NOK - R['Base']['pk']) / (R['Bull']['pk'] - R['Base']['pk'])*100:.0f}%")
 
+print("\n== Deal fails (COP does not complete; placement and BlueNord stand) ==")
+DF = {}
+for sc in ("Bear", "Base", "Bull"):
+    r = run(sc, cop_close=False); i, p, f = irr_pk(r)
+    sD = sum(cf for d, cf in f[:-1])
+    unlev = sum(r["nav_blocks"].values()) * ASSET_R / (1 + ASSET_R) ** .5
+    DF[sc] = dict(irr=i, pk=p, VT=f[-1][1], sumD=sD, N=r["N_exit"] / r["shares"] * USDNOK,
+                  maxlev=max(x["lev"] for x in r["rows"]), mfcf=sum(x["mfcf"] for x in r["rows"]) / r["shares"] * USDNOK)
+    print(f" {sc}: IRR {pc(i)} P_k {p:.2f} MoS {(p/P_NOK-1)*100:+.1f}% V_T {f[-1][1]:.2f} (before floor {r['vt_raw']*USDNOK:.2f}) "
+          f"sumD {sD:.2f} sumD+VT {sD+f[-1][1]:.2f} ({(sD+f[-1][1])/P_NOK*100-100:+.0f}%) cum MFCF {DF[sc]['mfcf']:.2f} "
+          f"NIBD/sh exit {DF[sc]['N']:.2f} max lev {DF[sc]['maxlev']:.2f}")
+for sc in ("Bear", "Base", "Bull"):
+    x = R[sc]; res = x["res"]
+    print(f" {sc} pro forma: cum MFCF/sh {sum(r['mfcf'] for r in res['rows'])/res['shares']*USDNOK:.2f} "
+          f"NIBD/sh exit {res['N_exit']/res['shares']*USDNOK:.2f}")
+
 print("\n== Period tables (USD m; NOK/share at spot on pro forma shares) ==")
 for sc in ("Base", "Bear", "Bull"):
     res = R[sc]["res"]; ps = USDNOK / res["shares"]
@@ -100,17 +120,21 @@ for sc in ("Bear", "Base", "Bull"):
         prevV = Vt
     print(sc, " | ".join(line))
 
-print("\n== Driver breakdown (one at a time from Base) ==")
+print("\n== Driver breakdown (one at a time from Base; COP floor on in every step) ==")
 for sc in ("Bear", "Bull"):
     sB, sT = dict(vm.BRENT), dict(vm.TTF)
     vm.BRENT["X"], vm.TTF["X"] = sB[sc], sT[sc]
     vm.BRENT_MID["X"], vm.TTF_MID["X"] = BRENT_MID["Base"], TTF_MID["Base"]
-    i1, p1, _ = irr_pk(run("X", cop_floor=False, use_tail=False))
+    i1, p1, _ = irr_pk(run("X", use_tail=False))
     vm.BRENT_MID["X"], vm.TTF_MID["X"] = BRENT_MID[sc], TTF_MID[sc]
-    i2, p2, _ = irr_pk(run("X", cop_floor=False, use_tail=False))
+    i2, p2, _ = irr_pk(run("X", use_tail=False))
     i3, p3, _ = irr_pk(run(sc))
     print(f" {sc}: 1 window oil and gas paths: {pc(i1)} P_k {p1:.2f} | 2 + mid-cycle marks at exit: {pc(i2)} P_k {p2:.2f} | "
-          f"3 + COP floor and exit tail: {pc(i3)} P_k {p3:.2f}")
+          f"3 + exit tail: {pc(i3)} P_k {p3:.2f}")
+# COP floor value in each scenario
+for sc in ("Bear", "Base", "Bull"):
+    a = irr_pk(run(sc)); b = irr_pk(run(sc, cop_floor=False))
+    print(f" COP floor value {sc}: IRR {(a[0]-b[0])*100:+.2f} pp, P_k {a[1]-b[1]:+.2f}")
 
 print("\n== Base return bridge (NOK/share) ==")
 b = R["Base"]
@@ -125,7 +149,9 @@ print("\n== Sensitivities (Base unless stated) ==")
 sens = [("Synergies full ($850m NPV)", dict(synergy=850)), ("Synergies none", dict(synergy=0)),
         ("Exit marks at Oslo mid-cycle return 8.9%", dict(exit_r=.089)),
         ("Brent mid-cycle 75 (+5)", dict(brent_mid=75)), ("Brent mid-cycle 65 (-5)", dict(brent_mid=65)),
-        ("TTF mid-cycle 33 (+5)", dict(ttf_mid=33)), ("TTF mid-cycle 23 (-5)", dict(ttf_mid=23)),
+        ("TTF mid-cycle 31 (+5)", dict(ttf_mid=31)), ("TTF mid-cycle 21 (-5)", dict(ttf_mid=21)),
+        ("TTF mid-cycle 28 (v1.0 own value)", dict(ttf_mid=28)),
+        ("COP gas floor off", dict(cop_floor=False)),
         ("Payout 40% of CFFO", dict(payout=.40)), ("Q4-26 dividend scaled for the placement ($491m)", dict(q4div=491)),
         ("COP capex x1.3", dict(cop_capex_mult=1.3)), ("BlueNord does not close", dict(bn_close=False)),
         ("Gas paths x0.8 from 2027", dict(gas_scale=.8)), ("Gas paths x1.2 from 2027", dict(gas_scale=1.2)),
@@ -138,13 +164,23 @@ for sc in ("Bear", "Base", "Bull"):
     f = list(x["f"][:-1]) + [(EXIT, vt_pe)]
     print(f" {sc}: exit at Equity BBB Oslo exit P/E {OSLO_PE[sc]} x FCF_norm {x['fcfn']:.2f}: V_T {vt_pe:.2f} "
           f"IRR {pc(xirr([(VAL, -P_NOK)] + f))} P_k {pv(f, K):.2f}")
-# oil turn calls (oil-market-bbb 18 Nov): 2027 above the strip; 2028-29 below the strip
+    vt_pb = max(OSLO_PB[sc] * x["book"], 0)
+    f = list(x["f"][:-1]) + [(EXIT, vt_pb)]
+    print(f"   exit at Oslo exit P/B {OSLO_PB[sc]} x book {x['book']:.2f}: V_T {vt_pb:.2f} IRR {pc(xirr([(VAL, -P_NOK)] + f))} "
+          f"P_k {pv(f, K):.2f}")
+# turn calls (oil-market-bbb 28 Nov; all watch, none in Base)
 sB = {k: list(v) for k, v in vm.BRENT.items()}
+sT = {k: list(v) for k, v in vm.TTF.items()}
 vm.BRENT["Base"] = [sB["Base"][0]] + [x + 5 for x in sB["Base"][1:5]] + sB["Base"][5:]
-i, p, _ = irr_pk(run("Base")); print(f" Turn call: Brent 2027 +$5 (no deal longer): IRR {pc(i)} P_k {p:.2f}")
+i, p, _ = irr_pk(run("Base")); print(f" Turn call: Brent 2027 +$5 (no deal longer, 50%): IRR {pc(i)} P_k {p:.2f}")
 vm.BRENT["Base"] = sB["Base"][:5] + [x - 5 for x in sB["Base"][5:]]
-i, p, _ = irr_pk(run("Base")); print(f" Turn call: Brent 2028-29 -$5 (market-share quotas): IRR {pc(i)} P_k {p:.2f}")
+i, p, _ = irr_pk(run("Base")); print(f" Turn call: Brent 2028-29 -$5 (market-share quotas, 40%): IRR {pc(i)} P_k {p:.2f}")
 vm.BRENT["Base"] = sB["Base"]
+vm.TTF["Base"] = [sT["Base"][0]] + [x + 8 for x in sT["Base"][1:5]] + sT["Base"][5:]
+i, p, _ = irr_pk(run("Base")); print(f" Turn call: TTF 2027 +EUR 8 (storage deficit; top of Base range 72, 45%): IRR {pc(i)} P_k {p:.2f}")
+vm.TTF["Base"] = sT["Base"][:5] + [31, 24]
+i, p, _ = irr_pk(run("Base")); print(f" Turn call: TTF 2028-29 to 31 / 24 (LNG wave; bottom of Base ranges, 40%): IRR {pc(i)} P_k {p:.2f}")
+vm.TTF["Base"] = sT["Base"]
 
 print("\n== Step 6b: what the price implies ==")
 def solve(fn, lo, hi):
@@ -155,20 +191,33 @@ def solve(fn, lo, hi):
         else:
             hi = m
     return (lo + hi) / 2
+BM0, TM0 = BRENT_MID["Base"], TTF_MID["Base"]
 bm = solve(lambda x: run("Base", brent_mid=x), 60, 200)
-bm2 = solve(lambda x: run("Base", brent_mid=x, ttf_mid=28 * x / 70), 60, 200)
-tm = solve(lambda x: run("Base", ttf_mid=x), 20, 150)
-print(f" Brent mid-cycle for IRR = k: ${bm:.1f} (TTF mid 28 kept); ${bm2:.1f} with TTF pro rata ({28*bm2/70:.1f}); "
-      f"TTF mid alone (Brent 70): EUR {tm:.1f}/MWh")
+bm2 = solve(lambda x: run("Base", brent_mid=x, ttf_mid=TM0 * x / BM0), 60, 200)
+tm = solve(lambda x: run("Base", ttf_mid=x), 15, 150)
+print(f" Brent mid-cycle for IRR = k: ${bm:.1f} (TTF mid {TM0} kept); ${bm2:.1f} with TTF pro rata ({TM0*bm2/BM0:.1f}); "
+      f"TTF mid alone (Brent {BM0}): EUR {tm:.1f}/MWh")
 pe_k = None
 x = R["Base"]
-for pe in [i / 10 for i in range(40, 400)]:
+for pe in [i / 10 for i in range(40, 600)]:
     f = list(x["f"][:-1]) + [(EXIT, pe * x["fcfn"])]
     if xirr([(VAL, -P_NOK)] + f) >= K:
         pe_k = pe; break
 print(f" Exit P/E on FCF_norm at which Base returns k: {pe_k}")
+# implied growth after exit (Gordon on FCF_normalised: FCF already after replacement capex, full payout)
+for sc in ("Bear", "Base", "Bull"):
+    x_ = R[sc]
+    if x_["fcfn"] > 0 and x_["VT"] > 0:
+        pe_ = x_["VT"] / x_["fcfn"]
+        print(f" {sc}: exit P/E {pe_:.1f}: implied g at r {OSLO_R[sc]*100:.1f}% = {(OSLO_R[sc]-1/pe_)*100:+.1f}%, "
+              f"at r+1pp = {(OSLO_R[sc]+.01-1/pe_)*100:+.1f}%; Oslo P/E {OSLO_PE[sc]}: g {(OSLO_R[sc]-1/OSLO_PE[sc])*100:+.1f}%")
+if pe_k:
+    print(f" Price-implied exit P/E {pe_k}: implied g at 8.9% = {(.089-1/pe_k)*100:+.1f}%, at 9.9% = {(.099-1/pe_k)*100:+.1f}%")
+b29 = [r for r in R["Base"]["res"]["rows"] if r["lab"] == "2029"][0]
+print(f" Payout check: 2029 dividend declared {b29['decl']/SHARES*USDNOK:.2f} NOK/sh vs FCF_norm {R['Base']['fcfn']:.2f} "
+      f"({b29['decl']/SHARES*USDNOK/R['Base']['fcfn']:.1f}x); 2029 MFCF {b29['mfcf']/SHARES*USDNOK:.2f}")
 for k_, p in BLOCKS.items():
-    real = vm.mid_margin(k_, p, 70, 28)[0]
+    real = vm.mid_margin(k_, p, BM0, TM0)[0]
     q0 = p["kboe"][6] * .365
     cost = p["opex"][6] + (p["other"][6] + p["capex"][6] + p["expl"][6] + p["abex"][6] + p["lease"][6]) / q0
     print(f" {k_}: mid realised ${real:.1f}/boe, sustaining cost ${cost:.1f}/boe, post-tax ${(real-cost)*(1-p['tax']):.2f}/boe, "
@@ -193,8 +242,12 @@ for name, cost in (("COP", 3900.0), ("BN", 1000 + 235 + 248.4 * P_NOK / USDNOK))
     print(f" {name}: value {v:,.0f} vs cost {cost:,.0f} -> {v/cost:.2f}x")
 
 b = R["Base"]["res"]["rows"][0]
-print(f"\nNIBD: 30 Sep 3,110; ~25 Nov {3110 + (55/92)*(-b['mfcf']) + 364:,.0f} (Q4 M-FCF pro rata + Q3 dividend 364); "
-      f"31 Dec {b['N']:,.0f} (incl. placement, BlueNord, asset sales); Q4 EBITDAX {b['ebitdax']:,.0f}, revenue {b['rev']:,.0f}")
-json.dump({sc: dict(irr=R[sc]["irr"], pk=R[sc]["pk"], VT=R[sc]["VT"], sumD=R[sc]["sumD"],
-                    irr_nok=R[sc]["irr_nok"], nav0=R[sc]["nav0"]) for sc in R},
+el = (VAL - vm.D(2026, 9, 30)).days
+print(f"\nNIBD: 30 Sep 3,110; ~{VAL.isoformat()} {3110 + (el/92)*(-b['mfcf']) + Q3DIV - PP_NET:,.0f} "
+      f"(Q4 M-FCF pro rata {el}/92 + Q3 dividend {Q3DIV:,.0f} - placement {PP_NET:,.0f}); "
+      f"31 Dec {b['N']:,.0f} (incl. BlueNord, asset sales); Q4 EBITDAX {b['ebitdax']:,.0f}, revenue {b['rev']:,.0f}")
+json.dump({"version": "v1.1 2026-11-29",
+           **{sc: dict(irr=R[sc]["irr"], pk=R[sc]["pk"], VT=R[sc]["VT"], sumD=R[sc]["sumD"],
+                       irr_nok=R[sc]["irr_nok"], nav0=R[sc]["nav0"]) for sc in R},
+           "deal_fails": {sc: dict(irr=DF[sc]["irr"], pk=DF[sc]["pk"], VT=DF[sc]["VT"]) for sc in DF}},
           open("results.json", "w"), indent=1)

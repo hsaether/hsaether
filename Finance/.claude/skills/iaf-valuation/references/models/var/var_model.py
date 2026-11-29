@@ -1,7 +1,13 @@
 """Vår Energi (VAR) IAF model - engine and inputs.
-Document: docs/var-analysis.md, version 1.0, 25 Nov 2026 (skill iaf-valuation 2026-11-24.1).
+Document: docs/var-analysis.md, version 1.1, 29 Nov 2026 (skill iaf-valuation 2026-11-27.1).
 Track B: E&P with explicit capex, Norwegian 78% tax modelled on a cash-flow basis.
-Standard library only. Run var_run.py for the document's figures.
+Standard library only. Run var_run.py for the document's figures; var_attrib.py for v1.0 -> v1.1.
+
+v1.1 changes against v1.0 (25 Nov): price 44.65 -> 44.01 (27 Nov close), FX 27 Nov fixings, valuation
+date 29 Nov; Brent Year-1 quarters and Bear/Bull quarter shapes from oil-market-bbb 28 Nov; TTF paths
+and mid-cycles from oil-market-bbb 28 Nov (replace the own gas assumptions); the COP gas floor applies
+in every scenario (a put, now in the money in Base); Q3-26 dividend to Var holders NOK 3,415m at the
+25 Nov fixing (v1.0: $364m); 'deal fails' switch (cop_close=False).
 
 Simplifications (stated in the document):
 - Norwegian tax = 78% x (EBITDAX - dev capex - exploration - abex) - 22% x net interest - shield
@@ -15,11 +21,11 @@ import datetime as dt
 import math
 
 D = dt.date
-VAL = D(2026, 11, 25)          # valuation date (price = Oslo close Tue 24 Nov 2026)
+VAL = D(2026, 11, 29)          # valuation date (price = Oslo close Fri 27 Nov 2026)
 EXIT = D(2029, 12, 31)
-P_NOK = 44.65                   # [F] Yahoo VAR.OL close 24 Nov 2026
-USDNOK = 9.792                  # [F] Norges Bank fixing 24 Nov 2026
-EURUSD = 10.735 / 9.792         # [F] Norges Bank EUR 10.735 / USD 9.792 = 1.0963
+P_NOK = 44.01                   # [F] Yahoo VAR.OL close 27 Nov 2026 (15:28 UTC)
+USDNOK = 9.7518                 # [F] Norges Bank fixing 27 Nov 2026
+EURUSD = 10.685 / 9.7518        # [F] Norges Bank EUR 10.685 / USD 9.7518 = 1.0957
 K = 0.12
 ASSET_R = 0.08                  # asset rate: Vår impairment test and deal NPVs (8% post-tax nominal)
 MWH_PER_BOE = 1.70              # 5.8 MMBtu/boe / 3.412 MMBtu/MWh
@@ -28,6 +34,11 @@ SH_OLD = 2496.406               # [F] Q3 note 17, m shares
 SH_PP = 249.0                   # [F] placement 24 Nov 2026, NOK 42
 SH_BN = 248.4                   # [F] BlueNord merger consideration
 SHARES = SH_OLD + SH_PP + SH_BN  # from BlueNord closing (assumed 31 Dec 2026)
+Q3DIV = SH_OLD * 1.368 / 9.8562  # [F] Q3-26 dividend to Var holders, NOK 3,415m paid 25 Nov (fixing 9.8562)
+PP_NET = SH_PP * 42 / USDNOK * .985  # placement NOK 10,458m, settled 27 Nov, ~1.5% fees [A]
+BN_CASH = (1964 + 340) / USDNOK  # [F] BlueNord cash NOK 1,964m + NOK 340m in lieu of the Q3 dividend
+COP_FLOOR = 110.0               # [F] COP Norway gas hedges: ~80% of added gas, 2027-Q1 2028, floor ~$110/boe
+FLOOR_ALL = True                # v1.1: the floor applies in every scenario and run (v1.0: Bear only)
 
 # periods: (label, years, end date, days)
 PER = [("Q4-26", .25, D(2026, 12, 31), 92), ("Q1-27", .25, D(2027, 3, 31), 90),
@@ -36,16 +47,16 @@ PER = [("Q4-26", .25, D(2026, 12, 31), 92), ("Q1-27", .25, D(2027, 3, 31), 90),
        ("2029", 1., D(2029, 12, 31), 365)]
 
 # ---- scenario prices ---------------------------------------------------------
-# Brent: docs/oil-market-bbb.md Interface (18 Nov 2026). Bear/Bull 2027 flat by quarter [A].
+# Brent: docs/oil-market-bbb.md 28 Nov 2026 (Interface; Year 1 by quarter for all three scenarios).
 BRENT = {
-    "Base": [97.1, 85, 82, 77, 76, 73, 72], "Bear": [97.1, 65, 65, 65, 65, 60, 60],
-    "Bull": [97.1, 118, 118, 118, 118, 102, 90]}
+    "Base": [98.0, 85, 81, 78, 76, 73, 72], "Bear": [98.0, 69, 66, 63, 62, 60, 60],
+    "Bull": [98.0, 126, 119, 115, 112, 102, 90]}
 BRENT_MID = {"Base": 70, "Bear": 60, "Bull": 82}
-# TTF EUR/MWh. Base = ICE Endex settlements 24 Nov 2026 (Barchart grid) [E]; Q4-26 93 [E/A].
+# TTF EUR/MWh: docs/oil-market-bbb.md 28 Nov 2026 (Interface and "European gas (TTF) path"; Base = EEX strip).
 TTF = {
-    "Base": [93, 90.0, 68.9, 63.4, 59.9, 39.6, 28.7],
-    "Bear": [93, 75, 45, 40, 38, 28, 24], "Bull": [93, 110, 95, 90, 90, 60, 40]}
-TTF_MID = {"Base": 28, "Bear": 22, "Bull": 36}
+    "Base": [85.7, 82, 62, 57, 55, 37, 28],
+    "Bear": [85.7, 65, 40, 38, 37, 26, 21], "Bull": [85.7, 130, 95, 90, 85, 60, 40]}
+TTF_MID = {"Base": 26, "Bear": 20, "Bull": 32}
 
 # ---- blocks -------------------------------------------------------------------
 BLOCKS = {
@@ -88,13 +99,19 @@ def realised(blk, i, sc, brent=None, ttf=None):
 
 def run(sc, mid_from_2027=False, payout=.275, synergy=350.0, exit_r=ASSET_R, brent_mid=None,
         ttf_mid=None, q4div=450.0, r_mult=1.0, cop_capex_mult=1.0, bn_close=True,
-        use_tail=True, cop_floor=True, gas_scale=None, exit_method="cont"):
-    """Return dict with cash flows (USD m), per-share D_t (dated), V_T, path."""
+        use_tail=True, cop_floor=True, gas_scale=None, exit_method="cont", cop_close=True,
+        floor_all=None, q3div=None):
+    """Return dict with cash flows (USD m), per-share D_t (dated), V_T, path.
+    cop_close=False: 'deal fails' - no COP block, no $3.9bn; the placement stands (not conditional)."""
     bm = brent_mid if brent_mid is not None else BRENT_MID[sc]
     tm = ttf_mid if ttf_mid is not None else TTF_MID[sc]
+    floor_all = FLOOR_ALL if floor_all is None else floor_all
+    q3div = Q3DIV if q3div is None else q3div
     blocks = dict(BLOCKS)
     if not bn_close:
         blocks.pop("BN")
+    if not cop_close:
+        blocks.pop("COP")
     shares = SHARES if bn_close else SH_OLD + SH_PP
     rows = []
     # opening (30 Sep 2026)
@@ -119,9 +136,10 @@ def run(sc, mid_from_2027=False, payout=.275, synergy=350.0, exit_r=ASSET_R, bre
                 continue
             q = p["kboe"][i] * days / 1000.0
             oil, gas, ngl = realised(name, i, sc, b, t)
-            if name == "COP" and sc == "Bear" and cop_floor and not use_mid and i in (2, 3, 4, 5):
-                share = .8 if i < 5 else .8 * .25
-                gas = share * max(gas, 110) + (1 - share) * gas      # floor ~$110/boe [F]
+            floor_on = floor_all or (sc == "Bear" and not use_mid)
+            if name == "COP" and cop_floor and floor_on and i in (2, 3, 4, 5):
+                share = .8 if i < 5 else .8 * .25                    # 2028: Q1 only, on the annual price [A]
+                gas = share * max(gas, COP_FLOOR) + (1 - share) * gas  # floor ~$110/boe [F]
             mo, mg, mn = p["mix"]
             r = q * (mo * oil + mg * gas + mn * ngl)
             cx = p["capex"][i] * (cop_capex_mult if name == "COP" else 1)
@@ -178,14 +196,14 @@ def run(sc, mid_from_2027=False, payout=.275, synergy=350.0, exit_r=ASSET_R, bre
         mfcf = cffo - r["capex"] - r["abex"] - r["expl"] - r["lease"]
         extra = 0.0
         if lab == "Q4-26":
-            extra += 364.0                                 # Q3-26 dividend paid 25 Nov to VAR holders [B]
+            extra += q3div                                 # Q3-26 dividend paid 25 Nov to VAR holders [F]
             extra -= 300.0                                 # Goliat/Fenja sale proceeds [A] ("up to $350m")
-            extra -= SH_PP * 42 / USDNOK * .985            # placement, net of ~1.5% fees [A]
+            extra -= PP_NET                                # placement, net of ~1.5% fees [A]
             if bn_close:
-                extra += 1000.0 + 235.0                    # BlueNord NIBD assumed [A] + cash consideration [F]
-        if lab == "Q1-27":
+                extra += 1000.0 + BN_CASH                  # BlueNord NIBD assumed [A] + cash consideration [F]
+        if lab == "Q1-27" and cop_close:
             extra += 2500.0                                # COP cash at completion [F]
-        if lab == "Q2-27":
+        if lab == "Q2-27" and cop_close:
             extra += 1400.0                                # COP 2026 tax liability paid H1-27 [F]
         # dividends paid in period
         paid_div = 0.0

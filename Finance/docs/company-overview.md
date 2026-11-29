@@ -29,7 +29,7 @@
 | DNB Bank (DNB) | — | Update 1, 22 Oct `old` | NOK 314.70 | NOK 325.70 | 7.0% | NOK 275.2 | −15.5% | fails | −3.5% / 14.1% | Q4 report 4 Feb |
 | Storebrand (STB) | — | 24 Oct (19 Oct build) `old` | NOK 189.00 | NOK 199.80 | 5.3% | NOK 156.9 | −21.5% | fails | −7.2% / 12.9% | Q4 report 10 Feb |
 | Anthropic (ANT) | — | v1.1, 20 Nov (19 Nov close) | $97.17 | $82.79 (25 Nov) | −4.6% | $58.9 | −29% | fails | −42.1% / 21.1% | Closing 8-K ~25 Nov |
-| Vår Energi (VAR) | — | v1.0, 25 Nov (new) | NOK 44.65 (24 Nov) | NOK 43.56 | −22.1% | NOK 19.8 | −54.5% | fails | −50.5% / 13.3% | BlueNord closing ~year-end; Q4 report 9 Feb |
+| Vår Energi (VAR) | — | v1.1, 29 Nov (gas path from the oil baseline) | NOK 44.01 (27 Nov) | NOK 44.01 (27 Nov) | −27.0% (deal fails −20.3%) | NOK 17.6 | −60.1% | fails | −57.2% / 10.7% | BlueNord closing ~year-end; Q4 report 9 Feb; COP completion ~31 Mar |
 | Kongsberg (KOG) | — | v2, 29 Oct `old` (hold) | NOK 352.70 | NOK 340.30 | −16.2% | NOK 144 | −58% | fails | −31.5% / −5.9% | On hold (user) |
 | Rheinmetall (RHM) | — | 7 Oct `old` (hold) | €926.20 | €765.70 | −22.9% | €294 | −62% | fails | −38.9% / −12.2% | On hold (user) |
 | Borr Drilling (BORR) | — | v4, 21 Nov (hold: on request) | $3.41 | $4.08 (25 Nov) | −100% (no equity value) | $0 | −100% | fails | −100% / 22.3% | Q4 report ~17 Feb |
