@@ -85,6 +85,7 @@ Kept by the `update-chain` skill; checked by
 | review-ai-h1 | docs/review-ai-h1-non-k1-funding.md | - | static | - | - | - | - | - | Review, not updated (11 Nov 2026: AI BBB checkpoint 10, H1 compute bought outside K1 and its funding; Option A+ adopted by the user and applied 11 Nov (ai-market-bbb 2026-11-11.1)) |
 | review-ai-k1 | docs/review-ai-k1-sustainability.md | - | static | - | - | - | - | - | Review, not updated (11 Nov 2026: is K1 Base the most likely path or the companies' plan; return gap; recommends Option D, a cycle-first K1 section with K1 Base 790 / 1,120 / 1,170 / 1,170; Option D adopted by the user and applied 11 Nov (ai-market-bbb 2026-11-11.2)) |
 | review-nvda-comp | docs/review-nvda-competition.md | - | static | - | - | - | - | - | Review, not updated (23 Nov 2026: NVIDIA against custom silicon and AMD for LLMs; margin and share risk from 2028, Rubin not a deal-breaker; competition sensitivity in nvda declined for now (user)) |
+| review-hy-loss | docs/review-hy-spread-and-loss.md | - | static | - | - | - | - | - | Review, not updated (29 Nov 2026: HY spread and credit loss method for 2028–29 on hy-market-bbb 2026-11-29.2: market info, cycle, equity, oil, stressed bonds, recovery, manager record, literature; proposals P1–P14, none applied) |
 | weekly | docs/weekly-update.md | update-chain | static | - | - | - | - | - | Running report of the weekly run and the midweek check; read by no document |
 
 ## Inputs
