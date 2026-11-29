@@ -1447,7 +1447,7 @@ Use by skill:
 - Reference fund: Arctic Return run on the same date and baseline; class and fee stated; carry
   spread from both estimates; step-up ratios against the market step-up shown for every HY fund.
 - Fund credit loss: named bonds individually from today's mark, plus the performing book at the market FTD × LGD × q (2027 0.5×, then 1.0×; a manager adjustment only when founded); excess over NIBOR follows the default cycle, one-off spread MTM on its own line; the same price, PD and
-  recovery for a bond in every fund; restructurings valued on their own; residual from the record
+  recovery for a bond in every fund; restructurings valued on their own; performing-book loss at the market rate × q (manager adjustment only when founded)
   shown with its length; Bear catalyst loss named by row.
 - Change log complete (previous → new) or explicit "kept unchanged".
 - Every fetched value has source, as-of date and unit; raw kept beside derived; validation
