@@ -1,29 +1,26 @@
 # Nordic HY funds — 29 November 2026
 
-**Status:** Final (data provisional where marked) · fund-mode re-run of all five HY funds and the reference fund **for a method change only** (29 Nov: residual for unseen defaults 2027 0.5×, then 1.0×; every input of the 29 Nov run kept) · skills `hy-market-bbb` **2026-11-29.1** (fund mode, F4 item 5 and its excess check), `iaf-valuation` **2026-11-27.1** (time grid only) · inputs read: **`docs/hy-market-bbb.md` of 28 Nov** (Interface and latest change-log entry) and **`docs/hy-issuers.md` of 28 Nov** (fund read-out, Norse valuation, Heimdal's November gap) · fund data: Nordnet NAVs and returns of **26 Nov**, October reports, Fondsfinans 31 Oct and Heimdal 30 Oct holdings · **stale after 5 Dec 2026** (Heimdal's November reports and the November anchor spread, ~4 Dec) · over target (876 lines, ceiling 1,000): six funds plus the spread and beta tests.
+**Status:** Final (data provisional where marked) · fund-mode re-run of all five HY funds and the reference fund **for a method change only** (29 Nov, skill .2: performing-book loss at the market FTD × LGD × q by sector row, 2027 0.5×, then 1.0×, replacing the manager-record residual; every input of the 29 Nov run kept) · **verdicts flipped: HH N, HH+ and SIS Attractive → Marginal** · skills `hy-market-bbb` **2026-11-29.2** (fund mode, F4 item 5 and its excess check), `iaf-valuation` **2026-11-27.1** (time grid only) · inputs read: **`docs/hy-market-bbb.md` of 28 Nov** (Interface and latest change-log entry) and **`docs/hy-issuers.md` of 28 Nov** (fund read-out, Norse valuation, Heimdal's November gap) · fund data: Nordnet NAVs and returns of **26 Nov**, October reports, Fondsfinans 31 Oct and Heimdal 30 Oct holdings · **stale after 5 Dec 2026** (Heimdal's November reports and the November anchor spread, ~4 Dec) · over target (876 lines, ceiling 1,000): six funds plus the spread and beta tests.
 
 ## Summary
 
-| Fund | Verdict (29 Nov: skill 28.1 → 29.1) | E / R (% of 0.254) | What drives it |
+| Fund | Verdict (29 Nov: skill 29.1 → 29.2) | E / R (% of 0.254) | What drives it |
 |---|---|---|---|
-| Fondsfinans Kreditt B | Attractive → **Attractive** | **0.497 (196%)** (was 0.536) | Smallest stress loss (R 4.95); named loss 0.09; residual 0.65 now from 2027 |
-| Fondsfinans High Yield B | Attractive → **Attractive** | **0.462 (182%)** (was 0.493) | Granular book, 3.8% of NAV at risk; residual 0.67 now from 2027 |
-| Sissener Corporate Bond R | Attractive → **Attractive** | **0.354 (140%)** (no change: residual 0) | Named loss 1.11 on seven bonds; the Q4 widening is earned back in 2027 |
-| Heimdal Høyrente Pluss B | Attractive → **Attractive, on the line** | **0.271 (107%)** at spread beta 1.2 (was 0.284; 0.305 at β 1.0) | Norse costs 1.8 pp from par; stub −1.1%; Marginal from β ~1.32 |
-| **Heimdal Høyrente N** | Attractive, on the line → **Attractive, on the line** (not flipped) | **0.257 (101%)** at spread beta 1.2 (was 0.270; 0.290 at β 1.0) | Stub −0.7% (Norse, a book-wide November fall); Marginal from β ~1.22, and in six other sensitivities |
-| *Arctic Return L (reference)* | Not graded | *0.085 (33%)* (was 0.107) | NIBOR + 0.12 pp; residual 0.10 now from 2027 |
+| Fondsfinans Kreditt B | Attractive → **Attractive** | **0.509 (200%)** (was 0.497) | Smallest stress loss (R 4.95); market-rate loss at q 0.47 (0.23 / 0.58 / 0.62) is below the record (0.65) |
+| Fondsfinans High Yield B | Attractive → **Attractive** | **0.409 (161%)** (was 0.462) | Granular book; market-rate loss 0.47 / 1.12 / 1.23 against the record 0.67 |
+| Sissener Corporate Bond R | Attractive → **Marginal (flipped, on the line)** | **0.244 (96%)** (was 0.354) | Record residual 0 replaced by the market rate (0.35 / 0.88 / 1.13): shipping, industry, consumer |
+| **Heimdal Høyrente N** | Attractive, on the line → **Marginal (flipped)** | **0.223 (88%)** at β 1.2 (was 0.257; 0.252 at β 1.0) | Market rate 0.36 / 0.80 / 1.22 against the record 0.46; R 11.0 unchanged |
+| **Heimdal Høyrente Pluss B** | Attractive, on the line → **Marginal (flipped)** | **0.208 (82%)** at β 1.2 (was 0.271; 0.234 at β 1.0) | q 1.02: market rate 0.52 / 1.19 / 1.72 against the record 0.46 |
+| *Arctic Return L (reference)* | Not graded | *0.085 (33%)* | NIBOR + 0.12 pp; own IG method (F10), not moved |
 
-- **Inputs kept from the 29 Nov run:** fund-implied market widening ~+20 bp in November → stub
-  spread 510 bp (Base 2027 stays 490); Heimdal spread beta 1.2 (range 1.1–1.5).
-- **This run (method only):** residual for unseen defaults 2027 half, from 2028 full (was 0 / half /
-  full), Base and Bear (R unchanged; Bull half). E falls by residual ÷ 3.25: FF −0.21, FFK −0.20,
-  HH and HH+ −0.14, Arctic −0.03, SIS 0. The 2027 pull-back 510 → 490 bp is a **one-off MTM** line.
-- **Excess check (flat Base spreads):** steady within 0.3 pp for FF, FFK and Arctic; it **fails for
-  HH, HH+ and SIS** (+0.5 to +1.2 pp a year to 2029): today's named loss (2.14 / 1.11) runs off
-  against a smaller record residual (0.46 / 0). Held at 2027: HH N 0.180 (Unattractive), HH+ 0.195.
-- **What could flip a verdict:** HH N goes Marginal at β ≥ ~1.22, HX at YTM, the November widening
-  not earned, the 2027 allowance, class A or the PDs doubled; HH+ at β ≥ ~1.32, HX at YTM, the
-  widening not earned or the PDs doubled. Fondsfinans and Sissener hold in every sensitivity.
+- **This run (method only, skill 29.2; every 29 Nov input kept, stub 510 bp, Heimdal β 1.2):**
+  performing-book loss = Σ performing weight per sector row × HY BBB FTD × 55% × q, 2027 0.5×, then
+  1.0×; named bonds rejoin their rows in 2029. It replaces the record residual (now a cross-check);
+  **no manager adjustment** (none founded). R unchanged (SIS +0.07, performance fee).
+- **Excess check (flat spreads):** passes for every fund: steps = the default cycle and the run-off
+  of today's individually judged named loss (a one-off like the MTM); the rest ≤ 0.2 pp.
+- **What could flip back:** a founded manager adjustment to the record (HH N 0.257, HH+ 0.271, SIS
+  0.354); SIS also at q ≤ ~0.69. FF and FFK hold in every sensitivity.
 
 ## How to read this
 
@@ -45,16 +42,11 @@
 
 | Short | Meaning |
 |---|---|
-| FF, FF HY | Fondsfinans High Yield (class B) |
-| FFK | Fondsfinans Kreditt (class B) |
-| SIS | Sissener Corporate Bond (class NOK-R) |
-| HH, HH N | Heimdal Høyrente (class N) |
-| HH+, Pluss | Heimdal Høyrente Pluss (class B) |
-| Arctic L | Arctic Return, class L: the reference fund |
+| FF (FF HY) · FFK · SIS · HH (HH N) · HH+ (Pluss) · Arctic L | Fondsfinans High Yield B · Fondsfinans Kreditt B · Sissener Corporate Bond NOK-R · Heimdal Høyrente N · Heimdal Høyrente Pluss B · Arctic Return L (the reference fund) |
 | β | Spread beta: the fund's spread move ÷ the market's |
 | PD | One-year default probability |
 | Loss if default | (price − recovery) ÷ price + half a year of the bond's yield, % of today's value |
-| q | Quality factor (fund default risk ÷ that of its sector mix); used only for the Bear catalyst loss |
+| q | Quality factor (fund default risk ÷ that of its sector mix); scales the performing-book loss and the Bear catalyst loss |
 | MTM / YTM | Mark-to-market / yield to maturity |
 | SSSN | HX's 7% super senior bonds 2028 |
 | pp / bp | Percentage point / basis point (0.01 pp) |
@@ -70,27 +62,27 @@
 - **Issuer inputs:** `docs/hy-issuers.md` 28 Nov: Norse In restructuring (mark 50, our recovery 10,
   range 0–25); named 2027 Base / Bear HH 2.14 / 5.30, HH+ 2.14 / 5.31, SIS 1.11 / 2.85, FF 0.34 /
   0.90, FFK 0.09 / 0.30; Heimdal weights from the 30 Oct holdings pages.
-- **November reports are not out** (Heimdal ~4 Dec, Sissener and Fondsfinans ~8 Dec `[?]`); no
-  manager post on Nordnet after Heimdal's Norse post of 27 Nov.
-- **Class figures:** monthly reports quote class A (except Sissener). Heimdal N and Pluss B = A +
-  0.15 pp; Fondsfinans B = A + 0.04 pp. **Heimdal's forum yields are read as class N/B** `[A]`:
-  the 28 Oct post (9.77%) sat 0.17 pp above the 30 Oct report's class A NOK yield (9.60%) at the
-  same NAV.
+- **November reports are not out** (Heimdal ~4 Dec, Sissener and Fondsfinans ~8 Dec `[?]`).
+- **Class figures:** reports quote class A (not Sissener); N and Pluss B = A + 0.15 pp, FF B = A +
+  0.04. Heimdal's forum yields are read as class N/B `[A]` (28 Oct post 9.77% vs report A 9.60%).
 - **Oldest inputs:** Sissener holdings beyond the top 10 (~30 Sep); Shearwater, Tullow, W&T and
   Viaplay prices (stale, end-2025 to Feb 2026); Arctic holdings 30 Jun.
 - **Method in short `[A]`** (skill fund mode F2–F7, F10):
-  - **Credit loss** only on named at-risk bonds (watchlist Watch or worse), one price, PD and
-    recovery per bond in every fund; 2027 full PD, 2028 half, 2029 none. Performing bonds: zero in
-    Base. Residual for unseen defaults from the manager's record: **half / full / full** in 2027–29
-    (skill 29.1), in Base and Bear; Bull half of that.
+  - **Named at-risk bonds** (watchlist Watch or worse) individually from today's mark, one price, PD
+    and recovery per bond in every fund; 2027 full PD, 2028 half, 2029 none.
+  - **Performing book (skill 29.2):** Σ performing weight per sector row (fund mapping; named and
+    restructurings excluded, dry powder at the market row as deployed) × HY BBB FTD × LGD × q:
+    Base FTD by row, 55%; Bull FTD, 50%; **2027 0.5×, 2028–29 1.0×**; named bonds rejoin their rows
+    in 2029. IG, bank capital and cash 0 `[A]`. In Bear the Base part as in Base, plus the catalyst.
   - **Restructurings in progress** (HX old loan, Booster, Jøtul, Norse) are valued on their own.
   - **Carry** = NIBOR + the fund's carry spread at the stub, moved with the market path × β;
     MTM = credit duration × β × the change in the year-end spread, from the 510 bp stub level.
   - **Bear:** named bonds at Bear PD and recovery, restructurings at Bear, plus a catalyst loss on
     the performing book (q × (Bear − Base sector default rate) × Bear LGD).
-  - **How the paths are built:** the 29 Nov (skill 28.1) paths, themselves the 9 Nov paths plus the
-    change in each component, less the residual change (2027 and 2028: −0.5 × residual each in Base
-    and Bear, −0.25 × in Bull). 2028–29 values carry the old rounding (0.05–0.1 pp).
+  - **How the paths are built:** the 29 Nov (skill 29.1) paths less the change in loss per year
+    (market-rate performing loss − the record residual; Bear as Base; Bull on its own FTD path; SIS
+    net of its 20% performance fee where above the hurdle). E changes by −ΣΔ ÷ 3.25. 2028–29 values
+    carry the old rounding (0.05–0.1 pp).
 
 ## Fund-implied spread check (skill Leading view; returns to 26 Nov)
 
@@ -113,11 +105,10 @@ funds' fixed coupons sit mostly in USD and EUR bonds: **(a) the skill rule, the 
 - **Market move:** the quality funds agree within ±15 bp on each reading: +23 to +34 bp (a), +7 to
   +19 bp (b); the midpoint of the two rate readings is used. **Central +20 bp → stub spread 510 bp**
   (range 500–520) `[A]`; the 16–20 Nov sell-off was partly reversed on 23–24 Nov.
-- **Global context `[F]`** (FRED, 30 Oct → 26 Nov): Euro HY OAS 3.59 → 3.59%; US CCC 13.27 → 14.17%.
+- **Context `[F]`** (FRED, 30 Oct → 26 Nov): Euro HY OAS 3.59 → 3.59%; US CCC 13.27 → 14.17%. The
+  HY BBB watch call "wider" (+50) is not met: +20 bp moves only the stub spread used here.
 - **Heimdal's own book** widened ~+30–40 bp beyond the market after Norse, with the CCC sell-off
   (`docs/hy-issuers.md`: −0.92 / −0.73 pp unexplained); the 3-month figures carry partly named marks.
-- **Watch call "wider" (`docs/hy-market-bbb.md`):** two families now (L2, L4), but +20 bp, not +50,
-  is below the minimum change: it moves only the stub spread used here.
 
 ## Heimdal's spread beta (test asked by `docs/hy-issuers.md`)
 
@@ -131,45 +122,43 @@ funds' fixed coupons sit mostly in USD and EUR bonds: **(a) the skill rule, the 
 
 - **Decision: β = 1.2 for HH N and HH+** (range 1.1–1.5) `[A]`: the long sample and the down months
   without named marks agree; March 2020 (1.5) was a different book; one month at 2–3 is weak. HH+
-  takes HH's beta (same team, style and names).
-- **Verdict at β 1.0 and 1.2:**
+  takes HH's beta (same team, style and names). Verdict at β 1.0 and 1.2:
 
-| Fund | β | E | R | E / R (% of 0.254) | Verdict | Marginal from |
+| Fund | β | E | R | E / R (% of 0.254) | Verdict | Unattractive from |
 |---|---|---|---|---|---|---|
-| HH N | 1.0 | 2.85 | 9.82 | 0.290 (114%) | Attractive | — |
-| HH N | **1.2 (judged)** | **2.83** | **11.00** | **0.257 (101%)** | **Attractive, on the line** | **β ≈ 1.22** (1.3: 0.243; 1.4: 0.231) |
-| HH+ B | 1.0 | 3.04 | 9.97 | 0.305 (120%) | Attractive | — |
-| HH+ B | **1.2 (judged)** | **3.02** | **11.13** | **0.271 (107%)** | **Attractive, on the line** | **β ≈ 1.32** (1.4: 0.244; 1.5: 0.232) |
+| HH N | 1.0 | 2.47 | 9.82 | 0.252 (99%) | Marginal, on the line | — |
+| HH N | **1.2 (judged)** | **2.45** | **11.00** | **0.223 (88%)** | **Marginal** | **β ≈ 1.5** (1.3: 0.211; 1.4: 0.200) |
+| HH+ B | 1.0 | 2.34 | 9.97 | 0.234 (92%) | Marginal | — |
+| HH+ B | **1.2 (judged)** | **2.32** | **11.13** | **0.208 (82%)** | **Marginal** | **β ≈ 1.4** (1.4: 0.187; 1.5: 0.178) |
 
-## Comparison (29 Nov re-run, skill 29.1, on the 28 Nov HY BBB; Base unless stated; % p.a., NOK, after the class fee)
+## Comparison (29 Nov re-run, skill 29.2, on the 28 Nov HY BBB; Base unless stated; % p.a., NOK, after the class fee)
 
 ### Decision
 
 | Fund | NAV per unit, NOK (26 Nov; 1 month) | Base window return | E | R | E / R (% of 0.254) | Verdict |
 |---|---|---|---|---|---|---|
-| **FFK B** | 12,057.31 (+0.44%) | **7.0** | **2.46** | **4.95** | **0.497 (196%)** | **Attractive** |
-| **FF HY B** | 11,441.17 (+0.47%) | **7.7** | **3.11** | **6.74** | **0.462 (182%)** | **Attractive** |
-| **SIS NOK-R** | 178.85 (+0.56%) | **6.5** | **1.91** | **5.39** | **0.354 (140%)** | **Attractive** |
-| **HH+ B** (β 1.2) | 107.08 (−1.65%) | **7.6** | **3.02** | **11.13** | **0.271 (107%)** | **Attractive, on the line** |
-| **HH N** (β 1.2) | 121.63 (−1.31%) | **7.4** | **2.83** | **11.00** | **0.257 (101%)** | **Attractive, on the line** |
+| **FFK B** | 12,057.31 (+0.44%) | **7.1** | **2.52** | **4.95** | **0.509 (200%)** | **Attractive** |
+| **FF HY B** | 11,441.17 (+0.47%) | **7.3** | **2.76** | **6.74** | **0.409 (161%)** | **Attractive** |
+| **SIS NOK-R** | 178.85 (+0.56%) | **5.9** | **1.33** | **5.46** | **0.244 (96%)** | **Marginal, on the line** |
+| **HH N** (β 1.2) | 121.63 (−1.31%) | **7.0** | **2.45** | **11.00** | **0.223 (88%)** | **Marginal** |
+| **HH+ B** (β 1.2) | 107.08 (−1.65%) | **6.9** | **2.32** | **11.13** | **0.208 (82%)** | **Marginal** |
 | *Arctic Return L* | *1,492.32 (+0.47%)* | *4.7* | *0.12* | *1.41* | *0.085 (33%)* | *Reference* |
 
-- **Step-up over Arctic L (market 0.288):** FFK 0.66 · FF 0.56 · SIS 0.45 · HH+ 0.30 · HH N 0.28
-  (β 1.0: HH+ 0.34, HH N 0.32). **HH N is now just below the market's step-up:** moving from Arctic
-  to HH N pays slightly less per unit of extra risk than the index would.
-- **On 2027–29 alone** (without the realised Q4): HH N earns NIBOR + 3.75 pp and HH+ NIBOR + 4.1,
-  against FF 3.35, FFK 2.6 and SIS 2.0. For Heimdal and Sissener this rises year by year as the
-  named loss runs off (excess check, fund sections).
+- **Step-up over Arctic L (market 0.288):** FFK 0.68 · FF 0.49 · SIS 0.30 · HH N 0.24 · HH+ 0.23
+  (β 1.0: HH N 0.28, HH+ 0.26). **Both Heimdal funds are below the market's step-up:** moving from
+  Arctic to them pays less per unit of extra risk than the index would.
+- **On 2027–29 alone** (without the realised Q4): HH N and HH+ earn NIBOR + 3.3 pp, against FF 2.95,
+  FFK 2.7 and SIS 1.4. Heimdal's rises toward 2029 as the named loss runs off (excess check).
 
 ### Risk
 
-| Fund | At-risk bonds (% of NAV) | Named loss 2027 Base (+ half residual) | Credit loss 2027 Bear (named + restructurings + catalyst + half residual) | Bear window / worst year | Single-name stress | Oil exposure |
+| Fund | At-risk bonds (% of NAV) | Named loss 2027 Base (+ performing at market, 0.5×) | Credit loss 2027 Bear (named + restructurings + catalyst + performing) | Bear window / worst year | Single-name stress | Oil exposure |
 |---|---|---|---|---|---|---|
-| FF HY B | 3.8 | 0.34 + 0.34 | 0.90 + 0 + 1.16 + 0.34 = **2.40** | 7.0 / +1.7 (2027) | ~−1.6 (Bulk Infrastructure or Kistefos) | ~36% |
-| FFK B | 1.3 | 0.09 + 0.33 | 0.30 + 0 + 0.62 + 0.33 = **1.25** | 7.0 / +2.8 (2027) | ~−1.3 (Yinson or OKEA) `[A]` | ~32% |
-| SIS NOK-R | 14.6 | 1.11 + 0 | 2.85 + 0 + 0.67 + 0 = **3.52** | 5.5 / +1.2 (2027) | −2.9 (Nynas) | ~40% |
-| HH+ B | 30.1 + 1.57 restructurings | 2.14 + 0.23 | 5.31 + 0.43 + 1.18 + 0.23 = **7.15** | 5.6 / −2.7 (2027) | ~−4.2 (Archer, Floatel or Agilyx) | ~31% |
-| HH N | 29.6 + 1.30 restructurings | 2.14 + 0.23 | 5.30 + 0.45 + 0.84 + 0.23 = **6.82** | 5.8 / −3.0 (2027) | −4.9 (Flora and Sigma) | ~32% |
+| FF HY B | 3.8 | 0.34 + 0.47 | 0.90 + 0 + 1.16 + 0.47 = **2.53** | 6.7 / +1.6 (2027) | ~−1.6 (Bulk Infrastructure or Kistefos) | ~36% |
+| FFK B | 1.3 | 0.09 + 0.23 | 0.30 + 0 + 0.62 + 0.23 = **1.15** | 7.1 / +2.9 (2027) | ~−1.3 (Yinson or OKEA) `[A]` | ~32% |
+| SIS NOK-R | 14.6 | 1.11 + 0.35 | 2.85 + 0 + 0.67 + 0.35 = **3.87** | 4.9 / +0.85 (2027) | −2.9 (Nynas) | ~40% |
+| HH+ B | 30.1 + 1.57 restructurings | 2.14 + 0.52 | 5.31 + 0.43 + 1.18 + 0.52 = **7.44** | 4.9 / −3.0 (2027) | ~−4.2 (Archer, Floatel or Agilyx) | ~31% |
+| HH N | 29.6 + 1.30 restructurings | 2.14 + 0.36 | 5.30 + 0.45 + 0.84 + 0.36 = **6.95** | 5.4 / −3.1 (2027) | −4.9 (Flora and Sigma) | ~32% |
 | *Arctic L* | 0 | 0 + 0.05 | 0 + 0 + 0.37 + 0.05 = **0.42** | 4.1 / +3.6 (2027) | — | ~1% |
 
 ### Profile
@@ -183,9 +172,9 @@ funds' fixed coupons sit mostly in USD and EUR bonds: **(a) the skill rule, the 
 | HH N | Workout | **~10.15% N** (26 Nov `[A]`: midpoint of 10.03%, the 20 Nov forum yield less Norse and the recovery, and 10.25%, the 30 Oct yield plus the implied move); 9.75% on 30 Oct | 2.1 / 1.08 (20 Nov) | ~9% "cash and IG" → liquidity buffer | 0.82 (spread) | Daily; swing pricing |
 | *Arctic L* | Short-dated IG credit | 5.4% running yield (30 Oct; NOK-hedged); carry spread ~0.74 pp gross `[A]` | 1.3 / 0.24 | FRN-heavy liquidity fund | Internal score 95% IG | Daily |
 
-- **Ranking by reward per unit of risk:** FFK (0.497), FF HY (0.462), SIS (0.354), HH+ (0.271),
-  HH N (0.257), *Arctic L (0.085)*. **By expected return:** FF HY 7.7, HH+ 7.6, HH N 7.4, FFK 7.0,
-  SIS 6.5, *Arctic 4.7*. **By stress loss, smallest first:** FFK 4.95, SIS 5.39, FF 6.74, HH N
+- **Ranking by reward per unit of risk:** FFK (0.509), FF HY (0.409), SIS (0.244), HH N (0.223),
+  HH+ (0.208), *Arctic L (0.085)*. **By expected return:** FF HY 7.3, FFK 7.1, HH N 7.0, HH+ 6.9,
+  SIS 5.9, *Arctic 4.7*. **By stress loss, smallest first:** FFK 4.95, SIS 5.46, FF 6.74, HH N
   11.00, HH+ 11.13.
 - **Held-to-maturity view:** the window ends at 500 bp, 10 bp below the 510 stub (~+0.02 pp a year).
 
@@ -193,11 +182,11 @@ funds' fixed coupons sit mostly in USD and EUR bonds: **(a) the skill rule, the 
 
 | Fund (E / R) | Sensitivities (E / R; against 0.254 unless stated) |
 |---|---|
-| **HH N** (0.257, 101%; β 1.2) | **Seven put it at Marginal or below:** named stress persists (credit loss held at the 2027 level through 2029) **0.180 (71%, Unattractive)**; named PDs doubled 0.202 (79%); HX at YTM 0.219 (86%); β 1.4 0.231 (91%), β 1.3 0.243 (96%); November own-book widening not earned as carry (start at the 30 Oct yield + the market's 20 bp) 0.231 (91%); class A 0.243 (96%); 2027 allowance 0.68 pp 0.245 (96%). On the line: residual 0.5 pp 0.254 (100%); Bear as a shock 0.216 against 0.216 (100%). Above: Norse mark in 2027 instead of the stub 0.257; start at the 20 Nov forum yield less Norse only (read as class A) 0.277; β 1.0 0.290 |
-| **HH+** (0.271, 107%; β 1.2) | Named stress persists 0.195 (77%); named PDs doubled 0.221 (87%); β 1.5 0.232 (91%), β 1.4 0.244 (96%); HX at YTM 0.243 (96%); own-book widening not earned 0.252 (99%). On the line: 2027 allowance 0.84 pp 0.254 (100%). Above: class A 0.258; residual 0.5 pp 0.268; β 1.0 0.305; Bear as a shock 0.229 against 0.216 (106%) |
-| **FF HY** (0.462, 182%) | 2027 allowance 0.66 pp 0.447; no dry powder ~0.45; class A 0.456; named PDs doubled 0.462; residual 0.5 pp 0.481; named stress persists: no change (loss already steady at 0.67–0.84); Bear as a shock 0.369 against 0.216 |
-| **SIS** (0.354, 140%) | Named stress persists 0.278 (110%); residual 0.5 pp 0.297 (117%); 2027 allowance 0.62 pp 0.319 (125%); named PDs doubled 0.331; Intrum 2028 at 75 (Distressed) ~0.34; Bear as a shock 0.286 against 0.216 |
-| **FFK** (0.497, 196%) | Spread beta 1.0 instead of 0.85: ~0.430 (R ~5.74); class A 0.488; 2027 allowance 0.39 pp 0.493; named PDs doubled 0.497; residual 0.5 pp 0.520; named stress persists: no change; Bear as a shock 0.389 against 0.216 |
+| **HH N** (0.223, 88%; β 1.2; Marginal) | **Back to Attractive:** a founded manager adjustment to the record (the 29.1 method) 0.257 (101%). **Unattractive:** HX at YTM 0.185 (73%); named PDs doubled ≈0.168 (66%). Marginal: 2027 at 1.0× the market rate 0.218 (86%); own-book November widening not earned as carry 0.197 (77%); class A 0.209 (82%); β 1.3 0.211, β 1.4 0.200; start at the 20 Nov forum yield less Norse only 0.243 (96%); q 0.71 (rough holdings re-estimate) 0.234 (92%); named bonds not rejoining in 2029 0.236 (93%); β 1.0 0.252 (99%); Bear as a shock 0.187 against 0.216 (87%) |
+| **HH+** (0.208, 82%; β 1.2; Marginal) | **Back to Attractive:** a founded manager adjustment to the record 0.271 (107%). **Unattractive:** HX at YTM 0.180 (71%); own-book widening not earned 0.189 (74%); β 1.4 0.187, β 1.5 0.178; named PDs doubled ≈0.158 (62%). Marginal: 2027 at 1.0× 0.201 (79%); class A 0.195 (77%); named not rejoining 0.224 (88%); β 1.0 0.234 (92%); Bear as a shock 0.176 against 0.216 (81%) |
+| **FF HY** (0.409, 161%) | 2027 at 1.0× 0.398; no dry powder ~0.40; class A ≈0.403; named PDs doubled ≈0.41; named not rejoining 0.412; record instead of the market 0.462; Bear as a shock 0.327 against 0.216 |
+| **SIS** (0.244, 96%; Marginal, on the line) | **Back to Attractive:** record instead of the market (needs a founded judgement) 0.354; q ≤ ~0.69 (0.75 used; q 0.67: 0.258). On the line: named not rejoining in 2029 0.253 (99.6%). Marginal: 2027 at 1.0× 0.236 (93%); Intrum 2028 at 75 ≈0.229; named PDs doubled ≈0.221 (87%); Bear as a shock 0.197 against 0.216 (91%) |
+| **FFK** (0.509, 200%) | Spread beta 1.0 instead of 0.85: ~0.440 (R ~5.74); class A 0.500; 2027 at 1.0× 0.501; record instead of the market 0.497; named PDs doubled ≈0.509; Bear as a shock 0.399 against 0.216 |
 | *Arctic L* (0.085) | Carry spread 0.5 / 0.9 pp: E −0.11 / 0.28; spread beta 0.40: ~0.06; class A ~0.23; class I ~0.30 |
 
 - **How they are built `[A]`:**
@@ -206,22 +195,21 @@ funds' fixed coupons sit mostly in USD and EUR bonds: **(a) the skill rule, the 
   - **Own-book widening not earned:** Heimdal's start yield = the 30 Oct NOK yield less Norse plus
     the market's 20 bp (HH 9.70%, HH+ 10.18% class A), i.e. the extra ~30–40 bp of November is a
     lasting rise in loss expectations, not carry.
-  - **2027 allowance for unseen defaults** (skill F4 item 5) = 0.5 × market Base EL 2027 (1.65%) ×
-    q, in place of the 2027 half-residual, in 2027 Base and Bear (R does not move). Untested until
-    the default log's "visible at 1 Jan" column covers a year or the NT report (Feb 2027).
-  - **Named stress persists:** total credit loss (named + residual) held at its 2027 level in
-    2028–29 instead of running off (HH, HH+ 2.37 a year; SIS 1.11, net of the performance fee).
+  - **2027 at 1.0×:** the full performing-book loss in 2027 Base and Bear (R does not move); tested
+    with the default log's "visible at 1 Jan" column and the NT report (Feb 2027).
+  - **Record instead of the market:** the 29.1 method; valid only with a founded manager judgement.
+  - **Named not rejoining:** the named bonds stay out of the performing weight in 2029.
+  - "Named stress persists" is removed (skill 29.2). Values marked ≈ shift the 29.1 value by ΔE ÷ R.
   - **Bear as a shock:** +420 bp from the stub instead of +340, against the 0.216 reference.
 - **Signposts (dated):**
-  - **~30 Nov–4 Dec:** Heimdal's re-mark of Norse after the bankruptcy (our 10: HH −0.28, HH+ −0.80
-    pp from 50) and the **November reports**: per-name contributions behind the −0.92 / −0.73 pp,
-    and the yields.
+  - **~30 Nov–4 Dec:** Heimdal's Norse re-mark (our 10: HH −0.28, HH+ −0.80 pp from 50) and the
+    **November reports** (per-name split of the −0.92 / −0.73 pp; yields).
   - **~4 Dec: the November anchor spread.** Near 510 confirms the stub; ≥ 540 tests the watch call;
     ≤ 470 means the funds' November fall was partly their own.
   - **~8 Dec:** Sissener and Fondsfinans November reports and holdings (Varel's exit, cash).
   - **17 Dec:** Norges Bank MPR 4/26. **28 Dec:** Booster's standstill ends. **31 Dec:** Hofseth's
     first covenant test (27.5%).
-  - **12 Jan / Feb 2027:** HX top-up certificate, then the February coupon (HH N 0.257 → 0.219 at
+  - **12 Jan / Feb 2027:** HX top-up certificate, then the February coupon (HH N 0.223 → 0.185 at
     YTM). **15 Jan:** Borr's coupon. **4 Feb:** Intrum Q4. **Feb 2027:** the NT default report.
 
 ## Credit loss, bond by bond
@@ -289,31 +277,36 @@ tenders or derived prices, with their age.
 
 ### Credit loss per fund (% of NAV)
 
-| Fund | 2027 Base named | Largest contributions | Residual (record): 2027 half, then full | 2027 Bear: named + restructurings + catalyst + half residual |
+| Fund | 2027 Base named | Largest contributions | Performing book, market rate × q: 2027 (0.5×) / 2028 / 2029 · record cross-check | 2027 Bear: named + restructurings + catalyst + performing |
 |---|---|---|---|---|
-| FF HY B | **0.34** | Sigma 0.10, Magnolia 0.07, Foxway 0.07, Hofseth 0.07, Heimstaden 0.03 | 0.67 (2.7 years) | 0.90 + 0 + 1.16 + 0.34 = **2.40** |
-| FFK B | **0.09** | Hofseth 0.05, Foxway 0.04 | 0.65 (the FF team's record) | 0.30 + 0 + 0.62 + 0.33 = **1.25** |
-| SIS NOK-R | **1.11** | Hofseth 0.19, Trustly 0.18, Shearwater 0.17, Intrum 2028 0.16, Tullow 0.15, W&T 0.13, Viaplay 0.12 | 0 (record −0.91; 1.7 years) | 2.85 + 0 + 0.67 + 0 = **3.52** |
-| HH+ B | **2.14** | Trustly 0.37, Intrum 0.37, Sigma 0.35, Shearwater 0.29, Foxway 0.20, Borr 0.15, Viaplay 0.12, Flora 0.11, Convene 0.10, HX SSSN 0.08 | 0.46 (the HH record, NOK basis) | 5.31 + 0.43 + 1.18 + 0.23 = **7.15** |
-| HH N | **2.14** | Sigma 0.43, Trustly 0.38, Intrum 0.36, Shearwater 0.25, Borr 0.19, Foxway 0.17, Flora 0.12, Viaplay 0.10, HX SSSN 0.10, Convene 0.04 | 0.46 (2.75 years, NOK basis) | 5.30 + 0.45 + 0.84 + 0.23 = **6.82** |
-| *Arctic L* | 0 | — (no bond below 94 on 30 Jun) | 0.10 (rating PD 0.19% × 55%) | 0 + 0 + 0.37 + 0.05 = **0.42** |
+| FF HY B | **0.34** | Sigma 0.10, Magnolia 0.07, Foxway 0.07, Hofseth 0.07, Heimstaden 0.03 | 0.47 / 1.12 / 1.23 (q 0.80) · record 0.67 (2.7 years) | 0.90 + 0 + 1.16 + 0.47 = **2.53** |
+| FFK B | **0.09** | Hofseth 0.05, Foxway 0.04 | 0.23 / 0.58 / 0.62 (q 0.47) · record 0.65 (the FF team's) | 0.30 + 0 + 0.62 + 0.23 = **1.15** |
+| SIS NOK-R | **1.11** | Hofseth 0.19, Trustly 0.18, Shearwater 0.17, Intrum 2028 0.16, Tullow 0.15, W&T 0.13, Viaplay 0.12 | 0.35 / 0.88 / 1.13 (q 0.75) · record −0.91 (1.7 years; floor 0) | 2.85 + 0 + 0.67 + 0.35 = **3.87** |
+| HH+ B | **2.14** | Trustly 0.37, Intrum 0.37, Sigma 0.35, Shearwater 0.29, Foxway 0.20, Borr 0.15, Viaplay 0.12, Flora 0.11, Convene 0.10, HX SSSN 0.08 | 0.52 / 1.19 / 1.72 (q 1.02) · record 0.46 (HH's; own 2026 −1.3) | 5.31 + 0.43 + 1.18 + 0.52 = **7.44** |
+| HH N | **2.14** | Sigma 0.43, Trustly 0.38, Intrum 0.36, Shearwater 0.25, Borr 0.19, Foxway 0.17, Flora 0.12, Viaplay 0.10, HX SSSN 0.10, Convene 0.04 | 0.36 / 0.80 / 1.22 (q 0.82) · record 0.46 (2.75 years, NOK basis) | 5.30 + 0.45 + 0.84 + 0.36 = **6.95** |
+| *Arctic L* | 0 | — (no bond below 94 on 30 Jun) | 0.05 / 0.10 / 0.10 (own IG method, F10: rating PD 0.19% × 55%) | 0 + 0 + 0.37 + 0.05 = **0.42** |
 
-- **Base credit loss by year (named + residual):** 2027 = named + half the residual; 2028 = half
-  the named loss + the full residual; 2029 = the full residual. FF 0.67 / 0.84 / 0.67 · FFK 0.42 /
-  0.70 / 0.65 · SIS 1.11 / 0.56 / 0 · HH and HH+ 2.37 / 1.53 / 0.46 · Arctic 0.05 / 0.10 / 0.10.
-- **Price quality:** 52% of SIS's named loss, 24% of HH's and 29% of HH+'s rest on stale or assumed
-  prices; FF and FFK none. All Heimdal prices predate the November re-pricing (in the NAV, not yet
-  allocated to names; it moves the named loss by < 0.05 pp if it sits in the at-risk names).
+- **Performing weights** (% of NAV; named, restructurings, IG, bank and cash out; dry powder at the
+  market row): FF 76 + 1–2 · FFK 66 + 3–6 · SIS 57 + 2.6–5.2 · HH+ 68 · HH 54. Base FTD by row:
+  Interface of `docs/hy-market-bbb.md` and its Other split (Finance, Industry, Consumer). Bull (FTD
+  Bull, LGD 50%): FF 0.33 / 0.69 / 0.75 · FFK 0.16 / 0.35 / 0.37 · SIS 0.24 / 0.51 / 0.67 · HH+ 0.37
+  / 0.70 / 1.04 · HH 0.25 / 0.48 / 0.75.
+- **Base credit loss (named + performing):** FF 0.81 / 1.29 / 1.23 · FFK 0.32 / 0.63 / 0.62 · SIS
+  1.46 / 1.43 / 1.13 · HH+ 2.66 / 2.26 / 1.72 · HH 2.50 / 1.87 / 1.22 · Arctic 0.05 / 0.10 / 0.10.
+- **Manager adjustment: none applied** (no founded judgement). Heimdal: good 2024–25 and the DOF
+  workout, but 2.75 years in a tightening market, 2026 net credit cost +3.3 (market 1.65) and Norse
+  held at par into the bankruptcy. Fondsfinans: 2.7 years with stressed names handled well (Foxway
+  74.65 → 96.3, exits before default), but a tightening market and 2020 −4.7%. Sissener: 1.7 years.
+- **Held to a 100% loss:** none today. Norse (our recovery 10) is the nearest: Heimdal held it at
+  par until the bankruptcy, a judgement issue. The HX old loan (12.5) is a post-restructuring option.
+- **Price quality:** stale or assumed prices carry 52% of SIS's named loss, 24% of HH's, 29% of
+  HH+'s, none of FF's or FFK's; Heimdal prices predate the November re-pricing (< 0.05 pp).
 - **Fund default record 2026:** Norse (27 Nov) is a first-time default in HH and HH+, after HX's
-  2026 restructuring and Booster's missed interest (28 May); Convene's September recapitalisation
-  is `[?]`. None in FF, FFK or SIS this year.
+  restructuring and Booster's missed interest (28 May); Convene `[?]`. None in FF, FFK or SIS.
 - **The Bear catalyst loss** (oil Bear, recession) falls on performing names: HH+ Archer 6.7,
   Floatel 5.9, Agilyx 6.1, Kistefos 4.1; HH Archer 6.0, Floatel 4.2, Kistefos 4.2, European Energy
   4.2; FF HY Yinson 2.0, NEO NEXT 1.6, Navios 1.4, DGOC 1.4, plus BlueNord, DNO, OKEA; SIS DGOC 3.0,
   Acerta 2.6, IPC (E&P), SFL 3.0, Golar 3.5 (shipping), Nynas 4.5, Kistefos 3.7.
-- **Residuals:** FF's 0.67 includes 2024, the Nordic default peak; Heimdal's 0.46 is on the NOK
-  yield basis; Sissener's record nets repricing gains. All records are short (1.7–2.75 years) and
-  from good funds (appendix).
 
 ## Fondsfinans High Yield (class B)
 
@@ -346,8 +339,9 @@ tenders or derived prices, with their age.
 ### Credit loss
 
 - **At-risk 3.8% of NAV; 2027 Base loss 0.34%**; none of Intrum, Trustly, HX, Borr or Norse.
-- Residual 0.67% (2027 half, then full); q 0.80 → Bear catalyst 1.16%; **Bear 2027 credit loss
-  2.40%**. Single-name stress: Bulk Infrastructure or Kistefos (~2.5% each) ~−1.6% at Bear LGD.
+- Performing book at the market rate × q 0.80: 0.47 / 1.12 / 1.23 (record 0.67); Bear catalyst
+  1.16%; **Bear 2027 credit loss 2.53%**. Single-name stress: Bulk Infrastructure or Kistefos (~2.5%
+  each) ~−1.6% at Bear LGD.
 
 ### 2027 Base build
 
@@ -358,32 +352,34 @@ tenders or derived prices, with their age.
 | Dry powder (1% redeployed in 2027 at 490 bp) | +0.05 |
 | Fee (B) | −0.41 |
 | Credit loss (named bonds) | −0.34 |
-| Residual for unseen defaults (0.5 × 0.67) | −0.34 |
+| Performing book at the market rate (0.5 × 0.95: Σ w × FTD × 55% × q 0.80) | −0.47 |
 | Spread MTM, **one-off** (stub 510 → 490 bp × 2.1) | +0.42 |
-| **Total** | **8.47** (NIBOR + 3.7; + 3.26 without the one-off) |
+| **Total** | **8.34** (NIBOR + 3.55; + 3.13 without the one-off) |
 
 ### Return paths (% p.a., NOK, after the class B fee)
 
 | Scenario | Stub | 2027 | 2028 | 2029 | Window (ann.) | Excess over NIBOR |
 |---|---|---|---|---|---|---|
-| Bear | 1.33 | 1.7 | 11.2 | 8.8 | 7.0 | 3.2 |
-| **Base** | **1.33** | **8.47** | **7.57** | **7.55** | **7.7** | **3.11** |
-| Bull | 1.33 | 10.5 | 6.9 | 6.1 | 7.7 | 3.45 |
+| Bear | 1.33 | 1.6 | 10.8 | 8.2 | 6.7 | 2.8 |
+| **Base** | **1.33** | **8.34** | **7.12** | **6.99** | **7.3** | **2.76** |
+| Bull | 1.33 | 10.3 | 6.55 | 5.7 | 7.3 | 3.1 |
 
 - Stub: October +0.20 + November to 26 Nov +0.26 + 27 Nov–31 Dec at ~9.0% (+0.87).
-- **Excess over NIBOR, Base:** 2027 3.68 (3.26 without the one-off MTM) · 2028 3.08 · 2029 3.24.
-  **Check passed:** steps −0.19 / +0.17 pp (2028: half the named loss plus the full residual).
+- **Excess over NIBOR, Base:** 2027 3.55 (3.13 without the one-off MTM) · 2028 2.63 · 2029 2.68.
+  **Check passed:** steps −0.50 / +0.05 pp = the default cycle (performing 0.47 → 1.12 → 1.23: 0.5×
+  → 1.0× and FTD 3.0 → 3.5%) less the named run-off (0.34 → 0.17 → 0); other ≤ 0.02 pp.
 - Bear recovers in 2028–29 as the spread falls from 850 to 520 bp and carry is earned at wide
   spreads; its window excess is above Base because Bear NIBOR is lower.
 
 ### Verdict
 
-**Attractive** (E / R 0.462, 182% of 0.254; E 3.11, R 6.74; step-up over Arctic 0.56). **NAV per
+**Attractive** (E / R 0.409, 161% of 0.254; E 2.76, R 6.74; step-up over Arctic 0.49). **NAV per
 unit, class B: NOK 11,441.17** (26 Nov; +0.47% over one month):
+- the market-rate loss (oil 36%, E&P at 3.0–4.0%) costs 0.35 pp of E against the record;
 - a clean, granular book (3.8% of NAV at risk, top 10 15.5%, 13% bank capital) and a low fee;
 - November behaved like the market (+19 to +34 bp implied), with no named mark;
 - **main risks:** ~36% oil, little dry powder after the October redemptions, and the 2020 record
-  (−4.7%), which hints at a harsher Bear than modelled (Bear 2027 +1.7%).
+  (−4.7%), which hints at a harsher Bear than modelled (Bear 2027 +1.6%).
 
 ## Sissener Corporate Bond Fund (class NOK-R)
 
@@ -419,8 +415,9 @@ unit, class B: NOK 11,441.17** (26 Nov; +0.47% over one month):
   June), but runs no workouts itself. Bear catalyst LGD × 0.90 `[A]`.
 - **At-risk 14.6% of NAV; 2027 Base loss 1.11%** on seven bonds (table above). If none defaults,
   they earn 15–21%; if Hofseth defaults, the fund loses 2.6% × 27% ≈ 0.7% of NAV.
-- **Residual 0** (record −0.91% a year, 1.7 years; at 0.5 pp: 0.297). q 0.75 → catalyst 0.67%;
-  **Bear 2027 credit loss 3.52%**. Single-name stress: Nynas (4.5%) −2.9% at Bear LGD.
+- **Performing book at the market rate × q 0.75: 0.35 / 0.88 / 1.13** (shipping 18% at 1.5 → 3.5%,
+  industry 12%, consumer 7%; record −0.91, 1.7 years, not a founded case for less). Catalyst 0.67%;
+  **Bear 2027 credit loss 3.87%**. Single-name stress: Nynas (4.5%) −2.9% at Bear LGD.
 - 52% of the named loss rests on stale prices (Shearwater, Tullow, W&T, Viaplay).
 
 ### 2027 Base build
@@ -432,33 +429,37 @@ unit, class B: NOK 11,441.17** (26 Nov; +0.47% over one month):
 | Dry powder (half of 5.2% at 490 bp) | +0.12 |
 | TER | −0.41 |
 | Credit loss (named bonds) | −1.11 |
-| Residual for unseen defaults (0.5 × 0; record floored at 0) | 0 |
+| Performing book at the market rate (0.5 × 0.70; q 0.75) | −0.35 |
 | Spread MTM, **one-off** (stub 510 → 490 bp × ~1.6) | +0.32 |
-| Performance fee (20% above NIBOR + 1%) | −0.19 |
-| **Total** | **6.55** (NIBOR + 1.76; + 1.44 without the one-off) |
+| Performance fee (20% above NIBOR + 1%) | −0.12 |
+| **Total** | **6.27** (NIBOR + 1.48; + 1.16 without the one-off) |
 
 ### Return paths (% p.a., NOK, after all fees)
 
 | Scenario | Stub | 2027 | 2028 | 2029 | Window (ann.) | Excess over NIBOR |
 |---|---|---|---|---|---|---|
-| Bear | 1.30 | 1.2 | 8.1 | 7.3 | 5.5 | 1.6 |
-| **Base** | **1.30** | **6.55** | **6.4** | **6.75** | **6.5** | **1.91** |
-| Bull | 1.30 | 7.95 | 6.0 | 5.3 | 6.3 | 2.1 |
+| Bear | 1.30 | 0.85 | 7.4 | 6.4 | 4.9 | 1.0 |
+| **Base** | **1.30** | **6.27** | **5.70** | **5.85** | **5.9** | **1.33** |
+| Bull | 1.30 | 7.75 | 5.6 | 4.75 | 6.0 | 1.8 |
 
 - Stub: October +0.19 + November to 26 Nov +0.40 + 27 Nov–31 Dec at ~7.4% after fees (+0.71).
-- **Excess over NIBOR, Base:** 2027 1.76 (1.44 without the one-off MTM) · 2028 1.91 · 2029 2.44.
-  **Check fails** (+0.47 / +0.53 pp): the named loss runs off (1.11 → 0.56 → 0, ~0.44 a year after
-  the performance fee) with no residual to replace it (record −0.91, floored at 0).
+- **Excess over NIBOR, Base:** 2027 1.48 (1.16 without the one-off MTM) · 2028 1.21 · 2029 1.54.
+  **Check passed:** steps +0.05 / +0.33 pp = the named run-off (1.11 → 0.56 → 0; +0.44 a year after
+  the performance fee) less the rising performing loss (0.35 → 0.88 → 1.13; −0.42 / −0.20); other
+  ≤ 0.1 pp. R 5.46: the 2027 performing loss is net of the performance fee in Base, not in Bear.
 
 ### Verdict
 
-**Attractive** (E / R 0.354, 140% of 0.254; E 1.91, R 5.39; step-up over Arctic 0.45). **NAV per
-unit, class NOK-R: NOK 178.85** (26 Nov; +0.56% over one month):
-- above the line in every sensitivity (lowest 0.278 with the named stress held through 2029);
-- no negative calendar year in Bear (worst +1.2% in 2027; window +5.5%);
-- the old absolute test (NIBOR + 2.0 pp) is not met (E 1.91); orientation only;
-- **main risks:** the seven named bonds (13% of NAV), shipping ~18%, a zero residual on a short
-  record, 52% of the named loss on stale prices, Hofseth's equity raise and 31 Dec covenant test.
+**Marginal, on the line (flipped from Attractive)** (E / R 0.244, 96% of 0.254; E 1.33, R 5.46;
+step-up over Arctic 0.30, just above the market's 0.288). **NAV per unit, class NOK-R: NOK 178.85**
+(26 Nov; +0.56% over one month):
+- the flip is the method alone: the record residual of 0 gave way to the market rate on a book with
+  18% shipping, 12% industry and 7% consumer (−0.58 pp of E after the performance fee);
+- back to Attractive at q ≤ ~0.69 or with the named bonds kept out in 2029 (0.253, on the line);
+- no negative calendar year in Bear (worst +0.85% in 2027; window +4.9%);
+- the old absolute test (NIBOR + 2.0 pp) is not met (E 1.33); orientation only;
+- **main risks:** the seven named bonds (13% of NAV), shipping ~18%, a short record, 52% of the
+  named loss on stale prices, Hofseth's equity raise and 31 Dec covenant test.
 
 ## Heimdal Høyrente Pluss (class B)
 
@@ -492,8 +493,9 @@ unit, class NOK-R: NOK 178.85** (26 Nov; +0.56% over one month):
 - **Restructurings 1.57%:** Norse 1.00 (at 50), HX old loan 0.27, Booster 0.20, Jøtul 0.10. Norse
   at our recovery 10: a further −0.80 pp in the stub (1.80 from par); Bear −0.20, Bull +0.30 in 2027.
   Others: Base 0, Bear −0.23, Bull +0.14. HX carry 0.02 pp removed (0.36 at YTM).
-- Carry spread at the stub **6.43 pp** (10.4% A + 0.85% A fee − 4.80% NIBOR − 0.02 HX). Residual
-  0.46% (2027 half, then full). q 1.02 → Bear catalyst 1.18%. **Bear 2027 credit loss 7.15%.**
+- Carry spread at the stub **6.43 pp** (10.4% A + 0.85% A fee − 4.80% NIBOR − 0.02 HX). Performing
+  book at the market rate × q 1.02: **0.52 / 1.19 / 1.72** (industry 18%, finance 15%; record 0.46).
+  Bear catalyst 1.18%. **Bear 2027 credit loss 7.44%.**
 - **Single-name stress:** Archer, Floatel or Agilyx each about −4.2% at Bear LGD.
 
 ### 2027 Base build (β 1.2)
@@ -504,35 +506,37 @@ unit, class NOK-R: NOK 178.85** (26 Nov; +0.56% over one month):
 | Spread carry (6.43 at the stub; − 0.24 as the market returns to 490 bp × 1.2) | +6.19 |
 | Fee (B) | −0.70 |
 | Credit loss (named bonds) | −2.14 |
-| Residual for unseen defaults (0.5 × 0.46) | −0.23 |
+| Performing book at the market rate (0.5 × 1.04: Σ w × FTD × 55% × q 1.02) | −0.52 |
 | Spread MTM, **one-off** (stub 510 → 490 bp × 2.14 × 1.2) | +0.51 |
-| **Total** | **8.42** (NIBOR + 3.6; + 3.12 without the one-off) |
+| **Total** | **8.13** (NIBOR + 3.34; + 2.83 without the one-off) |
 
 ### Return paths (% p.a., NOK, after the class B fee; β 1.2)
 
 | Scenario | Stub | 2027 | 2028 | 2029 | Window (ann.) | Excess over NIBOR |
 |---|---|---|---|---|---|---|
-| Bear | −1.12 | −2.7 | 11.7 | 10.9 | 5.6 | 1.7 |
-| **Base** | **−1.12** | **8.42** | **8.27** | **9.2** | **7.6** | **3.02** |
-| Bull | −1.12 | 12.2 | 7.8 | 7.4 | 8.0 | 3.8 |
+| Bear | −1.12 | −3.0 | 11.0 | 9.6 | 4.9 | 1.0 |
+| **Base** | **−1.12** | **8.13** | **7.54** | **7.94** | **6.9** | **2.32** |
+| Bull | −1.12 | 11.95 | 7.3 | 6.6 | 7.5 | 3.3 |
 
 - Stub: October −0.13 + November to 26 Nov −1.20 + 27 Nov–31 Dec at ~10.55% (+1.01) + Norse −0.80.
-- At β 1.0: Base 2027 8.4, Bear −1.6; E 3.04, R 9.97.
-- **Excess over NIBOR, Base:** 2027 3.63 (3.12 without the one-off MTM) · 2028 3.78 · 2029 4.89.
-  **Check fails** (+0.66 / +1.11 pp): the named loss runs off (2.14 → 1.07 → 0) against a residual
-  of 0.46, so credit loss falls 2.37 → 1.53 → 0.46. The path assumes today's 30% of at-risk names
-  default or recover by 2029; held at the 2027 loss, E / R is 0.195 (Marginal).
+- At β 1.0: Base 2027 8.1, Bear −1.9; E 2.34, R 9.97.
+- **Excess over NIBOR, Base:** 2027 3.34 (2.83 without the one-off MTM) · 2028 3.05 · 2029 3.63.
+  **Check passed:** steps +0.22 / +0.58 pp = the named run-off (2.14 → 1.07 → 0, +1.07 a year: today's
+  stressed names valued once) less the rising performing loss (0.52 → 1.19 → 1.72; −0.67 / −0.53);
+  other −0.18 / +0.04 (path rounding).
 
 ### Verdict
 
-**Attractive, on the line** (β 1.2: E / R 0.271, 107% of 0.254; E 3.02, R 11.13; β 1.0: 0.305,
-120%; class A 0.258; step-up over Arctic 0.30, above the market's 0.288). **NAV per unit, class B:
-NOK 107.08** (26 Nov; −1.65% over one month):
-- the highest carry of the five; on 2027–29 alone NIBOR + 4.1 pp, rising as the named loss runs off;
+**Marginal (flipped from Attractive, on the line)** (β 1.2: E / R 0.208, 82% of 0.254; E 2.32, R
+11.13; β 1.0: 0.234, 92%; step-up over Arctic 0.23, below the market's 0.288). **NAV per unit,
+class B: NOK 107.08** (26 Nov; −1.65% over one month):
+- the flip is the method alone: q 1.02 on a 68% performing book at the market rate costs 0.70 pp of
+  E against the record residual (0.46);
+- the highest carry of the five; on 2027–29 alone NIBOR + 3.3 pp;
 - **Norse is the costliest single event so far:** 1.8 pp of NAV from par (0.8 still in the stub);
-- Bear's worst year −2.7% (2027), recovered within the window (Bear +5.6% a year);
-- **what flips it:** named stress persisting (0.195), named PDs doubled (0.221), β ≥ ~1.32, HX at
-  YTM (0.243) or the November widening not earned (0.252); the 2027 allowance puts it on the line.
+- Bear's worst year −3.0% (2027), recovered within the window (Bear +4.9% a year);
+- **back to Attractive** only with a founded manager adjustment to the record (0.271); Unattractive
+  at HX at YTM (0.180), the November widening not earned (0.189) or β ≥ ~1.4.
 
 ## Heimdal Høyrente (class N)
 
@@ -567,8 +571,9 @@ NOK 107.08** (26 Nov; −1.65% over one month):
   a further −0.28 pp in the stub (−0.63 from par, plus ~−0.15 on the shares); Bear −0.07, Bull
   +0.10 in 2027. Others: Base 0, Bear −0.38, Bull +0.24. HX carry 0.02 pp removed (0.47 at YTM);
   Heimdal sits in HX's bondholder group; HX needs new funding in Q2 2027.
-- Carry spread at the stub **6.03 pp** (10.0% A + 0.85% A fee − 4.80% NIBOR − 0.02 HX). Residual
-  0.46% (2027 half, then full). q 0.82 → Bear catalyst 0.84%. **Bear 2027 credit loss 6.82%.**
+- Carry spread at the stub **6.03 pp** (10.0% A + 0.85% A fee − 4.80% NIBOR − 0.02 HX). Performing
+  book at the market rate × q 0.82: **0.36 / 0.80 / 1.22** (record 0.46). Bear catalyst 0.84%.
+  **Bear 2027 credit loss 6.95%.**
 - **Single-name stress:** Flora and Sigma (7.8%) in default −4.9%; Intrum and Trustly together
   (6.8%) ~−4.4% at Bear loss if default; Archer −3.9%.
 
@@ -580,37 +585,38 @@ NOK 107.08** (26 Nov; −1.65% over one month):
 | Spread carry (6.03 at the stub; − 0.24 as the market returns to 490 bp × 1.2) | +5.79 |
 | Fee (N) | −0.70 |
 | Credit loss (named bonds) | −2.14 |
-| Residual for unseen defaults (0.5 × 0.46) | −0.23 |
+| Performing book at the market rate (0.5 × 0.71: Σ w × FTD × 55% × q 0.82) | −0.36 |
 | Spread MTM, **one-off** (stub 510 → 490 bp × 2.17 × 1.2) | +0.52 |
-| **Total** | **8.03** (NIBOR + 3.2; + 2.72 without the one-off) |
+| **Total** | **7.90** (NIBOR + 3.11; + 2.59 without the one-off) |
 
 ### Return paths (% p.a., NOK, after the class N fee; β 1.2)
 
 | Scenario | Stub | 2027 | 2028 | 2029 | Window (ann.) | Excess over NIBOR |
 |---|---|---|---|---|---|---|
-| Bear | −0.71 | −3.0 | 12.1 | 11.1 | 5.8 | 1.9 |
-| **Base** | **−0.71** | **8.03** | **7.87** | **8.9** | **7.4** | **2.83** |
-| Bull | −0.71 | 11.7 | 7.4 | 7.0 | 7.7 | 3.5 |
+| Bear | −0.71 | −3.1 | 11.8 | 10.3 | 5.4 | 1.6 |
+| **Base** | **−0.71** | **7.90** | **7.53** | **8.14** | **7.0** | **2.45** |
+| Bull | −0.71 | 11.55 | 7.15 | 6.5 | 7.5 | 3.3 |
 
 - Stub: October −0.47 + November to 26 Nov −0.93 + 27 Nov–31 Dec at ~10.15% (+0.97) + Norse −0.28.
-- At β 1.0: Base 2027 8.0, Bear −1.8; E 2.85, R 9.82.
-- **Excess over NIBOR, Base:** 2027 3.24 (2.72 without the one-off MTM) · 2028 3.38 · 2029 4.59.
-  **Check fails** (+0.66 / +1.21 pp): as for Pluss, credit loss runs off 2.37 → 1.53 → 0.46 (the
-  rest is path rounding). Held at the 2027 loss, E / R is 0.180 (Unattractive).
+- At β 1.0: Base 2027 7.9, Bear −1.9; E 2.47, R 9.82.
+- **Excess over NIBOR, Base:** 2027 3.11 (2.59 without the one-off MTM) · 2028 3.04 · 2029 3.83.
+  **Check passed:** steps +0.45 / +0.79 pp = the named run-off (+1.07 a year) less the rising
+  performing loss (0.36 → 0.80 → 1.22; −0.44 / −0.42); other −0.18 / +0.14 (path rounding).
 
 ### Verdict
 
-**Attractive, on the line: not flipped** (β 1.2: E / R 0.257, 101% of 0.254; E 2.83, R 11.00; β
-1.0: 0.290, 114%; class A 0.243; step-up over Arctic 0.28, **now just below the market's 0.288**).
-**NAV per unit, class N: NOK 121.63** (26 Nov; −1.31% over one month):
-- **the method change** costs 0.14 pp of E (0.270 → 0.257); it stays above 0.254 by ~0.035 pp of E;
-- the realised Q4 (−0.47, −0.93, Norse −0.28) sits in E once; 2027–29 alone NIBOR + 3.75 pp;
-- **Bear is harsh** (2027 −3.0%): 30% of NAV in at-risk names at Bear PDs plus restructurings;
-- **seven sensitivities put it at Marginal or below** (named stress persisting 0.180, named PDs
-  doubled, HX at YTM, β ≥ ~1.22, the November widening not earned, class A, the 2027 allowance). The
-  November reports (name split of the −0.92 pp) and HX's February coupon are the next tests;
-- **against Pluss:** the same team and names; an investor who accepts monthly liquidity gets more
-  per unit of risk in Pluss B (0.271), though Pluss carried more Norse.
+**Marginal (flipped from Attractive, on the line)** (β 1.2: E / R 0.223, 88% of 0.254; E 2.45, R
+11.00; β 1.0: 0.252, 99%; step-up over Arctic 0.24, below the market's 0.288). **NAV per unit,
+class N: NOK 121.63** (26 Nov; −1.31% over one month):
+- **the method change** costs 0.38 pp of E (0.257 → 0.223): the market rate × q 0.82 on a 54%
+  performing book (0.36 / 0.80 / 1.22) against the record residual 0.46;
+- the realised Q4 (−0.47, −0.93, Norse −0.28) sits in E once; 2027–29 alone NIBOR + 3.3 pp;
+- **Bear is harsh** (2027 −3.1%): 30% of NAV in at-risk names at Bear PDs plus restructurings;
+- **back to Attractive** only with a founded manager adjustment to the record (0.257); Unattractive
+  at HX at YTM (0.185) or the named PDs doubled. The November reports (name split of the −0.92 pp)
+  and HX's February coupon are the next tests;
+- **against Pluss:** the same team and names; Høyrente N now gives slightly more per unit of risk
+  (0.223 vs 0.208): Pluss's lower-quality performing book (q 1.02) costs more at the market rate.
 
 ## Fondsfinans Kreditt (class B)
 
@@ -637,9 +643,9 @@ NOK 107.08** (26 Nov; −1.65% over one month):
 
 ### Credit loss
 
-- **At-risk 1.3% of NAV; 2027 Base loss 0.09%** (Hofseth 0.05, Foxway 0.04). Residual 0.65% (the FF
-  team record, 2027 half; 0.39 if scaled for quality). Catalyst 0.62% → **Bear 2027 credit loss
-  1.25%**.
+- **At-risk 1.3% of NAV; 2027 Base loss 0.09%** (Hofseth 0.05, Foxway 0.04). Performing book at the
+  market rate × q 0.47: **0.23 / 0.58 / 0.62** (22% IG and bank at 0; record 0.65, the FF team's).
+  Catalyst 0.62% → **Bear 2027 credit loss 1.15%**.
 - **Spread beta 0.85** `[A]` (conservative: 2016–25 excess volatility 0.73 × FF HY's; 2020 ~0.55 ×).
 - Single-name stress: Yinson or OKEA (~2.0% each) about −1.3% at Bear LGD `[A]`.
 
@@ -652,32 +658,34 @@ NOK 107.08** (26 Nov; −1.65% over one month):
 | Dry powder (3% at 490 bp) | +0.15 |
 | Fee (B) | −0.31 |
 | Credit loss (named bonds) | −0.09 |
-| Residual for unseen defaults (0.5 × 0.65) | −0.33 |
+| Performing book at the market rate (0.5 × 0.47; q 0.47) | −0.23 |
 | Spread MTM, **one-off** (stub 510 → 490 bp × 2.0 × 0.85) | +0.34 |
-| **Total** | **7.75** (NIBOR + 3.0; + 2.62 without the one-off) |
+| **Total** | **7.85** (NIBOR + 3.06; + 2.72 without the one-off) |
 
 ### Return paths (% p.a., NOK, after the class B fee)
 
 | Scenario | Stub | 2027 | 2028 | 2029 | Window (ann.) | Excess over NIBOR |
 |---|---|---|---|---|---|---|
-| Bear | 1.30 | 2.8 | 10.7 | 8.2 | 7.0 | 3.2 |
-| **Base** | **1.30** | **7.75** | **6.88** | **6.85** | **7.0** | **2.46** |
-| Bull | 1.30 | 9.2 | 6.2 | 5.4 | 6.8 | 2.6 |
+| Bear | 1.30 | 2.9 | 10.8 | 8.2 | 7.1 | 3.3 |
+| **Base** | **1.30** | **7.85** | **6.95** | **6.88** | **7.1** | **2.52** |
+| Bull | 1.30 | 9.2 | 6.15 | 5.35 | 6.8 | 2.6 |
 
 - Stub: October +0.10 + November to 26 Nov +0.43 + 27 Nov–31 Dec at ~8.0% (+0.77).
-- **Excess over NIBOR, Base:** 2027 2.96 (2.62 without the one-off MTM) · 2028 2.38 · 2029 2.54.
-  **Check passed:** steps −0.24 / +0.16 pp (2028: the full residual against 0.05 of named loss).
+- **Excess over NIBOR, Base:** 2027 3.06 (2.72 without the one-off MTM) · 2028 2.45 · 2029 2.57.
+  **Check passed:** steps −0.27 / +0.12 pp = the default cycle (performing 0.23 → 0.58 → 0.62) and
+  the named run-off (0.09 → 0.05 → 0); other ≤ 0.1 pp.
 
 ### Verdict
 
-**Attractive** (E / R 0.497, 196% of 0.254; E 2.46, R 4.95; class A 0.488; step-up over Arctic
-0.66, the best of the five). **NAV per unit, class B: NOK 12,057.31** (26 Nov; +0.44% over one
+**Attractive** (E / R 0.509, 200% of 0.254; E 2.52, R 4.95; class A 0.500; step-up over Arctic
+0.68, the best of the five). **NAV per unit, class B: NOK 12,057.31** (26 Nov; +0.44% over one
 month):
-- the smallest stress loss (R 4.95) and no negative Bear year (worst +2.8%);
-- against FF HY it is the same bonds at a lower dose: ~0.65 pp a year less E for ~1.8 pp less R; the
-  step from Kreditt up to FF HY pays ~0.36 per unit of risk, above the market's 0.288 but below
-  Kreditt's own ratio;
-- **main risks:** the spread beta (1.0 gives ~0.430), ~32% oil, and the shared Fondsfinans book.
+- the only fund the method change helps (+0.06 pp of E): q 0.47 and 22% IG put the market rate below
+  the FF team's record;
+- the smallest stress loss (R 4.95) and no negative Bear year (worst +2.9%);
+- against FF HY it is the same bonds at a lower dose: ~0.25 pp a year less E for ~1.8 pp less R; the
+  step from Kreditt up to FF HY pays ~0.13 per unit of risk, below the market's 0.288;
+- **main risks:** the spread beta (1.0 gives ~0.440), ~32% oil, and the shared Fondsfinans book.
 
 ## Reference fund: Arctic Return (class L)
 
@@ -732,8 +740,8 @@ month):
 - **Arctic Return L ≈ NIBOR + 0.12 pp with ~1.4 pp of stress loss** (E / R 0.085, 33% of 0.254;
   not graded). Its job is capital stability with daily liquidity. **NAV per unit, class L: NOK
   1,492.32** (26 Nov; +0.47% over one month).
-- **Step-ups (β 1.2 for Heimdal):** Kreditt 0.66, FF HY 0.56, Sissener 0.45, Pluss 0.30, Høyrente N
-  0.28, against the market's 0.288.
+- **Step-ups (β 1.2 for Heimdal):** Kreditt 0.68, FF HY 0.49, Sissener 0.30, Høyrente N 0.24, Pluss
+  0.23, against the market's 0.288. Arctic keeps its own IG loss method (F10), not moved by 29.2.
 - **The class decides almost everything** for a fund with this little spread: the 0.50% fee takes
   over two thirds of the gross carry spread; classes A and I need NOK 10m+ and are not on Nordnet.
 
@@ -741,31 +749,26 @@ month):
 
 1. **Heimdal's November split** (reports ~4 Dec): which names carry the −0.92 (HH) / −0.73 (HH+) pp;
    whether the 30 Oct HH+ swing was reversed; the November yields (they set the carry and the
-   "own-book widening earned" sensitivity, which decides HH N's verdict).
+   "own-book widening earned" sensitivity: HH+ Unattractive if not earned).
 2. **Heimdal's spread beta:** 1.2 judged. Re-test with the November contributions (named vs
-   book-wide) and each new stress month; at β ≥ ~1.22 HH N is Marginal (HH+ at ~1.32).
+   book-wide) and each new stress month; both funds are Marginal at every β ≥ 1.0.
 3. **Norse:** Heimdal's re-mark after the bankruptcy, the security package and the trustee's report
    (recovery 10, range 0–25); HH's exact ISIN `[?]`.
-4. **HX:** the SSSN price, which bond is the old loan, and the February 2027 coupon (HH N 0.257 on
-   the coupon basis, 0.219 at YTM).
-5. **The stub spread (510 bp):** check against the November anchor (~4 Dec). The rate reading
-   (NOK only vs currency mix) moves the implied market by ~15 bp; a skill refinement to use the
-   fixed-rate sleeve's currency mix is proposed.
-6. **The 2027 weight of the residual (0.5×):** test with the default log's "visible at 1 Jan"
-   column; decide at the NT report (Feb 2027). The allowance alternative puts HH N at 0.245
-   (Marginal) and HH+ on the line (0.254).
-7. **Named-loss run-off (the excess check fails for HH, HH+, SIS):** the paths let 2.14 / 1.11 pp of
-   named loss fall to 0 by 2029 against a record residual of 0.46 / 0. Whether 2029 should carry a
-   steady-state loss above the record is a skill question (held at 2027: HH N 0.180, HH+ 0.195, SIS
-   0.278).
+4. **HX:** the SSSN price, which bond is the old loan, and the February 2027 coupon (HH N 0.223 on
+   the coupon basis, 0.185 at YTM).
+5. **The stub spread (510 bp):** check against the November anchor (~4 Dec); the rate reading (NOK
+   vs currency mix) moves it ~15 bp (skill refinement proposed).
+6. **The 2027 weight of the performing loss (0.5×):** test with the default log's "visible at 1 Jan"
+   column; decide at the NT report (Feb 2027). At 1.0×: HH N 0.218, HH+ 0.201, SIS 0.236.
+7. **A manager adjustment** (none founded now; it would restore HH N 0.257, HH+ 0.271, SIS 0.354):
+   the 2026 calendar-year records (January), Heimdal's Norse and HX outcomes, a longer SIS record.
 8. **Stale and assumed prices:** SIS 52%, HH 24%, HH+ 29% of the named loss. Next: Sissener's 30
    Jun semi-annual report; quotes for Borr and the HX SSSNs; W&T and Tullow price pages.
-9. **Sissener's spread beta** (October +10 bp vs +60; November in line) and its holdings beyond the
-   top 10, cash share and sector labels; its 2024 and Dec 2025 NOK-class start yields.
+9. **Sissener:** spread beta (Oct +10 bp vs +60), holdings beyond the top 10, sectors, start yields.
 10. **Varel's exit** from FF HY and Kreditt (inferred; confirm at the November holdings).
 11. **The −0.15 pp** in the Fondsfinans spread-carry builds: its source was not recorded.
-12. **Prospectus limits** for HH, FF HY and Kreditt; Heimdal's q (0.82 / 1.02) on full 30 Oct
-    holdings (a rough re-estimate gives ~0.71 for HH).
+12. **Prospectus limits** (HH, FF HY, Kreditt); Heimdal's q (0.82 / 1.02; ~0.71 for HH gives 0.234)
+    on full holdings: q now scales the performing loss too; the sector mappings are `[A]`.
 13. **Monthly 2020 paths** for FF HY and Kreditt (FF HY's Bear and Kreditt's beta 0.85).
 14. **Arctic:** whether the running yield is before fees (decides the 0.5–0.9 pp carry range).
 
@@ -787,7 +790,7 @@ month):
   pays no platform fee but gets class A below the thresholds: 0.15 pp a year cheaper for the
   Fondsfinans funds, 0.04 pp for Heimdal. Pluss deals monthly through either route.
 
-### Manager record (skill F4 item 7; used only for the residual)
+### Manager record (skill F4 item 7; a cross-check on the market-rate performing loss since 29.2)
 
 **Market (DNB Carnegie Nordic HY index)** `[E]`:
 
@@ -811,32 +814,28 @@ month):
 | SIS | 2025 | ~7.1 `[A]` | 9.04 | +1.9 | −0.5 | +2.4 | −0.9 |
 | SIS | 2026 Jan–Aug | ~7.0 `[A]` | 6.05 | +2.1 | −0.45 | +2.5 | −0.9 |
 
-| Fund | Record (years) | Residual used (floor 0) |
-|---|---|---|
-| HH | 0.46 (2.75; NOK start yields) | **0.46** |
-| HH+ | own 2026 −1.3 (0.75); uses the HH record | **0.46** |
-| FF | 0.67 (2.67) | **0.67** |
-| FFK | ~0.64 own `[A]`; uses the FF team record | **0.65** |
-| SIS | −0.91 (1.67) | **0** |
+| Fund | Record (years) | Record (floor 0) | Market rate × q, whole book at 1.0× (2029) |
+|---|---|---|---|
+| HH | 0.46 (2.75; NOK start yields) | 0.46 | **1.22** |
+| HH+ | own 2026 −1.3 (0.75); uses the HH record | 0.46 | **1.72** |
+| FF | 0.67 (2.67) | 0.67 | **1.23** |
+| FFK | ~0.64 own `[A]`; uses the FF team record | 0.65 | **0.62** |
+| SIS | −0.91 (1.67) | 0 | **1.13** |
 
-- Why the index and not spread changes: the quoted Nordic spread widened in 2025 (4.2 → ~4.85%)
-  while the index returned 8.4% (composition and the 2025 provider change).
+- Index, not spread changes: the quoted spread widened in 2025 (4.2 → ~4.85%), the index made 8.4%.
 - **Older annual returns:** HH 2018 4.7 · 2019 6.4 · 2020 9.0 · 2021 9.8 · 2022 5.0 · 2023 17.3. FF
   (Morningstar) 2016 7.96 · 2017 14.25 · 2018 6.66 · 2019 6.39 · **2020 −4.66** · 2021 13.03 · 2022
   8.87 · 2023 11.83 · 2024 11.35 · 2025 10.11. SIS 2020–23 8.0 · 7.8 · 2.9 · 10.3. In 2020 FF fell
   4.7% while HH (+9.0) and SIS (+8.0) recovered after deep March falls (HH −17.9%, SIS −11.7%).
 
-**Kreditt against FF High Yield** (class A, calendar years, Morningstar): average excess over NIBOR
-2016–25 +5.0 against +6.5 pp; volatility of the excess 3.5 against 4.8 (ratio 1.42 vs 1.35). 2020:
-Kreditt −0.92%, FF HY −4.66%; Kreditt lagged ~5 pp in each of 2022 and 2023.
+**Kreditt vs FF HY** (class A, Morningstar, 2016–25): excess over NIBOR +5.0 vs +6.5 pp, volatility
+3.5 vs 4.8; 2020 −0.92% vs −4.66%; Kreditt lagged ~5 pp in each of 2022 and 2023.
 
-### Heimdal beta test data (29 Nov)
+### Historical holdings and beta evidence
 
-- Data: sources F3 and F10 (FF's December distributions added back). Worst HH months since 2017
-  (FF / SIS): Mar 2020 −17.85 · Feb 2020 −1.94 · Oct 2022 −1.65 (−0.22 / +0.68) · Apr 2025 −1.04
-  (−0.15 / −1.86) · Nov 2026 −0.94 (+0.26 / +0.40) · Sep 2026 −0.71 · Jun 2022 −0.71 (−0.46 / −2.74).
-
-### Historical holdings evidence (style)
+- **Heimdal beta data** (F3, F10; FF's December distributions added back). Worst HH months (FF /
+  SIS): Mar 2020 −17.85 · Feb 2020 −1.94 · Oct 2022 −1.65 (−0.22 / +0.68) · Apr 2025 −1.04 (−0.15
+  / −1.86) · Nov 2026 −0.94 (+0.26 / +0.40) · Sep 2026 −0.71 · Jun 2022 −0.71 (−0.46 / −2.74).
 
 - **FF HY, year-end 2025 → 31 Aug 2026:** below 80 at year-end 2.6%, 80–90 3.3%. By August Foxway
   74.65 → 96.3 (weight 0.4 → 1.0%), Hofseth 77.0 (weight 2.2 → 1.0%), Sigma 81.6; Esmaeilzadeh,
@@ -846,14 +845,15 @@ Kreditt −0.92%, FF HY −4.66%; Kreditt lagged ~5 pp in each of 2022 and 2023.
 
 ### Change log (last 3 versions)
 
-- **29 Nov 2026, method re-run** (skill 2026-11-29.1, F4 item 5; no new data): residual 2027 0.5×,
-  then 1.0× (was 0 / 0.5 / 1.0), Base and Bear; one-off MTM line; excess check (fails for HH, HH+,
-  SIS: named-loss run-off). E / R: FFK 0.536 → 0.497, FF 0.493 → 0.462, SIS 0.354, HH+ 0.284 →
-  0.271 (now on the line), HH N 0.270 → 0.257 (on the line, not flipped); Arctic 0.107 → 0.085;
-  market step-up 0.283 → 0.288 (HH N 0.28 now below it).
+- **29 Nov 2026, method re-run** (skill 2026-11-29.2, F4 item 5; no new data): performing-book loss
+  at the market FTD × 55% × q by sector row (2027 0.5×, then 1.0×; named rejoin in 2029) replaces
+  the record residual; no manager adjustment; "named stress persists" removed. E / R: FFK 0.497 →
+  0.509, FF 0.462 → 0.409, **SIS 0.354 → 0.244, HH N 0.257 → 0.223, HH+ 0.271 → 0.208 (all three
+  Attractive → Marginal)**; Arctic 0.085.
+- **29 Nov 2026, method re-run** (skill 2026-11-29.1): record residual 2027 0.5×, then 1.0×; one-off
+  MTM line. FFK 0.497, FF 0.462, SIS 0.354, HH+ 0.271, HH N 0.257 (both on the line).
 - **29 Nov 2026** (skill 2026-11-28.1): fund-implied spread check (stub 510 bp); Heimdal β 1.2;
   Norse in restructuring; realised November in the stub. HH+ 0.422 → 0.284, HH N 0.340 → 0.270.
-- **9 Nov 2026** (skill 2026-11-08.1): full re-run on the October reports; all five Attractive.
 
 ### Sources
 
