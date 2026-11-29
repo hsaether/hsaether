@@ -232,6 +232,7 @@ Kept by the `update-chain` skill; checked by
 | dnbtek | global-index | 2026-11-01 | main | DNB Global Indeks A as the World index-fund row |
 | global-index | hy-funds | 2026-11-09 | main | HY market reference E / R 0.196 |
 | hy | hy-issuers | 2026-11-26 | loop | Held-company news screen behind the default log |
+| hy | equity | 2026-11-28 | loop | Cross-asset Bear check only (HY Bear Year-1 excess vs Oslo and World Bear; hy-market-bbb 2026-11-29.3 P9); moves no HY value |
 | msft | hy | 2026-11-18 | main | NIBOR (E / R) |
 
 ## Not links
@@ -457,8 +458,8 @@ it to `open`.
 | 2026-12-28 | yes | Booster standstill and technical maturity date (hy 28 Nov) | hy, hy-issuers, hy-funds | open |
 | 2026-12-04 | approx | Fondsfinans November report and 30 Nov holdings (hy-issuers 28 Nov) | hy-issuers, hy-funds | open |
 | 2026-12-02 | approx | Heimdal re-marks Norse after the bankruptcy (from 50; our recovery 10; further HH −0.28, HH+ −0.80 pp in the stub) (hy-funds 29 Nov) | hy-funds, hy-issuers | watch |
-| 2026-12-04 | approx | Heimdal November reports: per-name split of the unexplained −0.92 / −0.73 pp, yields; test Heimdal spread beta 1.2 (HH N flips to Marginal at ≥ ~1.3) (hy-funds 29 Nov) | hy-funds, hy-issuers | open |
-| 2026-12-04 | approx | November Nordic anchor spread: ~510 confirms the hy-funds stub; ≥ 540 tests the "wider" watch call (hy-funds 29 Nov) | hy, hy-funds | open |
+| 2026-12-04 | approx | Heimdal November reports: per-name split of the unexplained −0.92 / −0.73 pp, yields; test Heimdal spread beta 1.2 (HH N flips to Marginal at ≥ ~1.3) (hy-funds 29 Nov). **Fund run applies hy-market-bbb 2026-11-29.3:** P3 Year-1 weight from the market build, P5 rating-based q, P6 permanent-loss line, P11 credibility-weighted manager adjustment, P12 selection and workout records, P13 Dimson beta vs the index | hy-funds, hy-issuers | open |
+| 2026-12-04 | approx | November Nordic anchor spread: ~510 confirms the hy-funds stub; ≥ 540 tests the "wider" watch call (hy-funds 29 Nov). **HY market run applies 2026-11-29.3:** P2 horizon blend for non-energy FTD 2028–29 (reference E / R ~0.254 → ~0.243; companies read it as a reference row only), P7 E&P row reads TTF, P9 cross-asset Bear check; fix the "no HY row reads them" line | hy, hy-funds | open |
 | 2026-12-31 | yes | Hofseth first covenant test (hy-funds 29 Nov) | hy-funds, hy-issuers | watch |
 | 2027-01-15 | approx | Norse Atlantic Airways AS estate: trustee's first report or creditors' meeting (date unknown; recovery estimate 10, range 0–25; hy-issuers 28 Nov) | hy-issuers, hy-funds | watch |
 | 2027-02-28 | yes | North Investment Group standstill ends (missed 5 Nov coupon, re-default; hy 28 Nov) | hy | watch |
