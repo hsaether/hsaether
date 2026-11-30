@@ -60,7 +60,7 @@ Kept by the `update-chain` skill; checked by
 | kog | docs/kongsberg-analysis.md | iaf-valuation | company | 2026-10-29 | 2026-10-29 | all | 2026-11-28 | 2026-10-18.2 | **HOLD (user): no update until the user lifts it.** Version 2 (29 Oct, Q3 report, method 2026-10-18.2): Base −19.9% → −16.2%, fails; record backlog NOK 174bn |
 | rhm | docs/rheinmetall-analysis.md | iaf-valuation | company | 2026-10-07 | 2026-10-07 | all | 2026-11-06 | 2026-10-07.1 | **HOLD (user): no update until the user lifts it.** |
 | amzn | docs/amzn-analysis.md | iaf-valuation | company | 2026-11-20 | 2026-11-20 | none | 2026-12-16 | 2026-11-18.1 | Version 2 (30 Oct, Q3 report): Base 6.8% → 9.2%, P_k $221.5 vs $240.35, fails; OpenAI $50bn preferred added (missing in v1) |
-| dnb | docs/dnb-analysis.md | iaf-valuation | company | 2026-11-10 | 2026-10-22 | all | 2026-11-21 | 2026-10-18.2 | Update 1 after Q3, amended 22 Oct; 10 Nov note: CMD targets (ROE > 15% and C/I < 38% towards end-2028; payout and CET1 unchanged), ~0.5 pp above Base ROE 2028, verdict unchanged |
+| dnb | docs/dnb-analysis.md | iaf-valuation | company | 2026-11-30 | 2026-11-30 | none | 2026-12-18 | 2026-11-27.1 | Update 1 after Q3, amended 22 Oct; 10 Nov note: CMD targets (ROE > 15% and C/I < 38% towards end-2028; payout and CET1 unchanged), ~0.5 pp above Base ROE 2028, verdict unchanged |
 | googl | docs/googl-analysis.md | iaf-valuation | company | 2026-11-20 | 2026-11-20 | none | 2026-12-18 | 2026-11-18.1 | v2.3 20 Nov (re-mark at the 20 Nov close $265.29; SPCX $127.79, ANT $88.91; `googl_n20.py`): Base 10.9% → 11.8%, P_k $263.7, −0.6%: fails → marginal; Bear −8.0%, Bull 24.2%; E / R 0.161. Next: Q4 report (~2 Feb) |
 | shb | docs/handelsbanken-analysis.md | iaf-valuation | company | 2026-10-24 | 2026-10-24 | all | 2026-11-23 | 2026-10-18.2 | HOLD (user, 12 Nov): no update until 3 Feb 2027 (year-end report). Version 2 |
 | msft | docs/msft-analysis.md | iaf-valuation | company | 2026-11-20 | 2026-11-20 | none | 2026-12-18 | 2026-11-18.1 | v3.3 20 Nov (re-mark at the 20 Nov close $484.52; Anthropic $88.91; `msft_n20.py`): Base 11.9% → 12.9%, P_k $497.0, +2.6%: marginal → clears (narrowly); Bear −4.8%, Bull 23.7%; E / R 0.231. Next: Q2 FY27 (~27 Jan) |
@@ -155,8 +155,8 @@ Kept by the `update-chain` skill; checked by
 | amzn | ai | 2026-11-19 | main | E2 cloud row, K1 capex, E-layer EPS and exit P/E |
 | amzn | equity | 2026-11-06 | main | Macro scenarios, NOK path |
 | amzn | hy | 2026-11-18 | main | NIBOR (E / R) |
-| dnb | equity | 2026-10-18 | main | Scenarios, Oslo financials block |
-| dnb | hy | 2026-10-17 | main | NIBOR path |
+| dnb | equity | 2026-11-28 | main | Scenarios, Oslo financials block |
+| dnb | hy | 2026-11-28 | main | NIBOR path |
 | dnbtek | ai | 2026-11-20 | main | Layer EPS paths, exit P/Es |
 | dnbtek | equity | 2026-11-18 | main | World scenarios, NOK path |
 | dnbtek | amzn | 2026-11-20 | main | Company block CA |
@@ -499,6 +499,10 @@ it to `open`.
 | 2027-02-04 | yes | Intrum Q4 report | hy-issuers, hy-funds | open |
 | 2027-02-03 | yes | Handelsbanken year-end report 2026 | shb | open |
 | 2027-02-04 | yes | DNB Q4 2026 report (DNB financial calendar) | dnb | open |
+| 2026-12-18 | yes | DNB 0.75% buyback ends (cap NOK 3,790m incl. the state's share; dnb v1.2) | dnb | watch |
+| 2026-12-31 | approx | Finance ministry decision on the IRB risk-weight floors (Finanstilsynet advises keeping 25% / 35%; exact date unknown; dnb v1.2) | dnb | open |
+| 2026-12-18 | yes | Storebrand 2026 buyback tranche ends (907m of 1bn done by 27 Nov; stb v2.0) | stb | watch |
+| 2026-12-17 | approx | Storebrand tax case: appeal deadline (one month from service of the 17 Nov Oslo District Court judgment; ~NOK 1.6bn tax reversal if final, +0.7 pp sensitivity, not in Base; stb v2.0) | stb | watch |
 | 2027-02-10 | yes | Storebrand Q4 report | stb | open |
 | 2027-02-11 | yes | Kongsberg Q4 report | kog, defense | open |
 | 2027-02-11 | approx | HX February coupon: cash, tap or PIK (decides the HX carry basis in Heimdal) | hy-issuers, hy-funds | open |

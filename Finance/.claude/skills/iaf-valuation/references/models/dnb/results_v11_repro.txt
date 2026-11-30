@@ -1,0 +1,58 @@
+=== Decision ===
+Bear: IRR -3.5% V_T 228.8 P_k 206.1 MoS -34.5% sumD 55.50 cap -9.7% d/g/c 5.5/-9.5/0.5 BVPS29 198.8 P/B exit 1.15 EPS [21.93, 20.45, 23.89, 25.42] DPS [18.5, 18.5, 18.5, 18.5] bb [0.0, 0.0, 0.0] sh29 1401.0 losses 19.33 CET1 [16.96, 16.51, 16.59] ROE [11.5, 10.6, 12.2, 12.8]
+   V [314.7, 184.0, 215.0, 228.8] r_t [-35.7, 26.9, 15.0] PE now 14.35 glide [9.0, 9.0, 9.0]
+Base: IRR 6.9% V_T 326.2 P_k 275.1 MoS -12.6% sumD 57.00 cap 21.8% d/g/c 5.7/1.1/0.1 BVPS29 213.6 P/B exit 1.53 EPS [28.49, 29.37, 30.27, 31.07] DPS [19.0, 19.5, 20.0, 20.5] bb [7.16, 5.8, 5.89] sh29 1341.9 losses 8.33 CET1 [17.3, 17.3, 17.3] ROE [14.8, 14.7, 14.5, 14.5]
+   V [314.7, 319.1, 323.3, 326.2] r_t [7.3, 7.3, 6.9] PE now 11.05 glide [10.86, 10.68, 10.5]
+Bull: IRR 14.1% V_T 406.6 P_k 332.1 MoS 5.5% sumD 58.32 cap 47.7% d/g/c 5.8/8.3/-0.1 BVPS29 219.9 P/B exit 1.85 EPS [29.75, 31.51, 33.32, 35.35] DPS [19.34, 20.48, 21.66, 22.98] bb [5.41, 4.15, 4.33] sh29 1360.3 losses 5.58 CET1 [17.3, 17.3, 17.3] ROE [15.4, 15.5, 15.6, 16.1]
+   V [314.7, 346.6, 374.8, 406.6] r_t [16.0, 13.7, 13.9] PE now 10.58 glide [11.0, 11.25, 11.5]
+=== Structural (NIBOR and losses at own mid-cycle from 2027) ===
+Bear: struct IRR -3.5% cyclical +0.0 pp; d 5.5 g -9.6; dd +0.0 dg +0.1
+Base: struct IRR 6.2% cyclical +0.8 pp; d 5.7 g 0.3; dd +0.0 dg +0.8
+Bull: struct IRR 13.4% cyclical +0.6 pp; d 5.7 g 7.7; dd +0.1 dg +0.6
+Rule1 Bear: d 5.9 + g -3.9 = 2.0%; Rule3 P/E 11.7 vs ceiling 1.4
+Rule1 Base: d 6.0 + g 4.0 = 10.0%; Rule3 P/E 11.7 vs ceiling 7.0
+Rule1 Bull: d 6.1 + g 7.4 = 13.5%; Rule3 P/E 11.7 vs ceiling 9.4
+Scenario-weighted reference IRR 6.5%
+Share of Bull priced: 69%
+E/R: E 2.56 pp, R 42.9 pp, E/R 0.060
+Triggers: Base = k at 276.2 (-12.2%); E/R = 0.196 at 275.4 (-12.5%)
+Exit Bear: P/E 9.00 P/B 1.15 ROE30 12.8% buyer 11.4% implied g at r 8.2: -22.2%, at r+1: -14.6%; EPS growth 2028-29 4.4% a year, 2029-30 6.4%
+Exit Base: P/E 10.50 P/B 1.53 ROE30 14.5% buyer 10.3% implied g at r 9.1: -1.2%, at r+1: 1.7%; EPS growth 2028-29 3.1% a year, 2029-30 2.6%
+Exit Bull: P/E 11.50 P/B 1.85 ROE30 16.1% buyer 9.8% implied g at r 9.4: 1.5%, at r+1: 3.7%; EPS growth 2028-29 5.8% a year, 2029-30 6.1%
+ExitCons Bear: NIBOR Y3 3.5 vs mc 3.25 -> 0.58bn after tax = 1.7% of 2029 profit; losses Y3 vs normalised: -0.88bn = -2.6%
+ExitCons Base: NIBOR Y3 3.86 vs mc 3.45 -> 0.95bn after tax = 2.3% of 2029 profit; losses Y3 vs normalised: 0.37bn = 0.9%
+ExitCons Bull: NIBOR Y3 3.65 vs mc 3.45 -> 0.46bn after tax = 1.0% of 2029 profit; losses Y3 vs normalised: 0.59bn = 1.3%
+Sens exit P/E 9.5: IRR 4.0% P_k 253.8 MoS -19.4%
+Sens exit P/E 11.5: IRR 9.7% P_k 296.5 MoS -5.8%
+Break-even exit P/E 12.36
+Sens exit on Oslo mid-cycle return (P/E 12.29): IRR 11.8% P_k 313.2 MoS -0.5%
+Sens losses 15 bp every year: IRR 6.8% P_k 274.4 MoS -12.8%
+Sens losses 20 bp every year: IRR 6.0% P_k 268.0 MoS -14.8%
+Sens losses 25/25/25, normalised 20: IRR 5.8% P_k 266.6 MoS -15.3%
+Sens NIBOR MPR 3/26 path 4.79/4.39/3.86: IRR 6.9% P_k 275.1 MoS -12.6%
+Sens NIBOR 2030 stays at 4.31 (no mid-cycle at exit): IRR 8.5% P_k 286.7 MoS -8.9%
+Sens NIBOR ~4.5 through 2030: IRR 8.8% P_k 289.2 MoS -8.1%
+Sens costs +5% a year: IRR 5.0% P_k 261.2 MoS -17.0%
+Sens costs +1.5% a year: IRR 8.5% P_k 286.7 MoS -8.9%
+Sens no CMD cost credit (3.5/3/3/3): IRR 6.9% P_k 275.1 MoS -12.6%
+Sens DNB meets C/I 38% in 2029 (costs +1.42% a year 2027-29): IRR 8.2% P_k 284.7 MoS -9.5%
+   ROE 2029 15.0%
+Sens loan growth 5%: IRR 8.6% P_k 287.6 MoS -8.6%
+Sens no buybacks: IRR 5.6% P_k 265.6 MoS -15.6%
+Sens HY watch calls: loan growth 3.0%, losses +3 bp 2027-29: IRR 6.3% P_k 270.1 MoS -14.2%
+Sens fees +9% (DNB ambition): IRR 8.1% P_k 283.5 MoS -9.9%
+Driver Bear: [('Base', 6.9), ('+ NIBOR Bear (HY BBB)', 6.2), ('+ macro and credit: loans 1%, REA migration, fees, other income, losses 30/40/20', 0.4), ('+ exit and interim P/E 9.0', -3.9), ('+ company: dividend held at 18.50, no buybacks, costs +2.0/2.0/2.5%', -3.5)]
+Driver Bull: [('Base', 6.9), ('+ NIBOR Bull (HY BBB)', 6.8), ('+ macro and credit: loans 5%, fees +10%, other income, losses 7/8/9, margin', 11.5), ('+ P/E 11.0 / 11.25 / 11.5', 14.4), ('+ company: dividend step 0.75, costs +3.0/3.0/3.5%', 14.1)]
+Bridge: P 314.70 = 11.05 x EPS27 28.49; EPS growth at today's P/E +28.5; re-rating -17.0; V_T 326.2 (check 326.2); dividends 57.00; total 383.2
+  profit 2027 39.78 -> 2030 41.69 (+4.8%), avg shares 2027 1396.4 -> 2030 1341.9 (+4.1% EPS from buybacks)
+  EPS CAGR 27->30 2.9%; re-rating per year over T -1.6%; T 3.195
+  P/E on CY26 underlying 11.69; on CY26 reported 11.97; on Base CY27 11.05; on consensus CY27 28.78 10.93
+  EPS vs CY27 consensus 28.78: [0.99, 1.02, 1.052, 1.08]
+  Bear EPS vs CY27 consensus: [0.762, 0.71, 0.83, 0.883]
+  Bull EPS vs CY27 consensus: [1.034, 1.095, 1.158, 1.228]
+Attrib v1.1 rebuilt (22 Oct, 314.70): IRR 6.94% P_k 275.1 MoS -12.6%
+Attrib date 30 Nov, payment dates: IRR 6.94% P_k 275.1 MoS -12.6%
+Attrib price 325.10: IRR 6.94% P_k 275.1 MoS -12.6%
+Attrib Q4 restructuring, shares: IRR 6.94% P_k 275.1 MoS -12.6%
+Attrib NIBOR 2028-29 (HY BBB 28 Nov): IRR 6.94% P_k 275.1 MoS -12.6%
+Attrib CMD cost credit: IRR 6.94% P_k 275.1 MoS -12.6%
