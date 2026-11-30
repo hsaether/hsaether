@@ -46,7 +46,7 @@ Kept by the `update-chain` skill; checked by
 | equity | docs/equity-market-bbb.md | equity-market-bbb | market | 2026-11-28 | 2026-11-28 | ai, dnb, stb | 2026-12-17 | 2026-11-28.1 | 20 Nov leading-view note after the AI sell-off: World re-run (company analyses 19–20 Nov, AI BBB 18 Nov rows) Base 6.6 → 8.2%, E / R 0.065 → 0.137, pre-alert crossed (URTH 187.43 < 190.9 USD); Oslo 2.6 → 4.0% (price and krone); multiple watch 55%; SPY Dec-27 odds of ≤ −20% 14%. Full update with refreshed consensus by 6 Dec |
 | ai | docs/ai-market-bbb.md | ai-market-bbb | market | 2026-11-28 | 2026-11-28 | kospi, nvda | 2026-12-16 | 2026-11-18.1 | 20 Nov leading-view note (kept unchanged): re-mark after the AI sell-off: all six 12.7%, compute 14.1% (clears), memory 17.2%; price below Base for compute (k at 0.94×) and memory (0.85×); order-cut watch 45% (only L5 new); Anthropic IPO above range (Bull-side); NVIDIA SEC probe signpost. 19 Nov note (kept unchanged): watch call H1 2028–30 order cut by funded buyers ×0.9 (45%; L4 new, L3/L5 spent on 18 Nov, L1/L2 against). 18 Nov leading-view update (skill 2026-11-18.1): re-mark 18 Nov; turn calls H2 2028–30 EPS .60/.40/.35 → .50/.32/.28 and H1 2028–30 .91/.88/.87 → .85/.82/.81; all six 9.2% → 8.8%, memory 21.6% → 13.7% (k at 0.95× new Base), compute 7.5%. Watch: H1 2027 up, K1 2028, T, H3. 11 Nov: K1 Base 1,170 / 1,170 |
 | defense | docs/defense-market-bbb.md | defense-market-bbb | market | 2026-10-31 | 2026-10-07 | all | 2027-01-04 | 2026-10-10.1 | **HOLD (user): no update until the user lifts it.** Initial baseline |
-| hy-issuers | docs/hy-issuers.md | hy-market-bbb | book | 2026-11-28 | 2026-11-28 | hy-funds! | 2026-12-05 | 2026-11-28.1 | 26 Nov event update: Norse Atlantic Watch → Deep distress (~40 assumed; HH ~−0.46, HH+ ~−1.22 pp expected mark); Heimdal weights to 30 Oct; named 2027 Base HH 2.26, HH+ 2.44; Trustly Q3 read (Distressed kept). Last full refresh 19 Nov. Next: Heimdal November reports ~4 Dec, Norse Q3 30 Nov |
+| hy-issuers | docs/hy-issuers.md | hy-market-bbb | book | 2026-11-30 | 2026-11-30 | hy-funds! | 2026-12-05 | 2026-11-29.3 | 26 Nov event update: Norse Atlantic Watch → Deep distress (~40 assumed; HH ~−0.46, HH+ ~−1.22 pp expected mark); Heimdal weights to 30 Oct; named 2027 Base HH 2.26, HH+ 2.44; Trustly Q3 read (Distressed kept). Last full refresh 19 Nov. Next: Heimdal November reports ~4 Dec, Norse Q3 30 Nov |
 | hy-funds | docs/hy-funds-analysis.md | hy-market-bbb | book | 2026-11-29 | 2026-11-29 | dnbtek | 2026-12-05 | 2026-11-29.2 | 9 Nov full re-run on the October reports and 5 Nov HY BBB: all five Attractive; E / R FFK 0.520, FF 0.491, HH+ 0.422, SIS 0.343, HH N 0.340 (134% of 0.254; rests on the NOK report yield, 0.267 on the box yield); 6 Nov Marginal reading withdrawn; oil follow-up pending; Arctic Return L rerun (October report): E / R 0.119 → 0.109, 43% of 0.254, not graded |
 | dof | docs/DOF-analysis.md | iaf-valuation | company | 2026-11-27 | 2026-11-27 | none | 2026-12-18 | 2026-11-26.1 | v 25 Nov news update and re-mark (Skandi Forza sale and 2-year charterback, 24 Nov; NOK 126.00, USD/NOK 9.792): Base 13.1% → 12.6%, P_k NOK 127.8, margin +1.4%, clears → marginal (flipped, price mostly; Forza −0.09 pp); clears ≤ NOK 125.3, fails > 130.4. Step 6b with the market (signals +3) |
 | plsv | docs/PLSV-analysis.md | - | static | - | - | - | - | - | No longer tracked (user, 25 Oct 2026). Last version 19 Oct; kept as a source (Fontis seller credit, Seagems fleet data cited by borr, rig and supply) |
@@ -70,7 +70,7 @@ Kept by the `update-chain` skill; checked by
 | skh | docs/skhynix-analysis.md | iaf-valuation | company | 2026-11-23 | 2026-11-23 | kospi | 2026-12-18 | 2026-11-18.1 | v4.1 23 Nov (price re-mark at the first Seoul close after the 20 Nov US AI/chip sell-off; KRW 1,085,000; paths as v4, AI BBB 18 Nov H2 .50 / .32 / .28; 20 Nov AI / equity notes and nvda v2.0 not yet read): Base 37.3%, P_k 1,815,513, +67.3%, clears; Bear 22.6%, capped −3.6%; ADR $103.57 P_k $150.59 (+45.4%); price implies k at 0.47× the Base 2028–30. Model V41 (skh_run41.py, skh_extra41.py) |
 | smsn | docs/samsung-analysis.md | iaf-valuation | company | 2026-11-23 | 2026-11-23 | kospi | 2026-12-18 | 2026-11-18.1 | v4.1 23 Nov (price re-mark at the first Seoul close after the 20 Nov US AI/chip sell-off; 177,500 / 140,900; paths and consensus as v4; 20 Nov AI / equity notes and nvda v2.0 not yet read): Base 32.8%, P_k 283,832, +59.9%, clears; preference 35.8% (+67.7%); Bear 18.9%, capped −2.8%; price implies k at 0.44× the Base 2028–30. Model V41 (smsn_run41.py) |
 | kospi | docs/kospi-analysis.md | iaf-valuation | fund | 2026-11-16 | 2026-11-16 | none | 2026-11-30 | 2026-11-12.1 | Version 1.8 (6 Nov): price re-mark on the 6 Nov Seoul close after the 5–6 Nov chip sell-off (look-through −10.5% in KRW; IQQK EUR 99.2 → 88.6); paths and company blocks unchanged; HY reference now from HY BBB (0.254); price implies 0.61× Base 2028–30 for k (0.80×); Base ~21% (16%), P_k ~EUR 110 (unchanged), margin +25% (+11%); capped Bear −8%/yr, 2027 −39%; E / R 0.249 vs 0.254 (reference only); neither reads nor writes the portfolio |
-| stb | docs/storebrand-analysis.md | iaf-valuation | company | 2026-10-24 | 2026-10-19 | all | 2026-11-23 | 2026-10-18.2 | Date from the file |
+| stb | docs/storebrand-analysis.md | iaf-valuation | company | 2026-11-30 | 2026-11-30 | none | 2027-02-10 | 2026-11-27.1 | Date from the file |
 | tsm | docs/tsm-analysis.md | iaf-valuation | company | 2026-11-20 | 2026-11-20 | none | 2026-12-11 | 2026-11-18.1 | v1.3 20 Nov (26–27 Nov text notes: In plain terms box, return source reworded, implied payout at exit; no figure; price re-mark at $318.71 after the chip sell-off; no path moved; compacted 1,393 → 300 lines; model rebuilt as tsm/v13.py): Base 9.5% → 17.5%, P_k $369.2, +15.8%: fails → clears; Bear −5.7%, Bull 30.4%; price implies k at 0.84× Base 2030. Next: November revenue (~10 Dec), Q4 report (~14 Jan) |
 | global-index | docs/global-index-funds-analysis.md | iaf-valuation | fund | 2026-11-21 | 2026-11-21 | none | 2026-12-06 | 2026-11-18.1 | v7 21 Nov (DNB Global Indeks A only; Nordnet Global Indeks dropped, user 1 Nov): NAV 835.76 (19 Nov), Base 6.66% after cost, P_k NAV 723, margin −13.5%, fails; E / R 0.081; pre-alert NAV 830, E / R trigger 728; compacted 808 → 405 |
 | dnbtek | docs/dnb-teknologi-analysis.md | iaf-valuation | fund | 2026-11-20 | 2026-11-20 | none | 2026-12-15 | 2026-11-18.1 | v9 19 Nov (NAV 17 Nov 7,282.87; NVIDIA v1.8, SK hynix v4 and Samsung v4 on the 18 Nov H2 path, AI BBB 18 Nov H1, market NIBOR): Base 10.3%, P_k 6,950, −4.6%, fails; E / R 0.158; Bear 2027 −23.4%. Model v9 (fundmodel.py; data v9) |
@@ -212,8 +212,8 @@ Kept by the `update-chain` skill; checked by
 | kospi | mu | 2026-11-05 | loop | Memory evidence only (no company block) |
 | kospi | global-index | 2026-11-01 | main | World index-fund comparison row |
 | kospi | dnbtek | 2026-11-16 | main | DNB Teknologi comparison row |
-| stb | equity | 2026-10-18 | main | Scenarios, Oslo block F, exit references |
-| stb | hy | 2026-10-24 | main | NIBOR path, GDP, HY return |
+| stb | equity | 2026-11-28 | main | Scenarios, Oslo block F, exit references |
+| stb | hy | 2026-11-28 | main | NIBOR path, GDP, HY return |
 | tsm | ai | 2026-11-20 | main | H3 foundry layer |
 | tsm | nvda | 2026-11-20 | main | NVIDIA as TSMC's main customer |
 | tsm | equity | 2026-11-20 | main | Scenarios, NOK path |
@@ -406,7 +406,7 @@ it to `open`.
 | 2026-11-27 | yes | German 2027 budget adopted (Bundestag plenary 24–27 Nov; draft defence EUR 139.6bn, procurement > EUR 60bn) | defense, rhm | open |
 | 2026-11-27 | approx | Petrobras business plan 2027–31 (late Nov; date not announced). The decisive Brazil signpost after Lula's re-election (E&P vs refining split) | supply | done |
 | 2026-11-25 | yes | Trustly Q3 report (and the >USD 40m equity injection closing in November) **Outcome (26 Nov):** Q3 adjusted EBITDA SEK 86.9m (doubled q/q), cash SEK 103.5m; equity raise closed at ~USD 60m; unqualified going concern: Distressed kept at 79 | hy-issuers, hy-funds | done |
-| 2026-11-30 | yes | Norse Atlantic Q3 report (moved from 25 Nov) and the financing or insolvency outcome: on 25 Nov "critical", Recovery Box, flights stopped `[E]`; Deep distress since 26 Nov (USD 52m 15% secured facility ~40 assumed; HH 0.80%, HH+ 2.10%). In a bankruptcy or payment default → In restructuring | hy-issuers, hy-funds | open |
+| 2026-11-30 | yes | Norse Atlantic Q3 report (moved from 25 Nov) and the financing or insolvency outcome. **Outcome:** superseded by the bankruptcy of 27 Nov (In restructuring, hy-issuers 28 Nov); no Q3 report (daily news 30 Nov) | hy-issuers, hy-funds | done |
 | 2026-11-30 | approx | DRAM/NAND monthly contract price print (November) — memory cycle signpost | ai, skh, smsn, kospi | open |
 | 2026-11-13 | yes | IEA Oil Market Report (open the oil update if 2027 demand is revised by more than 0.5 mb/d) Outcome (weekly 21 Nov): 2027 demand +2.0 mb/d, unchanged; 2026 −2.7 mb/d (−90 kb/d vs Oct); 2027 surplus larger; below the 0.5 mb/d trigger, read at the next oil run | oil | done |
 | 2026-12-10 | approx | Brent front ±15% trigger re-armed on the 10 Nov settlement 91.49: F27 ≤ 77.8 or ≥ 105.2 (then G27 ≤ 76.0 or ≥ 102.9), to 10 Dec | oil | watch |
@@ -421,7 +421,7 @@ it to `open`.
 | 2026-12-15 | approx | Signatures of the 2028 Petrobras PLSV round (Buzios, Recife, Olinda, Jade; 4 years from 1 Jan 2028) | supply, dof | watch |
 | 2026-12-10 | yes | SSB November CPI (Norway) | hy | watch |
 | 2027-03-31 | yes | Taptravel longstop: SEK 50m share issue (Ridge Capital) must close, or event of default | hy, hy-issuers | open |
-| 2026-11-29 | yes | OPEC+ meeting (2027 quotas expected) | oil | open |
+| 2026-11-29 | yes | OPEC+ meeting (2027 quotas expected). **Outcome (29 Nov `[E]`):** targets unchanged; the 2027 baselines deferred to 6 Jun 2027 (Iraq disputes its capacity audit; assessor consultations to end-March). No 2027 supply change → oil re-run rule not met; Brent front ~88 on 30 Nov (−3%; trigger 77.2 / 104.5 not crossed). Oil kept; note at the next oil run | oil | done |
 | 2026-12-11 | approx | OPEC monthly report and IEA Oil Market Report (December): a 2027 demand revision > 0.5 mb/d means a full oil update (oil 28 Nov) | oil | watch |
 | 2026-12-31 | approx | Qatar LNG force majeure ends (TTF Bear/Base read; oil 28 Nov) | oil, var | watch |
 | 2027-01-01 | yes | EU ban on Russian LNG under long-term contracts starts `[E]` (TTF; oil 28 Nov) | oil, var | watch |
@@ -429,8 +429,18 @@ it to `open`.
 | 2027-04-01 | approx | EU gas storage end-of-winter reading (TTF Bull below 15%, Bear above 35%; oil 28 Nov) | oil, var | watch |
 | 2026-11-30 | approx | Brent F27 15% front-month trigger: a settlement ≤ 96.42 by 30 Nov makes the oil follow-up a full update | oil | done |
 | 2026-11-27 | approx | Westwood October rig dashboard (late Nov); duplicate of the watch row with the re-run test (MCU 90–96%, backlog 150 rig-years) (13 Nov) | rig | dropped |
-| 2026-11-30 | yes | CAPT Q3 report | capt | open |
-| 2026-11-30 | yes | SK hynix Q3 dividend record date (KRW 20,000: 10,000 regular + 10,000 special) | skh, kospi | open |
+| 2026-11-30 | yes | CAPT Q3 report. **Outcome `[F]`:** net income $110.7m (EPS $0.83); dividend NOK 3.50 (ex 9 Dec, paid ~17 Dec); all 13 newbuild options exercised plus a Suezmax resale (fleet 33 → 47, VLCCs 15 → 26, deliveries Q3-27 to Q3-28; $351.7m due, from cash); $150m standby RCF from Capital Maritime; Q4 72% booked at $294k. Not run (hold: on request) | capt | done |
+| 2026-11-30 | yes | Odfjell Drilling: Equinor exercises a priced option (one well) for Deepsea Atlantic: firm to mid-Q1 2028 at contract pricing; one priced option left, unpriced to Q1 2031 `[F]`. Small (model had Atlantic open from mid-Dec 2027): read at the next odl run | odl | watch |
+| 2026-12-01 | yes | Huang closed-door interview with a House committee; NVIDIA new compliance chief reports to Huang (Reuters, governance) | nvda, ai | watch |
+| 2026-12-07 | approx | McDermott Q3 accounts (delayed; due by 7 Dec) | hy-issuers | watch |
+| 2026-12-09 | yes | CAPT Q3 dividend NOK 3.50 goes ex (paid ~17 Dec) | capt | watch |
+| 2026-12-21 | yes | OKEA extraordinary general meeting (chair change) | hy-issuers | watch |
+| 2026-12-31 | yes | Shearwater equity-ratio covenant test (33% vs 30% at Q3; ~$45m of losses headroom) (hy-issuers 30 Nov) | hy-issuers, hy-funds | watch |
+| 2027-02-15 | yes | HX SSSN standstill expires (extendable; >50% of holders; creditor talks are an event of default, Q3 note 14) (hy-issuers 30 Nov) | hy-issuers, hy-funds | open |
+| 2027-06-15 | yes | HX Spitsbergen loan due (~EUR 66m with the EUR 50m facility due 30 Jun) (hy-issuers 30 Nov) | hy-issuers, hy-funds | watch |
+| 2027-03-31 | approx | HX Hold Co "Potential Transaction" with creditors, target completion Q1 2027 (going concern material uncertainty, Q3 30 Nov) | hy-issuers, hy-funds | open |
+| 2027-06-06 | yes | OPEC+ ministerial: 2027 quota baselines (deferred from 29 Nov) | oil | open |
+| 2026-11-30 | yes | SK hynix Q3 dividend record date (KRW 20,000: 10,000 regular + 10,000 special). Passed (ex 27 Nov); price re-mark only, not material (daily news 30 Nov) | skh, kospi | done |
 | 2026-12-11 | approx | FTSE December review (effective mid/late Dec): FLXK re-capped; FLXK no longer followed (no KID at Nordnet, 29 Oct) | kospi | dropped |
 | 2026-12-04 | approx | Seabreeze November report: completes the Q4 North Sea spot test (AHTS month 2 on the anchor series); ≥ £75k restores Base 2027 £75k (now £52k on the 18 Nov turn call); also the PSV Q4 test | supply, dof | open |
 | 2027-01-06 | approx | Seabreeze December report: AHTS Bear signpost month 3 (below £50k crosses it → full update testing AHTS 2028–29 and Bear) and the AHTS turn-call reversal test (≥ £50k restores Base 2027 £60k); mark the supply scorecard | supply, dof | open |
@@ -448,7 +458,7 @@ it to `open`.
 | 2026-11-12 | yes | ODL Q3 dividend USD 0.27 goes ex (paid 25 Nov) | odl | done |
 | 2026-11-20 | yes | DOF Q3 dividend USD 0.40 goes ex (paid 30 Nov; Q3 report 12 Nov, daily news 12 Nov) | dof | done |
 | 2026-11-26 | yes | SSB Q3 national accounts (Norway mainland GDP) | hy | done |
-| 2026-11-30 | yes | Dooba and Point Properties deadlines | hy-issuers, hy | open |
+| 2026-11-30 | yes | Dooba and Point Properties deadlines (neither held by a tracked fund). Outcome not found by the daily search 30 Nov; read at the next hy run (open → watch, daily news 30 Nov) | hy-issuers, hy | watch |
 | 2026-11-30 | approx | MSCI November month-end fundamentals: MSCI Norway P/BV against the 2.5 warning (2.46 on 30 Oct), MSCI World forward P/E | equity | watch |
 | 2026-11-30 | approx | Norges Bank FX purchases for December (November NOK sale unchanged at NOK 176m a day) | hy, equity | open |
 | 2026-12-01 | yes | Transocean–Valaris closing expected (all approvals in hand) | rig | open |
@@ -457,11 +467,11 @@ it to `open`.
 | 2026-12-07 | yes | EHAB written procedure vote: swap of all SEK 1.65bn bonds for 90% of a new holding company (notice 18 Nov; hy 28 Nov) → Vote / standstill | hy, hy-issuers | open |
 | 2026-12-28 | yes | Booster standstill and technical maturity date (hy 28 Nov) | hy, hy-issuers, hy-funds | open |
 | 2026-12-04 | approx | Fondsfinans November report and 30 Nov holdings (hy-issuers 28 Nov) | hy-issuers, hy-funds | open |
-| 2026-12-02 | approx | Heimdal re-marks Norse after the bankruptcy (from 50; our recovery 10; further HH −0.28, HH+ −0.80 pp in the stub) (hy-funds 29 Nov) | hy-funds, hy-issuers | watch |
+| 2026-11-30 | yes | Heimdal re-marks Norse after the bankruptcy (from 50; our recovery 10). **Outcome (Heimdal Erik, Nordnet forum 30 Nov `[E]`):** written down to near expected recovery; Norse now HH 0.22%, HH+ 0.6% of NAV (from 0.35 / 1.0 at 50) → implied mark ~30; recoveries named: blocked account, tools, spare parts. Our recovery 10 (0–25) kept; the stub already carries the fall to 10 (daily news 30 Nov) | hy-funds, hy-issuers | done |
 | 2026-12-04 | approx | Heimdal November reports: per-name split of the unexplained −0.92 / −0.73 pp, yields; test Heimdal spread beta 1.2 (HH N flips to Marginal at ≥ ~1.3) (hy-funds 29 Nov). **Fund run applies hy-market-bbb 2026-11-29.3:** P3 Year-1 weight from the market build, P5 rating-based q, P6 permanent-loss line, P11 credibility-weighted manager adjustment, P12 selection and workout records, P13 Dimson beta vs the index | hy-funds, hy-issuers | open |
 | 2026-12-04 | approx | November Nordic anchor spread: ~510 confirms the hy-funds stub; ≥ 540 tests the "wider" watch call (hy-funds 29 Nov). **HY market run applies 2026-11-29.3:** P2 horizon blend for non-energy FTD 2028–29 (reference E / R ~0.254 → ~0.243; companies read it as a reference row only), P7 E&P row reads TTF, P9 cross-asset Bear check; fix the "no HY row reads them" line | hy, hy-funds | open |
 | 2026-12-31 | yes | Hofseth first covenant test (hy-funds 29 Nov) | hy-funds, hy-issuers | watch |
-| 2027-01-15 | approx | Norse Atlantic Airways AS estate: trustee's first report or creditors' meeting (date unknown; recovery estimate 10, range 0–25; hy-issuers 28 Nov) | hy-issuers, hy-funds | watch |
+| 2027-01-15 | approx | Norse estates (Norse Atlantic Airways AS, 27 Nov; parent Norse Atlantic ASA also bankrupt 30 Nov, Newsweb 687829): trustee's first report or creditors' meeting (date unknown; recovery estimate 10, range 0–25; hy-issuers 28 Nov) | hy-issuers, hy-funds | watch |
 | 2027-02-28 | yes | North Investment Group standstill ends (missed 5 Nov coupon, re-default; hy 28 Nov) | hy | watch |
 | 2026-12-10 | approx | ERCOT data-center (large-load) audit due: Texas siting policy, AI BBB state-siting signpost (ai 5 Nov) | ai, kospi | open |
 | 2027-02-24 | approx | ODL Q4 2026 report and Q4 dividend (date not announced; Q4 2025 was 25 Feb) | odl | open |

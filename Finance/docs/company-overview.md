@@ -27,7 +27,7 @@
 | CAPT (CAPT) | — | 24 Oct `old` (hold: on request) | NOK 194.70 | NOK 171.04 | 1.0% | NOK 148.2 | −13.4% | fails | −24.2% / 42.7% | Q3 report 30 Nov |
 | Handelsbanken (SHB A) | — | v3, 24 Oct `old` (hold to 3 Feb) | SEK 149.85 | SEK 160.25 | 8.9% | SEK 138.3 | −13.7% | fails | −5.4% / 18.3% | Q4 report 3 Feb |
 | DNB Bank (DNB) | — | Update 1, 22 Oct `old` | NOK 314.70 | NOK 325.70 | 7.0% | NOK 275.2 | −15.5% | fails | −3.5% / 14.1% | Q4 report 4 Feb |
-| Storebrand (STB) | — | 24 Oct (19 Oct build) `old` | NOK 189.00 | NOK 199.80 | 5.3% | NOK 156.9 | −21.5% | fails | −7.2% / 12.9% | Q4 report 10 Feb |
+| Storebrand (STB) | — | v2.0, 30 Nov | NOK 201.20 (30 Nov) | NOK 201.20 (30 Nov) | 3.5% | NOK 159.6 | −20.7% | fails | −9.2% / 11.2% | Q4 report 10 Feb |
 | Anthropic (ANT) | — | v1.1, 20 Nov (19 Nov close) | $97.17 | $82.79 (25 Nov) | −4.6% | $58.9 | −29% | fails | −42.1% / 21.1% | Closing 8-K ~25 Nov |
 | Vår Energi (VAR) | — | v1.1, 29 Nov (gas path from the oil baseline) | NOK 44.01 (27 Nov) | NOK 44.01 (27 Nov) | −27.0% (deal fails −20.3%) | NOK 17.6 | −60.1% | fails | −57.2% / 10.7% | BlueNord closing ~year-end; Q4 report 9 Feb; COP completion ~31 Mar |
 | Kongsberg (KOG) | — | v2, 29 Oct `old` (hold) | NOK 352.70 | NOK 340.30 | −16.2% | NOK 144 | −58% | fails | −31.5% / −5.9% | On hold (user) |
