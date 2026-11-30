@@ -7,14 +7,13 @@ inputs `docs/equity-market-bbb.md` 28 Nov 2026 (skill 2026-11-28.1) and `docs/hy
 ## Summary
 
 **In plain terms**
-1. **Where the return comes from:** a ~3% dividend and earnings per share growing ~6% a year (two-thirds
-   organic, one-third buybacks). Against that, the price pays 15.4× next year's earnings (18× this year's,
-   held down by a one-off tax charge), and Base expects a buyer at end-2029 to pay 13×. The price treats
-   the 2025–26 re-rating as permanent; that gap costs ~5% a year.
-2. **What must be true:** Storebrand reaches its 2028 target (group profit ~NOK 7bn) and keeps buying back
-   ~NOK 2bn a year, and a buyer still pays ~17× earnings at end-2029 for the price to earn 12%.
-3. **What breaks it:** a 2027 recession with falling markets cuts fees and profit sharing and sends the
-   multiple to 10.5×: −9% a year and a quarter of the capital lost.
+1. **Where the return comes from:** the dividend and steadily rising earnings per share, helped by buybacks.
+   Against that, the price pays about 15× next year's earnings, while Base expects a buyer at end-2029 to pay
+   13×: the price treats the higher valuation Storebrand reached in 2025–26 as permanent.
+2. **What must be true:** Storebrand reaches its 2028 profit target (~NOK 7bn) and keeps buying back shares;
+   for the price to earn 12%, a buyer must still pay ~17× earnings at end-2029.
+3. **What breaks it:** a 2027 recession with falling markets cuts fees and profit sharing and drops the
+   multiple to ~10×: about −9% a year.
 
 **Verdict**
 - **Fails.** Base IRR **3.5% a year** (NOK) against k = 12%. Hurdle price **P_k NOK 159.6 vs P 201.20:
@@ -32,17 +31,15 @@ inputs `docs/equity-market-bbb.md` 28 Nov 2026 (skill 2026-11-28.1) and `docs/hy
 - Base EPS 13.02 in 2027 (0.96 × CY27 consensus 13.59, 8 analysts), 15.16 in 2029 (1.12×); exit EPS 2030
   15.60 at mid-cycle NIBOR. Group profit 7.15bn in 2028 against the CMD target of ~7bn.
 - Return bridge: P 201.20 + organic EPS growth 25.7 + buybacks 14.2 − de-rating 38.2 (15.45× → 13.0×) +
-  dividends 19.5 = ΣD + V_T 222.4. Earnings and cash carry the return; the multiple takes back ~40% of it.
+  dividends 19.5 = ΣD + V_T 222.4. Earnings and cash carry the return; the multiple takes back two-thirds of it.
 - Break-even: exit P/E 16.9 at Base earnings, or operating growth ~16% a year at exit P/E 13.0.
 
 **Bear in brief**
 - Equity Bear: recession from H1 2027 plus oil Bear (Oslo −27.7%, World −17.4% in NOK in 2027); HY Bear
   NIBOR 4.21 / 3.55 / 3.50 and Nordic default peak 8.6% (2028).
 - Worst year 2027: −42.3% (operating profit −12%, profit sharing 0.10bn, a −0.3bn portfolio mark, P/E 10.5).
-- Capital: −24.5% over the window. Balance sheet: no survival question (solvency 200%, +10 pp from Q1 2027);
-  buybacks pause in 2027, the NOK 6.00 dividend is held.
-- What does the damage: the multiple (−5.6 pp of −12.7 pp), then the earnings path (−5.3 pp), then the
-  buyback pause (−1.8 pp) (driver breakdown).
+  Capital −24.5% over the window; no survival question (solvency 200%); buybacks pause, the 6.00 dividend holds.
+- Damage (driver breakdown): the multiple −5.6 pp of −12.7 pp, the earnings path −5.3 pp, the buyback pause −1.8 pp.
 
 **Decision table (NOK per share; price 201.20 on 30 Nov 2026)**
 
@@ -90,10 +87,7 @@ Tags: `[F]` fact from a filing or market print · `[B]` derived from a disclosed
 | Track | **A**: EPS × an independent exit P/E, dated IRR and P_k; cyclical drivers (markets, NIBOR, claims) tested in Bear and the structural run |
 | k | **12%**, not raised: 'A' rating, solvency 200%, liquid share (~0.58m shares, ~NOK 115m a day) |
 | Horizon | Stub Dec 2026 (Q4 unreported) + 2027–2029; exit on 2030 EPS at mid-cycle NIBOR. **Next report Q4/FY26 on 10 Feb 2027** (financial calendar 5 Oct 2026; Yahoo) `[F]` |
-
-Sources in brief: Storebrand Q3 2026 interim report and analyst presentation (21 Oct), buyback status
-(30 Nov), tax-case notice (17 Nov), PDMR notice (23 Oct), financial calendar (5 Oct); Yahoo (30 Nov);
-FinancialFilings `filings_list` (20 Oct–30 Nov). Detail in Appendix: sources.
+| Sources | Storebrand Q3 report and presentation, notices to 30 Nov, financial calendar; Yahoo 30 Nov; Equity and HY BBB 28 Nov (Appendix: sources) |
 
 ## Scenarios
 
@@ -145,38 +139,24 @@ buyback, no dividend before April 2027, price flat by convention. Bear and Bull 
 | Profit after tax and amortisation (tax rate) | 996 (32%) | 1,380 (20%) | 825 (36%) | 1,149 (20%) | 1,189 (18%) | 4,469 (16%) |
 | EPS adjusted for amortisation (NOK) | 2.54 | 3.43 | 2.10 | 2.88 | 3.08 | 11.25 |
 | Solvency II / AUM (NOK bn) | 200% / 1,633 | 200% / 1,658 | 206% / 1,543 | 194% / 1,609 | 195% / 1,561 | 194% / 1,609 |
+| Segments: Savings / Insurance / Guaranteed / Other | 800 / 485 / 191 / 41 | 708 / 480 / 424 / 187 | 738 / 283 / 296 / 37 | 816 / 266 / 297 / 136 | 815 / 364 / 316 / 91 | 2,925 / 1,062 / 1,229 / 479 |
 
-| Group profit by segment `[F]` (NOK m) | 3Q26 | 2Q26 | 1Q26 | 4Q25 | 3Q25 | 9M26 | FY25 |
-|---|---|---|---|---|---|---|---|
-| Savings (non-guaranteed) | 800 | 708 | 738 | 816 | 815 | 2,245 | 2,925 |
-| Insurance | 485 | 480 | 283 | 266 | 364 | 1,247 | 1,062 |
-| Guaranteed pension | 191 | 424 | 296 | 297 | 316 | 912 | 1,229 |
-| Other | 41 | 187 | 37 | 136 | 91 | 265 | 479 |
-
-- **Q3 2026** `[F]`: operating profit +7% y/y (+14% ex performance fees; 9M +16%). Savings 800m: fees +2%,
-  performance fees only 23m (90m), asset-management costs −5%; UL Norway +17%, UL Sweden +10%; NOK 4.4bn of
-  corporate pension mandates won. Insurance 485m (+33%): premiums +17%, CR 87%, retail market share 8.3%.
-  Guaranteed 191m: profit sharing 82m (184m), hit by rising rates and wider spreads, mostly in Sweden.
-  Other 41m: company portfolios (NOK 29.0bn) marked down on rates. Costs +8% y/y in the quarter (+5% 9M,
-  as guided). Tax 32% from SEK hedges (normal 19–22%); CY26 EPS is ~7% below a normal-tax year.
-- **Targets (CMD Dec 2025, restated Q3)** `[F]`: group profit **NOK 7bn and ROE 17% in 2028**; costs ~+5%
-  a year; UL AUM double-digit growth; insurance premiums double-digit, CR ≤ 90% by 2028; profit sharing
-  ~0.7bn in 2028; **double-digit DPS growth 2025–28**; buybacks 1.5bn a year 2027–30, ambition
-  **≥ NOK 13.5bn by 2030** (~7.0bn done 2022–26). The CEO says the 2028 targets are on track.
-- **Capital return** `[F]`: 2026 buybacks NOK 2.0bn in two tranches; tranche 2 (15 Jul–18 Dec) had bought
-  4,576,958 shares for NOK 907m (average 198.20) by 27 Nov, ~NOK 93m left. The Board intends **~NOK 6 for
-  FY26** (+11%) and **NOK 2bn of buybacks in 2027** (above the 1.5bn guide). Payout LTM 85% (51% dividends).
-- **Knif Trygghet** `[F]`: completed 16 Oct, 2,746,582 new shares (NOK 560m, ~NOK 204 a share); H1 2026
-  profit before tax 70m at CR 77%. Merger into Storebrand Forsikring expected in 2027.
-- **Tax case** `[F]` (17 Nov): Oslo District Court ruled for Storebrand Livsforsikring on the 2018
-  transitional rule (uncertain tax position ~NOK 6.4bn). If upheld in a final judgment, ~**NOK 1.6bn** of
-  recognised tax expense (~NOK 3.9 a share) may reverse as income. Not final; appeal deadline one month from
-  service (~mid-December). Not in Base; a sensitivity below.
-- **Regulation** `[F]`: Competition Authority decision against KLP (25 Aug; ESA complaints pending);
-  revenue-sharing bill for asset managers; bonds at amortised cost marked to market on provider moves from
-  1 Jan 2027; IRRD crisis-fund proposal (NOK 25bn, 12.5bn pre-funded over 10 years; cost risk).
-- **Market view** `[E]` (Yahoo, 30 Nov): 10 analysts, mean target NOK 209.5 (+4%), median 218.5, range
-  154–245; recommendation 1.9 ("buy"). CY26 consensus 11.39 (8; cut from 11.82 in 30 days), CY27 13.59.
+- **Q3 2026** `[F]`: operating profit +7% y/y (+14% ex performance fees; 9M +16%). Savings: performance fees
+  23m (90m), UL Norway +17%, Sweden +10%, NOK 4.4bn of corporate mandates won. Insurance +33%: premiums +17%,
+  CR 87%, retail share 8.3%. Guaranteed: profit sharing 82m (184m) on rising rates and spreads. Other: company
+  portfolios (NOK 29.0bn) marked down. Costs +8% y/y (+5% 9M, as guided). Tax 32% from SEK hedges (normal 19–22%).
+- **Targets (CMD Dec 2025, restated Q3)** `[F]`: group profit **NOK 7bn and ROE 17% in 2028**; costs ~+5% a
+  year; double-digit UL AUM and insurance premium growth, CR ≤ 90%; profit sharing ~0.7bn; **double-digit DPS
+  growth 2025–28**; buybacks 1.5bn a year 2027–30, ambition **≥ NOK 13.5bn by 2030** (~7.0bn done 2022–26).
+- **Capital return** `[F]`: 2026 buybacks NOK 2.0bn; tranche 2 (to 18 Dec) had bought 4,576,958 shares for NOK
+  907m (average 198.20) by 27 Nov. The Board intends **~NOK 6 for FY26** (+11%) and **NOK 2bn of buybacks in
+  2027** (above the 1.5bn guide). Payout LTM 85%. **Knif Trygghet** completed 16 Oct for 2,746,582 new shares
+  (NOK 560m, ~NOK 204 a share; H1 2026 profit before tax 70m at CR 77%).
+- **Tax case** `[F]` (17 Nov): Oslo District Court ruled for Storebrand Livsforsikring on the 2018 transitional
+  rule (uncertain position ~NOK 6.4bn). If upheld in a final judgment, ~**NOK 1.6bn** of tax expense (~NOK 3.9 a
+  share) may reverse as income. Not final; appealable within a month of service. Not in Base (sensitivity).
+- **Market view** `[E]` (Yahoo, 30 Nov): 10 analysts, mean target NOK 209.5, median 218.5 (range 154–245);
+  "buy" 1.9. CY26 consensus 11.39 (8; 11.82 thirty days earlier), CY27 13.59.
 
 ## Near term: stub (all scenarios)
 
@@ -190,9 +170,8 @@ buyback, no dividend before April 2027, price flat by convention. Bear and Bull 
 
 - **Book at end-2026:** equity to shareholders 32.50bn at 30 Sep `[F]` + Knif 0.56bn `[F]` + Q4 profit ~1.24bn −
   Q4 buybacks 0.49bn = **NOK ~33.8bn, BVPS ~81.2 on 416.4m shares** `[A]`.
-- **Dates** `[F]`: Q4/FY26 report **10 Feb 2027** (FY26 dividend proposal, 2027 buyback start); annual report
-  16 Mar 2027; **AGM 8 Apr 2027** (ex-dividend ~9 Apr `[A]`; payment ~third week of April, modelled 23 Apr);
-  Q1 2027 on 28 Apr 2027. Tax-case appeal deadline ~mid-December 2026.
+- **Dates** `[F]`: Q4/FY26 **10 Feb 2027** (FY26 dividend, 2027 buyback); annual report 16 Mar; **AGM 8 Apr 2027**
+  (ex-dividend ~9 Apr, payment modelled 23 Apr `[A]`); Q1 on 28 Apr 2027. Tax-case appeal deadline ~mid-Dec 2026.
 
 ## Market input (Equity and HY baseline rows and how they enter)
 
@@ -205,36 +184,28 @@ buyback, no dividend before April 2027, price flat by convention. Bear and Bull 
 | Exit multiple | Oslo exit P/E 10.5 / **11.5** / 12.5; exit P/B 1.43 / **1.71** / 1.92 | **10.5 / 13.0 / 14.5** `[A]` | Independent of the IAF ceiling (Common assumptions) |
 | Context | Oslo Base 2.1%, World 6.3%; HY Base 7.3%; NIBOR window 4.55%; HY E / R 0.254 | — | Context only; k is not lowered |
 
-**Change gate (28 Nov upstream runs):** the HY NIBOR path (2028–29 4.39 / 3.86 → 4.49 / 4.31) moves Base IRR
-by −0.01 pp: the exit EPS sits at mid-cycle NIBOR, so only 2028–29 dividends and interim marks move. The HY
-return (7.3%), the E / R reference (0.254), the NIBOR window (4.55%) and the Equity exit P/B (1.71) and
-mid-cycle return (8.9%) move the triggers, E / R and the exit cross-check, not the build. The equity paths
-leave the Bear and Base operating assumptions inside their judgement band (Bear's milder World NOK fall is the
-weaker krone, carried by the NOK-path row). The decision figures moved on the price and the date.
+**Change gate (28 Nov upstream runs):** the HY NIBOR path (2028–29 → 4.49 / 4.31) moves Base by −0.01 pp (the
+exit EPS sits at mid-cycle NIBOR). HY return 7.3%, E / R reference 0.254, NIBOR window 4.55% and the Equity exit
+P/B and mid-cycle return move the triggers, E / R and the cross-check, not the build. Bear's milder World NOK
+fall is the weaker krone, carried by the NOK-path row. The decision figures moved on the price and the date.
 
 ## Common assumptions
 
-- **Earnings build** `[A]` on Storebrand's "group profit" (before amortisation and tax): group profit =
-  operating profit + profit sharing + 0.25 × NIBOR (+ Bear MTM). Operating profit compounds from **4.49bn
-  (2026E)**; Knif adds a flat 0.04bn from 2027. Tax 21% (mid of the 19–22% guidance). EPS is adjusted for
-  amortisation (company and consensus basis) on average shares; amortisation (~0.25bn a year) reduces book
-  only. Hybrid tier 1 coupons are not modelled separately `[?]`.
-- **Distributions** `[A]`: FY26 dividend 6.00 (paid ~23 Apr 2027, all scenarios). From FY27: Base
-  max(prior + 0.30, 50% EPS); Bull max(prior + 0.40, 52%); Bear held at 6.00 (65% of 2027 EPS). Buybacks
-  Base 2.0bn a year, Bull 2.5bn, Bear 0 / 1.0 / 1.5bn, bought at the start-of-year value path and run
-  through the share count and EPS, not D_t (retained capital counted once). Payout ~85% of profit, funded by
-  profit plus run-off capital release; solvency is not modelled line by line `[?]`.
-- **Pending refinements (settled at the Q4 report):** Knif ~0.08bn a year (H1 profit before tax 70m),
-  DPS at the double-digit guidance for FY27–28, Base buybacks at the 1.5bn guide for 2028–29. Together
-  −0.2 pp (sensitivity table).
+- **Earnings build** `[A]`: group profit (before amortisation and tax) = operating profit + profit sharing +
+  0.25 × NIBOR (+ Bear MTM). Operating profit compounds from **4.49bn (2026E)**; Knif adds a flat 0.04bn. Tax
+  21%. EPS adjusted for amortisation (company and consensus basis) on average shares; amortisation (~0.25bn a
+  year) reduces book only; hybrid tier 1 coupons not modelled separately `[?]`.
+- **Distributions** `[A]`: FY26 dividend 6.00 (paid ~23 Apr 2027, all scenarios), then the rules in the
+  scenario table. Buybacks are bought at the start-of-year value path and run through the share count and
+  EPS, not D_t (retained capital counted once). Payout ~85% of profit, funded by profit plus run-off capital
+  release; solvency is not modelled line by line `[?]`.
+- **Pending refinements (settled at the Q4 report):** Knif ~0.08bn a year, DPS at the double-digit guidance
+  for FY27–28, Base buybacks at the 1.5bn guide for 2028–29; together −0.2 pp (sensitivities).
 - **Exit:** V_T = exit P/E × 2030 EPS (end-2029 shares, mid-cycle NIBOR; cum the FY29 dividend, as today's
-  price is cum FY26). **Exit P/E Bear 10.5 / Base 13.0 / Bull 14.5** `[A]`:
-  - own history: year-end P/E on next year's EPS 9.9 (2023), 10.8 (2024), 15.2 (2025); average **12.0**;
-  - Equity BBB Oslo exit 10.5 / 11.5 / 12.5; Storebrand's exit ROE (16.8% Base, 19.2% Bull) against the
-    index's 14.4% earns a premium of 1.5 points in Base and 2.0 in Bull; Bear 10.5 = the Oslo Bear exit
-    (the premium goes in a recession that hits fees and profit sharing);
-  - implied growth check in the exit cross-check below. Not used: today's 15.45 (assumes the 2025–26
-    re-rating is permanent), the IAF ceiling.
+  price is cum FY26). **Exit P/E Bear 10.5 / Base 13.0 / Bull 14.5** `[A]`: own year-end forward P/E 9.9 (2023),
+  10.8 (2024), 15.2 (2025), average **12.0**; Oslo exit 10.5 / 11.5 / 12.5 plus an ROE premium (exit ROE 16.8%
+  Base, 19.2% Bull, against the index's 14.4%) of 1.5 points in Base and 2.0 in Bull; Bear = the Oslo Bear exit
+  (the premium goes in a recession). Not used: today's 15.45 (a permanent re-rating), the IAF ceiling.
 - **Interim V_t:** price flat at end-2026; P/E glides linearly from 15.45 (today, on Base CY27) to the exit
   P/E (Bear at 10.5 from end-2027), each on the next year's EPS.
 
@@ -253,25 +224,16 @@ weaker krone, carried by the NOK-path row). The decision figures moved on the pr
 | Buyback NOK bn (per share) / shares year-end (m) | 2.0 (4.80) / 406.4 | 2.0 (4.92) / 396.7 | 2.0 (5.04) / 387.2 | |
 | ROE (opening book) / BVPS year-end | 15.9% / 84.7 | 16.4% / 88.6 | 16.9% / 93.2 | 16.8% |
 
-**Bear** (lines that differ)
+**Bear · Bull** (lines that differ from Base)
 
 | | 2027 | 2028 | 2029 | 2030 |
 |---|---|---|---|---|
-| 3M NIBOR | 4.21 | 3.55 | 3.50 | 3.25 |
-| Operating profit / profit sharing / MTM | 3.99 / 0.10 / −0.30 | 4.23 / 0.35 / 0 | 4.61 / 0.50 / 0 | 4.97 / 0.60 / 0 |
-| Group profit / EPS | 4.84 / 9.19 | 5.47 / 10.49 | 5.98 / 11.78 | 6.38 / 12.76 |
-| Dividend declared / buyback NOK bn | 6.00 / 0 | 6.00 / 1.0 | 6.00 / 1.5 | |
-| ROE / BVPS | 11.3% / 83.8 | 12.4% / 87.0 | 13.3% / 91.1 | 14.0% |
-
-**Bull** (lines that differ)
-
-| | 2027 | 2028 | 2029 | 2030 |
-|---|---|---|---|---|
-| 3M NIBOR | 4.65 | 4.15 | 3.65 | 3.45 |
-| Operating profit / profit sharing | 5.07 / 0.80 | 5.62 / 0.85 | 6.18 / 0.90 | 6.73 / 0.90 |
-| Group profit / EPS | 7.03 / 13.54 | 7.51 / 14.89 | 7.99 / 16.29 | 8.50 / 17.55 |
-| Dividend declared / buyback NOK bn | 7.04 / 2.5 | 7.74 / 2.5 | 8.47 / 2.5 | |
-| ROE / BVPS | 16.4% / 84.4 | 17.4% / 87.7 | 18.3% / 91.4 | 19.2% |
+| Bear: NIBOR / operating profit / profit sharing / MTM | 4.21 / 3.99 / 0.10 / −0.30 | 3.55 / 4.23 / 0.35 / 0 | 3.50 / 4.61 / 0.50 / 0 | 3.25 / 4.97 / 0.60 / 0 |
+| Bear: group profit / EPS / dividend declared / buyback bn | 4.84 / 9.19 / 6.00 / 0 | 5.47 / 10.49 / 6.00 / 1.0 | 5.98 / 11.78 / 6.00 / 1.5 | 6.38 / 12.76 |
+| Bear: ROE / BVPS | 11.3% / 83.8 | 12.4% / 87.0 | 13.3% / 91.1 | 14.0% |
+| Bull: NIBOR / operating profit / profit sharing | 4.65 / 5.07 / 0.80 | 4.15 / 5.62 / 0.85 | 3.65 / 6.18 / 0.90 | 3.45 / 6.73 / 0.90 |
+| Bull: group profit / EPS / dividend declared / buyback bn | 7.03 / 13.54 / 7.04 / 2.5 | 7.51 / 14.89 / 7.74 / 2.5 | 7.99 / 16.29 / 8.47 / 2.5 | 8.50 / 17.55 |
+| Bull: ROE / BVPS | 16.4% / 84.4 | 17.4% / 87.7 | 18.3% / 91.4 | 19.2% |
 
 **Year-end path** (D_t paid in the year; V_t at year-end; r_t in NOK)
 
@@ -281,15 +243,14 @@ weaker krone, carried by the NOK-path row). The decision figures moved on the pr
 | **Base: D / V / P/E · r_t** | 0 / 201.2 / 15.45 · 0.0% | 6.00 / 205.8 / 14.63 · **5.3%** | 6.51 / 209.5 / 13.82 · 5.0% | 7.03 / 202.9 / 13.0 · 0.2% |
 | Bull: D / V / P/E · r_t | 0 / 201.2 / 15.45 · 0.0% | 6.00 / 225.4 / 15.13 · 15.0% | 7.04 / 241.3 / 14.82 · 10.2% | 7.74 / 254.4 / 14.5 · 8.6% |
 
-- No Base year reaches k. 2029 is flat because the exit EPS steps down to mid-cycle NIBOR (−0.17bn after tax)
-  while the de-rating continues.
+- No Base year reaches k. 2029 is flat: exit-year EPS growth slows to 2.9% as NIBOR steps down to mid-cycle,
+  while the multiple falls a further 6%.
 
 ## Exit: multiple, consistency and cross-check (Track A)
 
-- **Exit consistency (Step 3):** the drivers that mean-revert are NIBOR and profit sharing, and the 2030 exit
-  EPS already sits at each scenario's mid-cycle NIBOR (3.25 / 3.45 / 3.45). Year 3 against the exit year:
-  Base NIBOR 4.31 vs 3.45 = NOK 0.17bn after tax, 2.9% of 2029 profit; Bear 3.50 vs 3.25 (1.0%) and profit
-  sharing 0.50 vs 0.60bn (1.3%); Bull 0.6%. All below the 10% limit: **no reversion tail**.
+- **Exit consistency (Step 3):** the exit EPS sits at mid-cycle NIBOR (3.25 / 3.45 / 3.45). Year 3 against it:
+  Base NIBOR 4.31 vs 3.45 = NOK 0.17bn after tax, 2.9% of 2029 profit; Bear NIBOR 1.0% and profit sharing 1.3%;
+  Bull 0.6%. All below the 10% limit: **no reversion tail**.
 
 | | Bear | **Base** | Bull | Equity BBB Oslo (Bear / Base / Bull) |
 |---|---|---|---|---|
@@ -300,23 +261,20 @@ weaker krone, carried by the NOK-path row). The decision figures moved on the pr
 | Buyer's implied return (cash yield + growth 2.5 / 4.0 / 4.75%) | 10.3% | **10.4%** | 11.0% | mid-cycle 8.0 / 8.9 / 9.2% |
 | Implied growth after exit, at r = 8.9% / 9.9% | — | **2.2% / 4.1%** | — | Oslo at 11.5×, ROE 14.4%: 0.5% / 3.0% |
 
-- The buyer's implied return is ~1.5 pp above the index's mid-cycle return in Base, so the exit is not rich
-  against the market rule; no re-discount sensitivity is required. On a sustainable payout of 0.76 (run-off
-  release fades after 2030) it is 9.8%.
+- The buyer's implied return is ~1.5 pp above the index's mid-cycle return in Base (9.8% on a sustainable payout
+  of 0.76): the exit is not rich against the market rule; no re-discount sensitivity is required.
 - **Implied growth (g = (P/E × r − 1) / (P/E − 1/ROE), ROE 16.8%):** 13.0× needs 2.2–4.1% perpetual growth,
-  below the model's last two years (EPS +7.8% in 2029, +2.9% in 2030) and its organic EPS growth (4.1% a year
+  at or below the model's last two years (EPS +7.8% in 2029, +2.9% in 2030) and organic EPS growth (4.1% a year
   2027–30). The exit P/E at which Base returns k is **16.9×**: it needs **4.6–6.2%** perpetual growth, above
   organic growth, with no capacity or demand evidence for it beyond the CMD plan.
 
 ## Growth capex test (Step 4)
 
-- An insurer's growth capex is the solvency capital retained to back growth. Growth is capital-light (unit
-  linked, asset management, P&C at ~8% share); retention is ~15% of profit in Base, against EPS growth of
-  ~6% a year, a third from buybacks. Incremental ROE on retained capital is well above k (retail CR 80–90%) `[A]`.
-- **Buybacks** at P/B 2.58 and ROE ~16.5% earn ~6.4% on the price paid (ROE ÷ P/B), below k: per-share
-  growth for a holder, not value. Below ~NOK 150 (P/B ~1.9) a buyback earns above 9%.
-- **Knif:** NOK 560m in shares for ~NOK 80m normalised pre-tax profit `[A]` ≈ 7× pre-tax, ~11% after tax on
-  the price paid: just below k; small (0.66% dilution).
+- Growth capex for an insurer is retained solvency capital. Growth is capital-light (unit linked, asset
+  management, P&C); retention ~15% of profit backs ~4% organic EPS growth: incremental ROE well above k `[A]`.
+- **Buybacks** at P/B 2.58 and ROE ~16.5% earn ~6.4% on the price paid, below k (per-share growth, not value);
+  below ~NOK 140 (P/B ~1.8) they earn above 9%. **Knif:** NOK 560m in shares for ~NOK 80m normalised pre-tax
+  profit `[A]` ≈ 7× pre-tax, ~11% after tax: just below k; small (0.66% dilution).
 
 ## Results
 
@@ -332,24 +290,19 @@ weaker krone, carried by the NOK-path row). The decision figures moved on the pr
 | Rule 3: P/E (CY26E) vs ceiling (d + g) / k² | 18.1 vs 3.3 | **18.1 vs 9.7 (fails)** | 18.1 vs 11.7 |
 | Capital preserved? ΣD + V_T vs P | **No (−24.5%)** | Yes (+10.5%) | Yes (+36.8%) |
 
-- **Screen vs dated IRR:** the screen's g (10.9%) starts from CY26E EPS held down by a 27% tax rate and keeps
-  the P/E at 18 for ever. The dated IRR prices the 2027 jump the price already holds (15.45× Base CY27) and an
-  independent exit at 13.0. The dated IRR decides.
-- **Structural run:** NIBOR at the scenario's mid-cycle and profit sharing at its 2030 level from 1 Jan 2027,
-  no MTM, operating profit on a constant-growth path to its 2030 level; exit P/E rule unchanged. The cycle adds
-  almost nothing: the exit EPS is already at mid-cycle and Bear's 2027 dip sits in the multiple. Storebrand's
-  return is a valuation question, not a rate-cycle question.
-- **Scenario-weighted reference (convention, 25/50/25 on levels):** 2.8%. Not a decision figure.
-- **Share of Bull already priced:** (201.2 − 159.6) / (197.0 − 159.6) = **111%**: the price is above the Bull hurdle.
-- **Bear balance sheet:** no survival question. ROE stays at 11–14% and book grows. Solvency falls with
-  equities and rates (163% at Q2-20 `[F]`), well above 100%; buybacks stop below 175%; the 2027 pause follows
-  the 2020 precedent (dividend cancelled). The NOK 6.00 dividend (65% of Bear 2027 EPS) is affordable.
+- **Screen vs dated IRR:** the screen starts from tax-depressed CY26E EPS and keeps the P/E at 18 for ever; the
+  dated IRR (to an independent exit) decides. **Structural run:** mid-cycle NIBOR and 2030 profit sharing from
+  2027, no MTM, operating profit on a constant-growth path to 2030; the cycle adds almost nothing.
+- **Scenario-weighted reference (convention, 25/50/25 on levels):** 2.8%. **Share of Bull already priced:**
+  (201.2 − 159.6) / (197.0 − 159.6) = **111%** (the price is above the Bull hurdle).
+- **Bear balance sheet:** no survival question. ROE 11–14%, book grows; solvency falls with equities and rates
+  (163% at Q2-20 `[F]`); buybacks stop below 175% and pause in 2027 (2020 precedent); the 6.00 dividend (65% of
+  Bear 2027 EPS) is affordable.
 - **E / R (HY rule, NOK):** E = 3.47 − 4.55 = **−1.08 pp**; R = Base 2027 (5.3%) − Bear 2027 (−42.3%) =
   47.6 pp; **E / R = −0.023** against the HY reference 0.254 (Base below NIBOR).
-- **Double-count check:** Bear's lower exit EPS (fees and profit sharing on a lower path) and its lower
-  multiple (Oslo's Bear exit, a market risk premium) have different causes; the driver breakdown shows each, and
-  Bear at the Oslo Base exit (11.5) is −6.8%. FX sits only in the NOK-path row. Buybacks run through EPS, not
-  D_t. The tax case is outside Base. No item is counted twice.
+- **Double-count check:** Bear's lower exit EPS (a lower fee and profit-sharing path) and its lower multiple
+  (Oslo's Bear exit, a risk premium) have different causes, shown separately in the driver breakdown. FX sits
+  only in the NOK-path row, buybacks only in EPS, the tax case outside Base. Nothing is counted twice.
 
 **Sensitivities** (Base unless stated; IRR / P_k / margin of safety)
 
@@ -378,30 +331,26 @@ weaker krone, carried by the NOK-path row). The decision figures moved on the pr
 
 | Call (baseline, probability) | Effect on Storebrand | Base IRR / P_k |
 |---|---|---|
-| HY: NIBOR on the market path (applied in Base) | Financial result +0.03bn (2028), +0.11bn (2029); exit EPS unchanged | in Base (−0.01 pp) |
+| HY: NIBOR on the market path (applied in Base) | Financial result +0.03bn (2028), +0.11bn (2029); exit EPS 15.60 at mid-cycle NIBOR | in Base (−0.01 pp) |
 | HY watch: Nordic spread ~+50 bp (50%), FTD toward 4% (50%), GDP 2027 ~0.7% (45%) | 2027 profit sharing −0.2bn, MTM −0.1bn `[A]` | 3.4% / 159.4 |
 | Equity watch: World multiple lower in 2027, credit not following equities (40%) | 2027 operating growth +6% instead of +9%, profit sharing −0.1bn `[A]` | 2.8% / 156.4 |
-| Equity: Oslo energy block split (method) | None (block F unchanged) | — |
+| Equity: Oslo energy block split (method) | None (Storebrand sits in block F, Base 0.98 / 0.97 / 0.97) | — |
 
-- **Company signals** (dated): board member Martin Skancke bought 1,000 shares at NOK 190.8 (23 Oct; holds
-  50,000) **+1** · buybacks on plan (907m of the 1bn tranche by 27 Nov at 198.20; NOK 2bn intended for 2027)
-  **+1** · District Court win in the tax case (17 Nov; NOK 1.6bn contingent) **+1** · consensus: CY26 cut 11.82
-  → 11.39 in 30 days (Q3 tax), CY27 13.48 → 13.59 **0** · Knif paid in shares at ~NOK 204 **0**. Score **+3**.
-- **Verdict line: ahead (more negative than the price).** The share rose 6.8% from 188.40 (23 Oct) to 201.20
-  while CY27 consensus rose 0.8%: the move is multiple (13.9× → 14.8× CY27 consensus). The price needs a buyer
-  at end-2029 to pay ~17× for 4.6–6.2% perpetual growth, while organic EPS growth is ~4% a year, NIBOR falls to
-  mid-cycle after 2029 and part of today's 85% payout is run-off release that fades. The company signals are
-  execution and capital return that Base already holds at the CMD pace; they do not support a higher exit multiple.
-- **Scorecard:** 19 Oct "fails" at 189.00 (P_k 156.9) → 201.20 on 30 Nov (+6.5%): the price moved away from
-  our call (miss so far). Logged 30 Nov: ahead (more negative), P 201.20, P_k 159.6; mark at the Q4 report.
+- **Company signals:** board member Martin Skancke bought 1,000 shares at NOK 190.8 (23 Oct) **+1** · buybacks
+  on plan (907m of 1bn by 27 Nov; 2bn intended for 2027) **+1** · tax-case win at District Court (17 Nov) **+1** ·
+  consensus CY26 11.82 → 11.39 (Q3 tax), CY27 13.48 → 13.59 **0** · Knif paid in shares at ~NOK 204 **0**. Score **+3**.
+- **Verdict line: ahead (more negative than the price).** The share rose 6.8% from 188.40 (23 Oct) while CY27
+  consensus rose 0.8%: the move is multiple (13.9× → 14.8× consensus). The price needs ~17× at end-2029 (4.6–6.2%
+  perpetual growth) while organic EPS growth is ~4%, NIBOR falls to mid-cycle after 2029 and part of the 85%
+  payout is run-off release that fades. The signals are execution Base already holds at the CMD pace.
+- **Scorecard:** 19 Oct "fails" at 189.00 → 201.20 on 30 Nov (+6.5%): the price moved away from our call (miss
+  so far). Logged 30 Nov: ahead (more negative), P 201.20, P_k 159.6; mark at the Q4 report.
 
 ## Verdict and caveat
 
-- **Band applied:** clears above +2%, marginal from −2% to +2%, fails below −2% (Base margin of safety
-  P_k / P − 1). The verdict is in the Summary.
-- **What would flip it:** a price near **NOK 161** (Base reaches k), or evidence that a buyer will pay ~17×
-  at end-2029 (perpetual growth above organic growth), or operating growth of ~16% a year, double the CMD path.
-  A final tax-case win adds ~0.7 pp; the pending refinements −0.2 pp. Neither comes near.
+- **Band applied:** clears above +2%, marginal −2% to +2%, fails below −2% (Base P_k / P − 1); verdict in the Summary.
+- **What would flip it:** a price near **NOK 161**, evidence that a buyer will pay ~17× at end-2029, or operating
+  growth of ~16% a year. A final tax-case win adds ~0.7 pp, the pending refinements −0.2 pp: neither comes near.
 - **Caveat:** a margin-of-safety screen, not an intrinsic valuation or a price target.
 
 ## Tracking
@@ -415,9 +364,8 @@ weaker krone, carried by the NOK-path row). The decision figures moved on the pr
 | Buyback in quarter / solvency | ~0.4bn / ~200% | 0.514bn / 200% | on plan |
 | FY26 dividend / 2027 buyback | 6.00 / 2.0bn (Base) | ~6 / 2.0bn intended | on Base |
 
-- **Running on the Base path:** ahead on operating profit (9M +16% y/y; 2026E 4.49bn), on par on group profit
-  and capital return, behind only on EPS through tax. Fees +0.7% y/y with costs +8% met the letter of the
-  low-growth flag; not adopted (operating profit +7%, Savings costs +1.6%, insurance-driven cost growth).
+- **Running on the Base path:** ahead on operating profit (9M +16%; 2026E 4.49bn), on par on group profit and
+  capital return, behind only on EPS through tax. The low-growth flag (flat fees, rising costs) is not adopted.
 - **Base P_k since the last version** (stored script `stb_model.py` reproduces the 19 Oct build exactly):
 
 | Step | Base IRR | Base P_k | Bear / Bull IRR |
@@ -445,20 +393,17 @@ weaker krone, carried by the NOK-path row). The decision figures moved on the pr
 | Tax case | appeal lost / final win | District Court win 17 Nov; appeal deadline ~mid-Dec | Company `[F]` |
 | **Price** | **≤ NOK 161 (Base = k); ≤ 151 (E / R = 0.254); pre-alert ≤ 182 (Base = HY 7.3%)** | **NOK 201.20** (30 Nov) | Yahoo |
 
-- **Other risks:** disability claims in Norway (reserve strengthening hit 2023–25); SEK/NOK (SPP earnings and
-  the tax rate through hedges); volatile performance fees; regulation (paid-up policy reform and the KLP/ESA
-  case are upside; IRRD crisis fund and Solvency II reviews are cost risk); guaranteed run-off (falling rates
-  cut profit sharing and buffers; rising rates mark the quarter down, as in Q3, with the excess value of
-  amortised-cost bonds at −NOK 14.0bn `[F]`); corporate insurance premiums flat after a large outflow.
-- **Next update:** the Q4/FY26 report on 10 Feb 2027 (FY26 dividend, 2027 buyback, pending refinements);
-  earlier on a price trigger, the tax-case appeal decision (~mid-December) or a baseline change that moves the
-  NIBOR or equity paths.
+- **Other risks:** disability claims; SEK/NOK (SPP and the tax rate through hedges); volatile performance fees;
+  regulation (paid-up reform and KLP/ESA upside; IRRD and Solvency II reviews cost); guaranteed run-off (rate
+  moves hit profit sharing and buffers; excess value of amortised-cost bonds −NOK 14.0bn `[F]`).
+- **Next update:** Q4/FY26 on 10 Feb 2027 (FY26 dividend, 2027 buyback, pending refinements); earlier on a
+  price level, the tax-case appeal decision (~mid-December) or a baseline change to the NIBOR or equity paths.
 
 ## For other modules
 
 - **equity-market-bbb:** difference, explained; no change needed. Block F (DNB, STB, GJF) Base is 0.98 / 0.97
   / 0.97 / 0.93 of CY27 consensus (2027–30); Storebrand's bottom-up Base is 0.96 / 1.03 / 1.12 / 1.15. The gap
-  is fee and insurance growth and buybacks (~2% fewer shares a year) on the same NIBOR path; DNB's analysis
+  is fee and insurance growth and buybacks (~2.4% fewer shares a year) on the same NIBOR path; DNB's analysis
   finds the same. Bear 2027 is harsher here (0.68 vs 0.85): fees and profit sharing carry equity beta.
 - **hy-market-bbb:** no gap; the NIBOR path is used as set.
 
@@ -466,7 +411,7 @@ weaker krone, carried by the NOK-path row). The decision figures moved on the pr
 
 - **30 Nov 2026 — v2.0 re-mark and method update** (iaf-valuation 2026-11-27.1; Equity and HY 28 Nov): price
   201.20; Q3 facts adopted; model rebuilt and stored. Base 5.3 → 3.5%, P_k 156.9 → 159.6, margin −17.0 → −20.7%,
-  Bear −7.2 → −9.2%, Bull 12.9 → 11.2%; fails kept. Step 6b, driver breakdown and bridge added; 743 → 439 lines.
+  Bear −7.2 → −9.2%, Bull 12.9 → 11.2%; fails kept. Step 6b, driver breakdown and bridge added; 743 → 450 lines.
 - **24 Oct 2026 — Q3 tracking, kept unchanged:** check run 5.7% / 158.3 at 188.40, below the minimum change.
 - **19 Oct 2026 — initial analysis** (iaf-valuation 2026-10-18.2): Base 5.3%, P_k 156.9, −17.0%, fails.
 
@@ -474,13 +419,11 @@ weaker krone, carried by the NOK-path row). The decision figures moved on the pr
 
 | Item | Bear | Base | Bull | Basis |
 |---|---|---|---|---|
-| 3M NIBOR 2027 / 28 / 29 / 2030 | 4.21 / 3.55 / 3.50 / 3.25 | 4.79 / 4.49 / 4.31 / 3.45 | 4.65 / 4.15 / 3.65 / 3.45 | HY BBB 28 Nov (not own); 2030 = mid-cycle |
 | Financial result sensitivity | NOK 0.25bn pre-tax per 1 pp | same | same | Company portfolios NOK 29.0bn `[F]` net of floating debt |
 | Operating profit growth 2027 / 28 / 29 / 30 (from 4.49bn) | −12 / +6 / +9 / +8% | +9 / +8 / +7 / +6% | +12 / +11 / +10 / +9% | 9M 2026 +16%; CMD 7bn in 2028; costs +5% |
 | Profit sharing, NOK bn | 0.10 / 0.35 / 0.50 / 0.60 | 0.65 / 0.70 / 0.75 / 0.75 | 0.80 / 0.85 / 0.90 / 0.90 | 2025 0.60bn; CMD ~0.7bn in 2028 |
 | Company-portfolio MTM | −0.30bn (2027) | 0 | 0 | Credit spreads in the HY Bear |
-| Knif operating profit | +0.04bn | +0.04bn | +0.04bn | Pending: ~0.08bn |
-| Tax | 21% | 21% | 21% | Guidance 19–22% `[F]` |
+| Knif operating profit / tax | +0.04bn / 21% | same | same | Pending Knif ~0.08bn; tax guidance 19–22% `[F]` |
 | Dividend FY26 / rule from FY27 | 6.00 / held | 6.00 / max(prior + 0.30, 50% EPS) | 6.00 / max(prior + 0.40, 52% EPS) | Board ~6 `[F]`; payout 51% |
 | Buybacks 2027 / 28 / 29, NOK bn | 0 / 1.0 / 1.5 | 2.0 / 2.0 / 2.0 | 2.5 / 2.5 / 2.5 | 2027 2bn intended; guide 1.5bn 2028–30; ambition ≥ 13.5bn `[F]` |
 | Exit P/E (2030 EPS) | 10.5 (from end-2027) | 13.0 | 14.5 | Own avg 12.0; Oslo 10.5 / 11.5 / 12.5 + ROE premium |
@@ -496,10 +439,9 @@ weaker krone, carried by the NOK-path row). The decision figures moved on the pr
 | S3 | Storebrand results releases Q4 2025–Q2 2026 (Newsweb via Nordic Financial) | Quarterly figures, FY25 dividend 5.40, 2026 buyback plan `[F]` | 11 Feb, 29 Apr, 15 Jul 2026 |
 | S4 | Storebrand notices via FinancialFilings `filings_list` (company 3766) | Buyback status 30 Nov (4,576,958 shares, NOK 907m; 10,689,940 own); tax-case judgment 17 Nov; PDMR purchase 23 Oct; weekly buyback notices; bond rate fixings `[F]` | 23 Oct–30 Nov 2026 |
 | S5 | Storebrand financial calendar (Newsweb 5 Oct 2026, via Inderes) | Q4 10 Feb 2027; annual report 16 Mar; AGM 8 Apr; Q1 28 Apr 2027 `[F]` | 5 Oct 2026 |
-| S6 | Yahoo `quote_summary`, `get_chart` STB.OL | Close 201.20 (30 Nov, 15:25 UTC), daily closes 20 Oct–30 Nov, shares 417.03m, BVPS 78.10, consensus (Q4 3.06, 6; CY26 11.39, 8; CY27 13.59, 8), targets mean 209.5 `[F/E]` | 30 Nov 2026 |
+| S6 | Yahoo `quote_summary`, `get_chart` STB.OL; S&P rating via Storebrand IR (web search) | Close 201.20 (30 Nov, 15:25 UTC), daily closes 20 Oct–30 Nov, shares 417.03m, BVPS 78.10, consensus (Q4 3.06, 6; CY26 11.39, 8; CY27 13.59, 8), targets mean 209.5 `[F/E]`; Livsforsikring 'A' stable `[E]` | 30 Nov 2026 |
 | S7 | `docs/equity-market-bbb.md`, `docs/hy-market-bbb.md` (Interface sections) | Scenarios, Oslo/World paths, block F, exit P/E and P/B, mid-cycle returns, Oslo ROE 2030, NOK path; NIBOR path, HY return 7.3%, NIBOR window 4.55%, E / R reference 0.254, watch calls | 28 Nov 2026 |
 | S8 | Model scripts `.claude/skills/iaf-valuation/references/models/stb/` (`stb_model.py`, `stb_run.py`, `results.json`) | Build, XIRR, P_k, structural run, sensitivities, triggers, driver breakdown, bridge, attribution; `OCT19` reproduces the 19 Oct build exactly | 30 Nov 2026 |
-| S9 | S&P via Storebrand IR rating page (web search) | Storebrand Livsforsikring 'A' stable; RT1 notes 'BBB' (May 2026) `[E]` | Nov 2026 |
 
 - **Quality notes:** figures come from Storebrand's own releases and reports (primary). The financial-result
   split between portfolio interest and debt cost is not disclosed `[?]`; the 0.25bn-per-pp sensitivity is own.

@@ -230,8 +230,6 @@ def b3(i):
     return r_['Base']['irr'], r_['Base']['pk'], r_['Bear']['irr'], r_['Bull']['irr']
 steps.append(('24 Oct check run (P 188.40)', b3(a)))
 a['val'] = '2026-11-30'
-a['rest_bb'] = 0.40 * 0  # placeholder replaced below
-a = copy.deepcopy(INPUTS['OCT24']); a['val'] = '2026-11-30'
 steps.append(('date 30 Nov', b3(a)))
 a['scen']['Base']['nibor'] = [4.79, 4.49, 4.31, 3.45]
 steps.append(('HY BBB 28 Nov NIBOR path', b3(a)))
