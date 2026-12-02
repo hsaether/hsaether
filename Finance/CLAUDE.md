@@ -104,13 +104,17 @@ Skills and the chain between them:
   - then `update_check.py lint`, which must show no structural error, with every hint judged.
 
   Say in the answer what was changed in the register.
-- **Git (user, 12 Nov 2026; push added 2 Dec 2026): commits and the push are part of the work.**
+- **Git (user, 12 Nov 2026; push and pull added 2 Dec 2026): commits, pull and push are part of the work.**
   - Who commits: the orchestrating session (the chat running the update chain, or a scheduled
     run). Subagents never use git.
   - Allowed: `git status`, `git diff`, `git log`, `git show`, `git add <paths>`, `git commit`, and
-    `git push origin Finance` (user, 2 Dec 2026: "Always push when done"). Never pull, fetch, merge,
+    `git push origin Finance` (user, 2 Dec 2026: "Always push when done") and `git pull --ff-only
+    origin Finance` (user, 2 Dec 2026: "Pull should be allowed"). Never fetch-and-merge by hand,
     rebase, reset, checkout, switch, stash, restore, rm, mv, branch, tag, amend or force-push; the
-    user handles those. If a push is rejected (the remote has new commits), stop and tell the user. File moves and deletes stay plain file
+    user handles those.
+  - **Pull:** at the start of a task or run, and when a push is rejected, pull fast-forward only.
+    If the pull cannot fast-forward (local and remote commits diverged) or the working tree has
+    uncommitted changes that would be overwritten, stop and tell the user. File moves and deletes stay plain file
     operations.
   - When: after each document's run is checked and recorded, commit the files that run changed
     (the document, `docs/update-register.md`, `docs/log/register-log.md`, and any skill or
