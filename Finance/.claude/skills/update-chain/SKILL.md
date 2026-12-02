@@ -5,7 +5,7 @@ description: Update Chain — the orchestrator that keeps every document in docs
 
 # Update Chain
 
-**Revision:** 2026-11-21.2 — bump on every change (date.counter). This file is the master and the
+**Revision:** 2026-12-02.1 — bump on every change (date.counter). This file is the master and the
 only copy; Claude Code loads it from `.claude/skills/update-chain/` in the Finance folder.
 
 Change note 2026-11-21.1 (user, 21 Nov 2026): the size budget is a target with a 25% margin
@@ -300,8 +300,8 @@ After any hand edit: run `lint` and the check, and read the register back.
   applied at the document's next run, or when the user asks.
 - Upstream before downstream, always. Never update a document while a `main` input of it is in
   list 1.
-- Git: the orchestrating session commits each run (CLAUDE.md); subagents never use git; never
-  push or rewrite history.
+- Git: the orchestrating session commits each run and pushes the Finance branch when the run is
+  done (CLAUDE.md, user 2 Dec 2026); subagents never use git; never rewrite history or force-push.
 
 ## Mode E — weekly run (scheduled, Saturday 09:00)
 

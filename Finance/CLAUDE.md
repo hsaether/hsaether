@@ -104,12 +104,13 @@ Skills and the chain between them:
   - then `update_check.py lint`, which must show no structural error, with every hint judged.
 
   Say in the answer what was changed in the register.
-- **Git (user, 12 Nov 2026): commits are part of the work, nothing else.**
+- **Git (user, 12 Nov 2026; push added 2 Dec 2026): commits and the push are part of the work.**
   - Who commits: the orchestrating session (the chat running the update chain, or a scheduled
     run). Subagents never use git.
-  - Allowed: `git status`, `git diff`, `git log`, `git show`, `git add <paths>`, `git commit`.
-    Never push, pull, fetch, merge, rebase, reset, checkout, switch, stash, restore, rm, mv,
-    branch, tag or amend; the user handles those. File moves and deletes stay plain file
+  - Allowed: `git status`, `git diff`, `git log`, `git show`, `git add <paths>`, `git commit`, and
+    `git push origin Finance` (user, 2 Dec 2026: "Always push when done"). Never pull, fetch, merge,
+    rebase, reset, checkout, switch, stash, restore, rm, mv, branch, tag, amend or force-push; the
+    user handles those. If a push is rejected (the remote has new commits), stop and tell the user. File moves and deletes stay plain file
     operations.
   - When: after each document's run is checked and recorded, commit the files that run changed
     (the document, `docs/update-register.md`, `docs/log/register-log.md`, and any skill or
@@ -118,5 +119,7 @@ Skills and the chain between them:
     commit its current state first.
   - Message: `<id>[, <id>]: <what changed>` in one line, then a blank line and the attribution
     line `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>`.
-  - Do not ask about commits; they are part of delivering a run. Report the commit hash in the
-    answer.
+  - **Push when done:** after the last commit of a task or run, push the Finance branch without
+    asking (`git push origin Finance`), once per task, not after every commit.
+  - Do not ask about commits or the push; they are part of delivering a run. Report the commit
+    hash and the push range in the answer.
