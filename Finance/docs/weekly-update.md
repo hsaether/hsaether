@@ -4,6 +4,17 @@ The running report of the update chain (`update-chain` skill): the weekly run on
 and the daily company news search on weekdays (Mode F). Newest entry first. The bookkeeping is in
 `docs/update-register.md`; the numbers are in the documents themselves.
 
+## Daily news — Wednesday 2 Dec 2026
+
+**Updated:** none (no report). NVIDIA news goes into its 10-Q run (~4 Dec); hy-funds runs with the November fund reports (~4 Dec).
+- NVIDIA (nvda): 12-hour House interview; DOJ subpoenas NVIDIA as a witness; NYT: Megaspeed flagged in 2025, yet > $800m shipped via Malaysia; Senate hearing 3 Dec `[E]`. Marginal at $156.67.
+- Memory (ai, skh, smsn): November DRAM contract +1.8%, NAND −8% (first fall in 23 months); in line with the AI BBB turn call `[F]`.
+- Micron (mu) $731.58, +22% since 27 Nov (Korea's record chip exports, conference comments): fails at close, −13% `[E]`. TSMC $378 now fails narrowly (price only).
+- Transocean closed Valaris on 1 Dec: 68 rigs (rig) `[F]`.
+- Heimdal forum (hy-funds): Jøtul turned round, Foxway the largest 2026 contributor; CCC forced selling hit the market `[E]`.
+**Minor:** Brent ~$95 (Hormuz attacks); Fed hike priced for 9 Dec; SED ex 7 Dec NOK 0.32; Amazon Ergo model; DOF NOK 143.
+**Register:** done: memory print, Transocean–Valaris, Booster 1 Dec, Huang House; added: Huang Senate 3 Dec, FOMC 9 Dec, Anthropic index ~11 Dec.
+
 ## Daily news — Monday 30 Nov 2026 (run from the chat session; the scheduled run started late in parallel)
 
 **Updated:** `hy-issuers` (018bdc3): Norse recovery 10 → 22 (pledged account, spares); HX SSSN Stressed → Vote/standstill (creditor talks = default, standstill to 15 Feb; PD 33 → 53%) · `stb` v2.0: 5.3 → 3.5%, fails · `dnb` v1.2: 7.0 → 6.3%, fails.
