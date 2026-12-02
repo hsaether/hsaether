@@ -4,6 +4,17 @@ The running report of the update chain (`update-chain` skill): the weekly run on
 and the daily company news search on weekdays (Mode F). Newest entry first. The bookkeeping is in
 `docs/update-register.md`; the numbers are in the documents themselves.
 
+## Daily news — Monday 30 Nov 2026 (run from the chat session; the scheduled run started late in parallel)
+
+**Updated:** `hy-issuers` (018bdc3): Norse recovery 10 → 22 (pledged account, spares); HX SSSN Stressed → Vote/standstill (creditor talks = default, standstill to 15 Feb; PD 33 → 53%) · `stb` v2.0: 5.3 → 3.5%, fails · `dnb` v1.2: 7.0 → 6.3%, fails.
+- Norse Atlantic ASA (parent) also bankrupt 30 Nov; Heimdal marks the bond ~30 (HH −0.13, HH+ −0.40 pp) [F/E].
+- OPEC+ (29 Nov): targets kept, 2027 baselines deferred to 6 Jun; Brent ~88; no oil note [E].
+- CAPT Q3 (on hold): all 13 newbuild options exercised, fleet 33 → 47; dividend NOK 3.50 [F].
+- Shearwater Q3: backlog $755m, cash $79m, covenant headroom ~$45m; Stressed kept [F].
+**Minor:** ODL Atlantic option exercised; KOSPI +6% (support fund); TrendForce sees DRAM gains fading 2027.
+**Needs you:** HX's creditor deal (Q1 2027) can hit the SSSN Heimdal holds; the HX-at-YTM case (Unattractive) is now ~even. hy-funds re-runs with the November reports (~4 Dec).
+**Register:** OPEC+ done; HX standstill 15 Feb, Potential Transaction Q1, Spitsbergen 15 Jun; Shearwater covenant 31 Dec; CAPT ex 9 Dec; OKEA EGM 21 Dec; OPEC+ 6 Jun.
+
 ## Weekly run — Saturday 28 Nov 2026 (market baselines only; run from the chat session)
 
 **Scope (user, 27 Nov):** the seven market baselines in order — oil (with the TTF gas path), shipping, rig, supply, hy, equity, ai — and no company or fund analyses. The scheduled task did not start at 09:05; the user asked for the run in the chat session (~11:30). update-chain 2026-11-21.2.
