@@ -452,7 +452,7 @@ it to `open`.
 | 2026-12-09 | approx | Bundestag decision on Arminius (Boxer order, ~EUR 12.4bn for Rheinmetall; secondary source) | rhm, defense | open |
 | 2026-12-15 | approx | Storting adopts Norway's 2027 defence budget | defense, kog | open |
 | 2026-12-31 | approx | SAFE round 2 allocations (EUR 21.3bn opened 29 Oct; within the existing envelope) and the French 2027 budget final vote | defense | open |
-| 2026-12-16 | yes | Micron Q1 FY27 report | mu, ai, skh, smsn, kospi | open |
+| 2026-12-17 | yes | Micron Q1 FY27 report (after the US close 17 Dec; Yahoo, confirmed 2 Dec) | mu, ai, skh, smsn, kospi | open |
 | 2026-12-31 | yes | Hofseth: first test of the 27.5% value-adjusted equity ratio covenant (EUR 300m bond); breach likely without the NOK 600m equity raise `[E]` | hy-issuers, hy-funds | open |
 | 2026-12-31 | approx | Deepsea Nordkapp 2028 rate set by two independent brokers (Aker BP; by end-2026): NCS HE market print for 2028 | odl, rig | open |
 | 2026-11-12 | yes | ODL Q3 dividend USD 0.27 goes ex (paid 25 Nov) | odl | done |
