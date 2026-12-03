@@ -64,7 +64,7 @@ Kept by the `update-chain` skill; checked by
 | dnb | docs/dnb-analysis.md | iaf-valuation | company | 2026-11-30 | 2026-11-30 | none | 2026-12-18 | 2026-11-27.1 | Update 1 after Q3, amended 22 Oct; 10 Nov note: CMD targets (ROE > 15% and C/I < 38% towards end-2028; payout and CET1 unchanged), ~0.5 pp above Base ROE 2028, verdict unchanged |
 | googl | docs/googl-analysis.md | iaf-valuation | company | 2026-11-20 | 2026-11-20 | none | 2026-12-18 | 2026-11-18.1 | v2.3 20 Nov (re-mark at the 20 Nov close $265.29; SPCX $127.79, ANT $88.91; `googl_n20.py`): Base 10.9% → 11.8%, P_k $263.7, −0.6%: fails → marginal; Bear −8.0%, Bull 24.2%; E / R 0.161. Next: Q4 report (~2 Feb) |
 | shb | docs/handelsbanken-analysis.md | iaf-valuation | company | 2026-10-24 | 2026-10-24 | all | 2026-11-23 | 2026-10-18.2 | HOLD (user, 12 Nov): no update until 3 Feb 2027 (year-end report). Version 2 |
-| msft | docs/msft-analysis.md | iaf-valuation | company | 2026-11-20 | 2026-11-20 | none | 2026-12-18 | 2026-11-18.1 | v3.3 20 Nov (re-mark at the 20 Nov close $484.52; Anthropic $88.91; `msft_n20.py`): Base 11.9% → 12.9%, P_k $497.0, +2.6%: marginal → clears (narrowly); Bear −4.8%, Bull 23.7%; E / R 0.231. Next: Q2 FY27 (~27 Jan) |
+| msft | docs/msft-analysis.md | iaf-valuation | company | 2026-12-03 | 2026-12-03 | none | 2026-12-18 | 2026-11-27.1 | v3.4 3 Dec (user files: Microsoft FY26 Q4 and FY27 Q1 call transcripts, Q2 outlook slides, 10-Q; re-mark at the 2 Dec close $476.54): Base 13.8%, P_k $499.9, +4.9%, clears (≤ $490.1; fails ≥ $510.2); pre-IPO Anthropic holding ~97m shares `[A]` (+ 12.05m placement: $1.64 a share at $111.78); Q2 FY27 Anthropic IPO gain (~$5.5bn pre-tax) kept out of core EPS; third-party GPU capacity delayed to H2 FY27 |
 | mu | docs/mu-analysis.md | iaf-valuation | company | 2026-11-20 | 2026-11-20 | none | 2026-12-18 | 2026-11-18.1 | v4.1 20 Nov (price re-mark at $594.51 after the chip sell-off; no model input moved): Base 7.2% → 15.2%, P_k $635.0, +6.8%: fails → clears; Bear 2.2%, Bull 38.4%; price implies k at 0.92× the Base (1.14× on 18 Nov). Next: FQ1-27 (16 / 23 Dec) |
 | nvda | docs/nvda-analysis.md | iaf-valuation | company | 2026-11-23 | 2026-11-20 | dnbtek, equity, global-index | 2026-12-18 | 2026-11-18.1 | v2.1 23 Nov (news: Huang reinstated by the board 22–23 Nov; re-mark at $167.01 intraday, +33% on 20 Nov): Base 20.7% → 9.4%, P_k $156.1 unchanged, margin −6.6%, **clears → fails (flipped, price only)**; funding-regime case ($100bn a year: 7.7%); cascade −19.1%; no input moved |
 | anthropic | docs/anthropic-analysis.md | iaf-valuation | company | 2026-11-20 | 2026-11-20 | amzn, googl, msft | 2026-12-15 | 2026-11-18.1 | v1.0 13 Nov (IPO, Bafin EU prospectus 11 Nov): range $70–78; Base IRR 5.5 / 3.8 / 2.2%, P_k $58.4, margin −21.1% at $74, fails (clears ≈ $57.5); Bear −38%, Bull +31%; fully diluted 18.14bn shares; 58% of E1; re-mark at the final price |
@@ -176,8 +176,8 @@ Kept by the `update-chain` skill; checked by
 | googl | hy | 2026-11-18 | main | NIBOR (E / R) |
 | shb | equity | 2026-10-18 | main | Scenarios, Oslo financials block, NOK path |
 | shb | hy | 2026-10-24 | main | Sweden GDP, Riksbank, NIBOR |
-| msft | ai | 2026-11-20 | main | E2, T1, T3 rows, K1 capex |
-| msft | equity | 2026-11-20 | main | Macro scenarios, NOK path |
+| msft | ai | 2026-11-28 | main | E2, T1, T3 rows, K1 capex |
+| msft | equity | 2026-11-28 | main | Macro scenarios, NOK path |
 | mu | ai | 2026-11-20 | main | H2 memory layer |
 | mu | equity | 2026-11-20 | main | Scenarios, exit cross-check |
 | mu | hy | 2026-11-18 | main | NIBOR (E / R) |
@@ -237,7 +237,7 @@ Kept by the `update-chain` skill; checked by
 | global-index | hy-funds | 2026-11-09 | main | HY market reference E / R 0.196 |
 | hy | hy-issuers | 2026-11-26 | loop | Held-company news screen behind the default log |
 | hy | equity | 2026-11-28 | loop | Cross-asset Bear check only (HY Bear Year-1 excess vs Oslo and World Bear; hy-market-bbb 2026-11-29.3 P9); moves no HY value |
-| msft | hy | 2026-11-18 | main | NIBOR (E / R) |
+| msft | hy | 2026-11-28 | main | NIBOR (E / R) |
 
 ## Not links
 
@@ -499,7 +499,7 @@ it to `open`.
 | 2027-01-14 | yes | TSMC Q4 report | tsm, ai | open |
 | 2027-01-19 | yes | Texas governor sworn in (data-center pause pledge; Abbott's own pause on new loads ≥ 75 MW since 3 Aug) | ai, kospi | open |
 | 2027-01-28 | approx | SK hynix Q4 report and the rest of the FY2026 return (~KRW 35tn: year-end dividend and Q4 buyback) (late Jan) | skh, ai, kospi | open |
-| 2027-01-27 | approx | Microsoft Q2 FY27 report (late Jan; Yahoo estimate) | msft, ai | open |
+| 2027-01-27 | approx | Microsoft Q2 FY27 report (late Jan; Yahoo estimate): Anthropic IPO mark in other income (~$5.5bn pre-tax at $111.78; in non-GAAP EPS, a one-off); third-party GPU capacity delayed to H2 FY27; operating-lease additions outside capex | msft, ai | open |
 | 2027-01-28 | approx | Meta Q4 report and first 2027 capex figure (late Jan; none given on 21 Oct): K1 2027 against 1,120 and the E-rest row | ai | open |
 | 2027-01-27 | approx | Samsung Q4 report and board decision on the rest of the 2026 return (KRW 55–75tn) and any 2027+ policy (late Jan; Yahoo estimate 27 Jan) | smsn, ai, kospi | open |
 | 2027-01-29 | yes | Scatec Q4 report (first quarter without the Philippine reserve market against the 200–300 guide, any NGCP contract, 2027 guidance, net debt at 31 Dec) (Scatec financial calendar, confirmed 24 Nov) | scatec | open |
@@ -563,7 +563,9 @@ it to `open`.
 | 2026-12-14 | approx | Anthropic research quiet period ends (~25 days after first trade, convention): first broker ratings and consensus | anthropic, ai | watch |
 | 2027-11-18 | yes | Anthropic one-year lock-up ends for co-founders and holders above 0.5% (or after the Q3-27 results if earlier) | anthropic | watch |
 | 2026-12-07 | yes | Alphabet $0.22 dividend goes ex (paid 14 Dec): re-mark point; re-mark earlier if GOOGL closes at or below $269.9 (marginal band, googl v2.2) | googl | watch |
-| 2026-12-08 | yes | Microsoft AGM (DEFA14A of 9 Nov; governance only) | msft | watch |
+| 2026-12-08 | yes | Microsoft AGM (DEFA14A of 9 Nov; governance only), virtual, 8:30 PT | msft | watch |
+| 2026-12-09 | yes | Microsoft at the Barclays Global Technology Conference (Kirk Koenigsbauer, President and COO Microsoft 365; 14:00 PT): M365 Copilot seats and pricing, the T software watch | msft | watch |
+| 2026-12-09 | yes | Microsoft at the Wells Fargo TMT Summit (Hayete Gallot, EVP Security; 15:45 PT) | msft | watch |
 | 2026-12-15 | approx | Microsoft next quarterly dividend declaration (mid-December) | msft | watch |
 | 2027-01-10 | yes | USTR Section 301 port-fee suspension ends (23:59 ET 9 Jan) and China's special-port-fee suspension ends (10 Jan): Shipping BBB Bull signpost "fees return and split the fleet" | shipping | open |
 | 2027-02-24 | approx | NVIDIA Q4 FY27 report (date not announced; Q4 guide $130bn ±3%, GM 71–72%) | nvda, ai, skh, smsn, kospi, tsm, dnbtek, global-index | open |

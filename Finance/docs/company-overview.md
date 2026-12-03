@@ -20,7 +20,7 @@
 | Scatec (SCATC) | — | v2.1, 21 Nov | NOK 82.40 | NOK 91.10 (2 Dec) | 19.5% | NOK 100.8 | +10.6% | clears | −16.2% / 37.5% | Q4 report 29 Jan |
 | TSMC (TSM ADS) | — | v1.3, 20 Nov | $318.71 | $370.61 (2 Dec) | 17.5% | $369.2 | −0.4% | marginal (price only; was fails) | −5.7% / 30.4% | Nov revenue ~10 Dec; Q4 ~14 Jan |
 | Micron (MU) | — | v4.1, 20 Nov | $594.51 | $719.51 (2 Dec) | 15.2% | $635.0 | −11.7% | fails | 2.2% / 38.4% | Buyback from 9 Dec; FQ1 report 17 Dec |
-| Microsoft (MSFT) | — | v3.3, 20 Nov | $484.52 | $476.54 (2 Dec) | 12.9% | $497.0 | +4.3% | clears | −4.8% / 23.7% | Q2 FY27 ~27 Jan |
+| Microsoft (MSFT) | — | v3.4, 3 Dec (2 Dec close) | $476.54 | $476.54 (2 Dec) | 13.8% | $499.9 | +4.9% | clears | −4.3% / 24.7% | Q2 FY27 ~27 Jan (Anthropic IPO gain in other income) |
 | Alphabet (GOOGL) | — | v2.3, 20 Nov | $265.29 | $291.63 (2 Dec) | 11.8% | $263.7 | −9.6% | fails | −8.0% / 24.2% | $0.22 ex 7 Dec; Q4 ~2 Feb |
 | Odfjell Drilling (ODL) | — | v2.1, 13 Nov | NOK 102.80 | NOK 105.20 (2 Dec) | ~9% | NOK 95.5 | −9.2% | fails | ~−12% / ~23% | Deepsea Nordkapp 2028 rate (end-2026) |
 | Hafnia (HAFNI) | — | v8, 18 Nov | NOK 90.00 | NOK 88.50 (2 Dec) | 7.4% | NOK 81.6 | −7.8% | fails | −11.0% / 31.0% | Dividend form by 9 Dec |
