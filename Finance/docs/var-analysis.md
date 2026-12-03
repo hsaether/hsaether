@@ -11,7 +11,7 @@
 **Verdict**
 - **Fails.** Base IRR_T **−27.0%** against k = 12%; P = NOK 44.01 against P_k = **NOK 17.6**: margin of safety **−60.1%**. The Bull also fails: 10.7%, P_k NOK 42.8 (−2.7%); the price sits above the Bull hurdle (105% of the Bull priced).
 - **What the price needs:** a mid-cycle of about **$96 Brent with TTF €35.7/MWh** (oil baseline: $70 and €26), TTF €59.6 alone, or an exit at **24.6x** normalised equity FCF. That is above our Bull mid-cycle ($82 / €32) and above Vår's own impairment deck ($79 real, €31 real).
-- **If the ConocoPhillips Norway deal fails:** Base −20.3%, P_k NOK 19.3 (−56.2%). The acquisition costs 6.7 pp; the standalone company still fails.
+- **If the ConocoPhillips Norway deal fails:** Base −20.3%, P_k NOK 19.3 (−56.2%). The acquisition costs **NOK 1.7 a share of hurdle value (3.9% of the price)**: $3.9bn for ~$2.2–2.6bn at our mid-cycle marks (COP Norway $4.1/boe post-tax, plus synergies). The 6.7 pp of IRR overstates it only because the IRR is deeply negative and V_T small. The standalone company still fails.
 - **Bear breaks the thesis:** IRR −57.2%; the equity is worth nothing at exit on our marks (−NOK 13.2 a share before the zero floor); dividends of NOK 10.4 return 24% of the price. Solvency holds: NIBD/EBITDAX peaks at 1.42x (RCF covenant 3.5x), the dividend is halved in 2029, $2.75bn RCF undrawn.
 
 **Base in brief**
