@@ -4,6 +4,15 @@ The running report of the update chain (`update-chain` skill): the weekly run on
 and the daily company news search on weekdays (Mode F). Newest entry first. The bookkeeping is in
 `docs/update-register.md`; the numbers are in the documents themselves.
 
+## Daily news — Thursday 3 Dec 2026
+
+**Updated:** none (no report). NVIDIA's news goes into its 10-Q run (10-Q due 4 Dec, not on EDGAR at 08:00).
+- NVIDIA (nvda): $3.1bn Zankore chip loan with an NVIDIA compute backstop stalls in syndication; S&P CreditWatch negative on the AA rating (since 25 Nov) `[E]`.
+- NVIDIA (nvda): Huang's direct holdings 345,748 shares lower on the 2 Dec Form 3, unexplained `[F]`; Lutnick public Senate hearing 17 Dec `[E]`.
+- NVIDIA (nvda) $151.72 is now below P_k $156.1: clears at close (+2.9%), price only. TSMC $370.61 back to marginal `[F]`.
+**Minor:** Scatec +6.9% (no release found); SK hynix +3.6%, Samsung +2.8%; Alphabet −2.8%; Brent ~$92; Heimdal forum: no new post.
+**Register:** NVIDIA 10-Q run brief extended; added Lutnick hearing 17 Dec, S&P CreditWatch resolution ~23 Feb.
+
 ## Daily news — Wednesday 2 Dec 2026
 
 **Updated:** none (no report). NVIDIA news goes into its 10-Q run (~4 Dec); hy-funds runs with the November fund reports (~4 Dec).
