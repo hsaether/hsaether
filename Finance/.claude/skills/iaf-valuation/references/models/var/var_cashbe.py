@@ -1,4 +1,5 @@
-"""Vår Energi (VAR) - cash breakeven, docs/var-analysis.md v1.1 (added 3 Dec 2026; no valuation figure changes).
+"""Vår Energi (VAR) - cash breakeven, docs/var-analysis.md v1.2 (3 Dec 2026). From v1.2 the engine charges interest
+on each period's average NIBD, so the former side case "interest on actual NIBD" is the main table.
 Run from this folder:  py var_cashbe.py
 Net cash = CFFO (after cash tax, interest, hybrid coupon) - capex - exploration - abex - leases - policy dividend.
 Policy dividend = 27.5% of the same period's CFFO (declared basis). Scenario table: as the model applies it (halved
@@ -15,18 +16,12 @@ PAY = .275
 SPEND = ("capex", "expl", "abex", "lease")
 
 
-def ycash(res, y, applied=False, debt_int=False):
+def ycash(res, y, applied=False):
     rows = [res["rows"][i] for i in YEARS[y]]
     cffo = sum(r["cffo"] for r in rows)
     spend = sum(r[k] for r in rows for k in SPEND)
     div = sum(r["decl"] for r in rows) if applied else PAY * cffo
-    xi = 0.0
-    if debt_int:                         # interest on the period's average NIBD instead of the opening $3.1bn
-        Nprev = res["rows"][YEARS[y][0] - 1]["N"]
-        for r in rows:
-            xi += .055 * ((Nprev + r["N"]) / 2 - 3110.0) * r["yrs"] * .78
-            Nprev = r["N"]
-    net = cffo - xi - spend - (PAY * (cffo - xi) if not applied else div)
+    net = cffo - spend - div
     prod = sum(r["prod"] for r in rows); rev = sum(r["rev"] for r in rows)
     return dict(cffo=cffo, spend=spend, intr=sum(r["interest"] + r["hybrid"] for r in rows), div=div, net=net,
                 prod=prod, real=rev / prod, brent=sum(r["brent"] * r["prod"] for r in rows) / prod,
@@ -83,12 +78,6 @@ f = solve(lambda x: ycash(scaled(x, x, 2027), 2027)["net"] - .725 * 1400)
 c = ycash(scaled(f, f, 2027), 2027)
 print(f" 2027 incl. the COP $1.4bn 2026 tax as tax in CFFO (pro rata): Brent {c['brent']:.1f} TTF {c['ttf']:.1f} "
       f"realised ${c['real']:.1f}; Base 2027 net with it ${ps(ycash(resB, 2027)['net'] - .725 * 1400):+.3f}/sh")
-for y in YEARS:
-    f = solve(lambda x: ycash(scaled(x, x, y), y, debt_int=True)["net"])
-    c = ycash(scaled(f, f, y), y, debt_int=True)
-    print(f" interest on actual NIBD (pro rata) {y}: Brent {c['brent']:.1f} TTF {c['ttf']:.1f} realised ${c['real']:.1f}; "
-          f"Base net with it ${ps(ycash(resB, y, debt_int=True)['net']):+.3f}/sh")
-
 print("\n== 2d. Steady state: 2029 volumes and cost base, exit NIBD (Base), mid-cycle form (no tail) ==")
 N_EXIT = resB["N_exit"]
 S = sum(p[k][6] for p in BLOCKS.values() for k in SPEND)
@@ -107,7 +96,7 @@ def steady(bm, tm):
 
 
 s0 = steady(70, 26)
-print(f" Base mid-cycle 70/26: FCF_norm ${s0['fcfn']:.0f}m = NOK {nk(s0['fcfn']):.2f}/sh (doc 1.84); CFFO_n {s0['cffo']:.0f}; "
+print(f" Base mid-cycle 70/26: FCF_norm ${s0['fcfn']:.0f}m = NOK {nk(s0['fcfn']):.2f}/sh (doc 1.79); CFFO_n {s0['cffo']:.0f}; "
       f"policy div {s0['div']:.0f} (NOK {nk(s0['div']):.2f}); net {s0['net']:.0f} (${ps(s0['net']):+.3f}, NOK {nk(s0['net']):+.2f}); realised ${s0['real']:.1f}")
 for lab, key in (("dividend covered (FCF_norm = policy dividend)", "net"), ("FCF_norm = 0 (no dividend)", "fcfn")):
     f = solve(lambda x: steady(70 * x, 26 * x)[key])

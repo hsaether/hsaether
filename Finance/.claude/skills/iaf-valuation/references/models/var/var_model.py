@@ -1,7 +1,14 @@
 """Vår Energi (VAR) IAF model - engine and inputs.
-Document: docs/var-analysis.md, version 1.1, 29 Nov 2026 (skill iaf-valuation 2026-11-27.1).
+Document: docs/var-analysis.md, version 1.2, 3 Dec 2026 (skill iaf-valuation 2026-11-27.1).
 Track B: E&P with explicit capex, Norwegian 78% tax modelled on a cash-flow basis.
-Standard library only. Run var_run.py for the document's figures; var_attrib.py for v1.0 -> v1.1.
+Standard library only. Run var_run.py for the document's figures; var_attrib.py for v1.0 -> v1.1 -> v1.2.
+
+v1.2 change (user, 3 Dec 2026: "Yes, fix the interest"): net interest is charged each period on the
+time-weighted average NIBD of that period (INT_ACTUAL = True), not on the opening $3,110m. Within a period,
+Maintenance FCF accrues evenly; dividends and deal payments enter at their dates (Q3 dividend 25 Nov,
+placement 27 Nov, asset sales 15 Dec, BlueNord 31 Dec, COP cash 31 Mar 2027, COP 2026 tax 1 Apr / 1 Jun 2027).
+The circularity (interest -> tax, CFFO, dividend -> NIBD -> interest) is solved by fixed-point iteration.
+Rate 5.5% (Bear +1 pp from 2028), the 2% carry on $7.9bn gross bonds and the 22% shield are unchanged.
 
 v1.1 changes against v1.0 (25 Nov): price 44.65 -> 44.01 (27 Nov close), FX 27 Nov fixings, valuation
 date 29 Nov; Brent Year-1 quarters and Bear/Bull quarter shapes from oil-market-bbb 28 Nov; TTF paths
@@ -39,6 +46,7 @@ PP_NET = SH_PP * 42 / USDNOK * .985  # placement NOK 10,458m, settled 27 Nov, ~1
 BN_CASH = (1964 + 340) / USDNOK  # [F] BlueNord cash NOK 1,964m + NOK 340m in lieu of the Q3 dividend
 COP_FLOOR = 110.0               # [F] COP Norway gas hedges: ~80% of added gas, 2027-Q1 2028, floor ~$110/boe
 FLOOR_ALL = True                # v1.1: the floor applies in every scenario and run (v1.0: Bear only)
+INT_ACTUAL = True               # v1.2: interest on each period's average NIBD (v1.0-v1.1: opening $3,110m)
 
 # periods: (label, years, end date, days)
 PER = [("Q4-26", .25, D(2026, 12, 31), 92), ("Q1-27", .25, D(2027, 3, 31), 90),
@@ -97,7 +105,21 @@ def realised(blk, i, sc, brent=None, ttf=None):
     return oil, gas, ngl
 
 
-def run(sc, mid_from_2027=False, payout=.275, synergy=350.0, exit_r=ASSET_R, brent_mid=None,
+def run(sc, **kw):
+    """Scenario run. With INT_ACTUAL, iterate interest on each period's average NIBD to a fixed point."""
+    if not INT_ACTUAL:
+        return _run_once(sc, None, **kw)
+    avg = None
+    for _ in range(100):
+        res = _run_once(sc, avg, **kw)
+        new = [r["N_avg"] for r in res["rows"]]
+        if avg is not None and max(abs(a - b) for a, b in zip(avg, new)) < 1e-7:
+            break
+        avg = new
+    return res
+
+
+def _run_once(sc, avgN, mid_from_2027=False, payout=.275, synergy=350.0, exit_r=ASSET_R, brent_mid=None,
         ttf_mid=None, q4div=450.0, r_mult=1.0, cop_capex_mult=1.0, bn_close=True,
         use_tail=True, cop_floor=True, gas_scale=None, exit_method="cont", cop_close=True,
         floor_all=None, q3div=None):
@@ -153,9 +175,11 @@ def run(sc, mid_from_2027=False, payout=.275, synergy=350.0, exit_r=ASSET_R, bre
                 tax_nor_acc += p["tax"] * base - p["shield"][i]
             else:
                 tax_dk += p["tax"] * base
-        # interest (net, cash) on average net debt; carry on gross bonds
+        # interest (net, cash): 5.5% on the period's average NIBD (v1.2; opening $3,110m when avgN is None)
+        # + 2% carry on $7.9bn gross bonds; Bear +1 pp from 2028 (IG refinancing of the 2028-29 maturities)
         rN = .055 + (.01 if (sc == "Bear" and year >= 2028) else 0)
-        interest = (rN * max(N, 0) + .02 * 7900) * yrs * r_mult
+        n_int = N if avgN is None else avgN[i]
+        interest = (rN * max(n_int, 0) + .02 * 7900) * yrs * r_mult
         hybrid = 105.0 * yrs
         tax_nor_acc -= .22 * interest
         acc[year] += tax_nor_acc
@@ -195,16 +219,22 @@ def run(sc, mid_from_2027=False, payout=.275, synergy=350.0, exit_r=ASSET_R, bre
         cffo = r["ebitdax"] - r["interest"] - r["hybrid"] - tax_paid
         mfcf = cffo - r["capex"] - r["abex"] - r["expl"] - r["lease"]
         extra = 0.0
+        ev = []                                            # (date, amount) for the period's average NIBD
+        n_div0 = len(out_div)
         if lab == "Q4-26":
             extra += q3div                                 # Q3-26 dividend paid 25 Nov to VAR holders [F]
             extra -= 300.0                                 # Goliat/Fenja sale proceeds [A] ("up to $350m")
             extra -= PP_NET                                # placement, net of ~1.5% fees [A]
+            ev += [(D(2026, 11, 25), q3div), (D(2026, 12, 15), -300.0), (D(2026, 11, 27), -PP_NET)]
             if bn_close:
                 extra += 1000.0 + BN_CASH                  # BlueNord NIBD assumed [A] + cash consideration [F]
+                ev.append((D(2026, 12, 31), 1000.0 + BN_CASH))
         if lab == "Q1-27" and cop_close:
             extra += 2500.0                                # COP cash at completion [F]
+            ev.append((D(2027, 3, 31), 2500.0))
         if lab == "Q2-27" and cop_close:
             extra += 1400.0                                # COP 2026 tax liability paid H1-27 [F]
+            ev += [(D(2027, 4, 1), 700.0), (D(2027, 6, 1), 700.0)]   # instalments 1 Apr, 1 Jun [A]
         # dividends paid in period
         paid_div = 0.0
         if lab == "Q1-27":
@@ -235,6 +265,12 @@ def run(sc, mid_from_2027=False, payout=.275, synergy=350.0, exit_r=ASSET_R, bre
             dec = q4div
         r["decl"] = dec
         r["cffo"] = cffo; r["mfcf"] = mfcf; r["div_paid"] = paid_div; r["extra"] = extra
+        days = PER[i][3]
+        wsum = -.5 * mfcf                                  # Maintenance FCF accrues evenly over the period
+        for d_, a_ in ev + out_div[n_div0:]:
+            wsum += a_ * (r["end"] - d_).days / days
+        r["N_avg"] = N + wsum
+        r["N_open"] = N
         N = N - mfcf + paid_div + extra
         r["N"] = N
         r["lev"] = N / (r["ebitdax"] / r["yrs"]) if r["ebitdax"] > 0 else 99

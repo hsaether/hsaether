@@ -241,12 +241,15 @@ for name, cost in (("COP", 3900.0), ("BN", 1000 + 235 + 248.4 * P_NOK / USDNOK))
     v += res["nav_blocks"][name] / 1.08 ** ((EXIT - PER[0][2]).days / 365)
     print(f" {name}: value {v:,.0f} vs cost {cost:,.0f} -> {v/cost:.2f}x")
 
+print("\n== Interest on each period's average NIBD (v1.2), $m (average NIBD) ==")
+for sc in ("Bear", "Base", "Bull"):
+    print(f" {sc}: " + ", ".join(f"{x['lab']} {x['interest']:.0f} ({x['N_avg']:,.0f})" for x in R[sc]["res"]["rows"]))
 b = R["Base"]["res"]["rows"][0]
-el = (VAL - vm.D(2026, 9, 30)).days
+el =(VAL - vm.D(2026, 9, 30)).days
 print(f"\nNIBD: 30 Sep 3,110; ~{VAL.isoformat()} {3110 + (el/92)*(-b['mfcf']) + Q3DIV - PP_NET:,.0f} "
       f"(Q4 M-FCF pro rata {el}/92 + Q3 dividend {Q3DIV:,.0f} - placement {PP_NET:,.0f}); "
       f"31 Dec {b['N']:,.0f} (incl. BlueNord, asset sales); Q4 EBITDAX {b['ebitdax']:,.0f}, revenue {b['rev']:,.0f}")
-json.dump({"version": "v1.1 2026-11-29",
+json.dump({"version": "v1.2 2026-12-03",
            **{sc: dict(irr=R[sc]["irr"], pk=R[sc]["pk"], VT=R[sc]["VT"], sumD=R[sc]["sumD"],
                        irr_nok=R[sc]["irr_nok"], nav0=R[sc]["nav0"]) for sc in R},
            "deal_fails": {sc: dict(irr=DF[sc]["irr"], pk=DF[sc]["pk"], VT=DF[sc]["VT"]) for sc in DF}},

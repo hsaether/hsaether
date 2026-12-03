@@ -1,13 +1,14 @@
-"""Vår Energi (VAR) - attribution v1.0 (25 Nov 2026) -> v1.1 (29 Nov 2026), docs/var-analysis.md change log.
-Run from this folder:  py var_attrib.py
-Step 0 rebuilds v1.0 with the v1.1 engine (switches set to v1.0 values) and must give Base -22.1%, P_k 19.84.
+"""Vår Energi (VAR) - attribution v1.0 (25 Nov 2026) -> v1.1 (29 Nov 2026) -> v1.2 (3 Dec 2026), docs/var-analysis.md
+change log. Run from this folder:  py var_attrib.py
+Step 0 rebuilds v1.0 with the v1.2 engine (switches set to v1.0 values) and must give Base -22.1%, P_k 19.84;
+step 6 must give v1.1 (Base -27.0%, P_k 17.56); step 7 (interest on each period's average NIBD) gives v1.2.
 """
 import datetime as dt
 import var_model as vm
 
 V10 = dict(
     VAL=dt.date(2026, 11, 25), P_NOK=44.65, USDNOK=9.792, EURUSD=10.735 / 9.792, Q3DIV=364.0,
-    PP_NET=249.0 * 42 / 9.792 * .985, BN_CASH=235.0, FLOOR_ALL=False,
+    PP_NET=249.0 * 42 / 9.792 * .985, BN_CASH=235.0, FLOOR_ALL=False, INT_ACTUAL=False,
     BRENT={"Base": [97.1, 85, 82, 77, 76, 73, 72], "Bear": [97.1, 65, 65, 65, 65, 60, 60],
            "Bull": [97.1, 118, 118, 118, 118, 102, 90]},
     TTF={"Base": [93, 90.0, 68.9, 63.4, 59.9, 39.6, 28.7], "Bear": [93, 75, 45, 40, 38, 28, 24],
@@ -44,7 +45,8 @@ steps = [
     ("3 Brent: oil BBB 28 Nov (stub 98.0, Base Q2/Q3 81/78, Bear/Bull Year-1 quarters)", dict(BRENT=V11["BRENT"])),
     ("4 TTF window paths: oil BBB 28 Nov (stub 85.7, Base 82/62/57/55, 37, 28; Bear, Bull)", dict(TTF=V11["TTF"])),
     ("5 TTF mid-cycle 28/22/36 -> 26/20/32 (oil BBB)", dict(TTF_MID=V11["TTF_MID"])),
-    ("6 COP gas floor in every scenario (in the money in Base)", dict(FLOOR_ALL=True)),
+    ("6 COP gas floor in every scenario (in the money in Base)  [= v1.1]", dict(FLOOR_ALL=True)),
+    ("7 v1.2: interest on each period's average NIBD (not the opening $3.1bn)", dict(INT_ACTUAL=True)),
 ]
 setstate(V10)
 prev = None
