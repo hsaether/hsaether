@@ -1,6 +1,6 @@
 # Vår Energi ASA (VAR) — IAF analysis, stub Q4 2026 + 2027–2029
 
-**v1.1, 29 Nov 2026 (re-run on the oil baseline's new TTF gas path)** · P = **NOK 44.01** (Oslo close Fri 27 Nov 2026) · skills: **iaf-valuation 2026-11-27.1** · inputs: oil 28 Nov (oil-market-bbb 2026-11-26.1), equity 28 Nov (equity-market-bbb 2026-11-28.1), HY 28 Nov (hy-market-bbb 2026-11-18.2) · **Verdict: fails** (Base margin of safety −60.1%)
+**v1.1, 29 Nov 2026 (re-run on the oil baseline's new TTF gas path; cash breakeven added 3 Dec)** · P = **NOK 44.01** (Oslo close Fri 27 Nov 2026) · skills: **iaf-valuation 2026-11-27.1** · inputs: oil 28 Nov (oil-market-bbb 2026-11-26.1), equity 28 Nov (equity-market-bbb 2026-11-28.1), HY 28 Nov (hy-market-bbb 2026-11-18.2) · **Verdict: fails** (Base margin of safety −60.1%)
 
 ## Summary
 **In plain terms**
@@ -12,6 +12,7 @@
 - **Fails.** Base IRR_T **−27.0%** against k = 12%; P = NOK 44.01 against P_k = **NOK 17.6**: margin of safety **−60.1%**. The Bull also fails: 10.7%, P_k NOK 42.8 (−2.7%); the price sits above the Bull hurdle (105% of the Bull priced).
 - **What the price needs:** a mid-cycle of about **$96 Brent with TTF €35.7/MWh** (oil baseline: $70 and €26), TTF €59.6 alone, or an exit at **24.6x** normalised equity FCF. That is above our Bull mid-cycle ($82 / €32) and above Vår's own impairment deck ($79 real, €31 real).
 - **If the ConocoPhillips Norway deal fails:** Base −20.3%, P_k NOK 19.3 (−56.2%). The acquisition costs **NOK 1.7 a share of hurdle value (3.9% of the price)**: $3.9bn for ~$2.2–2.6bn at our mid-cycle marks (COP Norway $4.1/boe post-tax, plus synergies). The 6.7 pp of IRR overstates it only because the IRR is deeply negative and V_T small. The standalone company still fails.
+- **Dividend cover:** at about **$84/boe realised (Brent ~$97 with gas ~€36)** the policy dividend is covered after capex and interest at the normalised cost base; at Base mid-cycle ($60.5/boe) it is short by NOK 2.3 a share a year, and Base 2028–29 net cash after the dividend is already negative (cash breakeven ~$47/boe with no dividend).
 - **Bear breaks the thesis:** IRR −57.2%; the equity is worth nothing at exit on our marks (−NOK 13.2 a share before the zero floor); dividends of NOK 10.4 return 24% of the price. Solvency holds: NIBD/EBITDAX peaks at 1.42x (RCF covenant 3.5x), the dividend is halved in 2029, $2.75bn RCF undrawn.
 
 **Base in brief**
@@ -53,6 +54,22 @@
 | Bull Maintenance FCF / V_t | 2.58 / 18.98 | 22.21 / 40.14 | 3.68 / 38.55 | 1.22 / **37.25** |
 
 The stub is identical in all scenarios. The price is ex the Q3 dividend (NOK 1.368, ex 17 Nov, paid 25 Nov): no D_t; the payment ($346m) and the placement proceeds (settled 27 Nov) sit in Q4 net debt. The COP deal moves 2027 net debt by $3.9bn (Q1 and Q2); 2027 free cash flow also carries the 2026 tax remainder ($3.5bn paid in H1-27). Tags: `[F]` fact from a filing or market print · `[B]` derived from a disclosed figure · `[E]` external or secondary · `[A]` own assumption · `[?]` not found.
+
+**Cash breakeven** ($ per share, NOK in brackets; net cash = CFFO after cash tax, interest and hybrid coupon − capex, exploration, abex, leases − the policy dividend of 27.5% of CFFO; deal payments excluded. Per-year breakevens move that year's prices with the other years on Base; Brent $/bbl / TTF €/MWh (realised $/boe); `var_cashbe.py`)
+
+| | 2027 | 2028 | 2029 | Steady state (2029 cost base, exit NIBD) |
+|---|---|---|---|---|
+| Base net cash after the dividend | +0.12 (+1.15) | −0.30 (−2.92) | −0.26 (−2.53) | −0.24 (−2.34) |
+| Bear / Bull (Bear 2029 dividend halved) | −0.37 (−3.61) / +1.27 (+12.37) | −0.42 (−4.06) / −0.12 (−1.19) | −0.14 (−1.38) / −0.29 (−2.79) | — |
+| Base prices | 80 / 63 ($89.5) | 73 / 37 ($70.4) | 72 / 28 ($63.0) | 70 / 26 ($60.5) |
+| Breakeven: Brent and TTF pro rata | 75 / 59 ($85.0) | 85 / 43 ($81.4) | 83 / 32 ($72.8) | **97 / 36 ($83.7)** |
+| Breakeven: Brent alone (TTF on Base) | 72.5 ($85.1) | 91 ($81.3) | 88 ($72.8) | 108 ($83.9) |
+| Breakeven: TTF alone (Brent on Base) | 53.5 ($84.9) | 55 ($81.6) | 43 ($72.9) | 61 ($83.3) |
+| Breakeven with no dividend (pro rata) | 61 / 48 ($70.4) | 69 / 35 ($66.9) | 67 / 26 ($58.5) | 54.5 / 20 ($47.2) |
+
+- **The 3 Dec check holds, but Q3 is a light tax quarter.** Q3-26 actual (2,745.4m shares): CFFO $0.55, investment $0.28, interest ~$0.03 `[B]`, dividend $0.15 → **+$0.10**. Model (2,993.8m; CFFO before interest / investment / interest and hybrid / dividend → net): Q4-26 0.63 / 0.33 / 0.04 / 0.15 → +0.12; 2027 per quarter 0.56 / 0.35 / 0.04 / 0.14 → +0.03 (Q2-27 −0.09, Q4-27 −0.10: the 2/6 tax quarters); 2028 0.43 / 0.36 / 0.04 / 0.11 → −0.08; 2029 −0.07.
+- **Sensitivity, after tax, per share per quarter:** $1/boe on all barrels **$0.0038** (2027 pro forma volumes; $0.0036 in 2029); $1 of Brent alone (oil and NGL) **$0.0023**, so the ~$0.0025 check (≈ $0.01 a year) is the oil-only figure. Net of a dividend that moves with CFFO: $0.0027 / $0.0017; in the first year about twice that ($0.0059, all barrels), as half the year's tax is last year's. A $0.10 quarterly surplus goes at ~$37/boe lower at the steady rate, ~$17 in the first year.
+- **Why 2027–28 cash dips below the steady state:** Norwegian tax is paid half in arrears: 2027 pays the 2026 remainder ($3.5bn in H1-27) and 2028 half the higher 2027 income. The COP 2026 tax ($1.4bn, Q2-27) is part of the price and outside net cash; as tax in CFFO it takes 2027 to −$0.22 (breakeven $88 / €69). The COP purchase on debt is in the steady state (interest on the $7.9bn exit NIBD) but the window holds interest at the opening $3.1bn; on actual NIBD net cash is $0.02–0.05 a share a year lower (2028 breakeven $86 / €44).
 
 ## Header
 | Item | Value |
@@ -327,6 +344,7 @@ Band rule on the Base margin of safety P_k / P − 1: clears > +2%, marginal −
   - Payout and exit: dividends and retained cash are counted once (D_t or NIBD). A lower exit multiple and a lower exit-year price are not stacked: the exit uses mid-cycle only.
 
 ## Change log
+- **3 Dec 2026 — v1.1, cash breakeven added** (user request): net cash after capex, interest, hybrid and the 27.5% dividend by year and scenario, per-year and steady-state Brent/TTF breakevens, reconciliation to the Q3-26 per-share check and the after-tax sensitivity (`var_cashbe.py`). No valuation figure changed.
 - **29 Nov 2026 — v1.1** (skill 2026-11-27.1; update-chain check and user request "Run Vår"): oil baseline 28 Nov TTF path replaces the own gas assumptions (Base mid-cycle €28 → €26, Bear €22 → €20, Bull €36 → €32; Base window to the 27 Nov strip), Brent Year-1 quarters, price NOK 44.65 → 44.01, COP floor in every scenario, Q3 dividend $364m → $346m; In plain terms, deal-fails column, implied growth and payout checks added. Base −22.1% → −27.0%, P_k 19.8 → 17.6 (−55.6% → −60.1%); Bear −50.5% → −57.2%; Bull 13.3% → 10.7% (+2.9% → −2.7%).
   - Attribution, Base IRR / P_k: gas mid-cycle −4.2 pp / −1.68; gas window −1.3 / −0.73; price and FX +0.2 / −0.07; COP floor +0.3 / +0.15; dividend fix +0.1 / +0.04; Brent 0.0 / +0.01.
 - **25 Nov 2026 — v1.0, new analysis** (skill 2026-11-24.1): fails, Base IRR −22.1%, P_k NOK 19.8 at P = 44.65; Bear −50.5%, Bull 13.3%. Built after the ConocoPhillips Norway agreement (23 Nov) and the 249m-share placement (24 Nov); BlueNord assumed to close 31 Dec 2026.
@@ -363,4 +381,4 @@ Band rule on the Base margin of safety P_k / P − 1: clears > +2%, marginal −
 | Norges Bank EXR | USD/NOK 9.7518, EUR/NOK 10.685 (27 Nov); USD/NOK 9.8562 (25 Nov, Q3 dividend) | 25–27 Nov 2026 |
 | docs/oil-market-bbb.md, docs/equity-market-bbb.md, docs/hy-market-bbb.md (Interface + latest change log; oil TTF section) | Brent and TTF paths, mid-cycles, turn calls; exit references, NOK path; NIBOR context | 28 Nov 2026 (all three) |
 
-**Reproduce:** `cd .claude/skills/iaf-valuation/references/models/var` then `py var_run.py` (standard library; prints every table above and writes `results.json`); `py var_attrib.py` for the v1.0 → v1.1 attribution.
+**Reproduce:** `cd .claude/skills/iaf-valuation/references/models/var` then `py var_run.py` (standard library; prints every table above and writes `results.json`); `py var_attrib.py` for the v1.0 → v1.1 attribution; `py var_cashbe.py` for the cash breakeven.
