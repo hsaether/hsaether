@@ -5,13 +5,14 @@
 **How to read it**
 - **Price at analysis / P_k / Base IRR / verdict at analysis** are the document's own figures (k = 12%; the price that returns 12% a year to end-2029 is **P_k**).
 - **Margin at close** = P_k ÷ latest close − 1, **indicative**: it ignores time since the analysis (P_k drifts up ~1% a month), dividends and FX moves. Bands: clears above +2%, marginal ±2%, fails below −2%. For analyses older than two weeks (marked `old`) the column is rough.
-- **Held:** DOF, SED, DNB Teknologi (investor profile). On hold (user): Borr and CAPT on request; Kongsberg, Rheinmetall; Handelsbanken to 3 Feb 2027.
+- **Held:** SED, DNB Teknologi; DOF sold 2 Dec (investor profile). HY funds held: Heimdal Høyrente N and Pluss B, Sissener Corporate R, Fondsfinans High Yield B and Kreditt B (verdicts in docs/hy-funds-analysis.md). On hold (user): Borr and CAPT on request; Kongsberg, Rheinmetall; Handelsbanken to 3 Feb 2027.
 
 ## Companies
 
 | Company (ticker) | Held | Analysis (version, date) | Price at analysis | Latest close | Base IRR | P_k (Base) | Margin at close | Verdict at close | Bear / Bull IRR | Next event |
 |---|---|---|---|---|---|---|---|---|---|---|
-| **DOF Group (DOFG)** | **Yes** | Holder news + re-mark, 27 Nov | NOK 133.90 (26 Nov) | NOK 145.30 (2 Dec) | 9.9% | NOK 127.5 | −12.3% | fails | −10.8% / 27.8% | Seabreeze Nov report ~4 Dec; Forza delivery Q4; Q4 18 Feb |
+| DOF Group (DOFG) | sold 2 Dec | Holder news + re-mark, 27 Nov | NOK 133.90 (26 Nov) | NOK 145.30 (2 Dec) | 9.9% | NOK 127.5 | −12.3% | fails | −10.8% / 27.8% | Seabreeze Nov report ~4 Dec; Forza delivery Q4; Q4 18 Feb |
+| Solstad Offshore (SOFF) | — | v1.0, 3 Dec (new) | NOK 72.50 (2 Dec) | NOK 72.50 (2 Dec) | 11.6% | NOK 71.9 | −0.8% | marginal | −13.4% / 31.5% | Q4 report 11 Feb; Maximus delivery Oct 2027 |
 | **SED Energy (ENH)** | **Yes** | v3.1, 27 Nov (Base = SED + Ventura combined; Q3 build) | NOK 6.58 (27 Nov) | NOK 6.56 (1 Dec) | 13.0% (deal fails 8.6%) | NOK 6.73 (deal fails 6.10) | +2.6% (deal fails −7.0%) | clears narrowly (deal fails: fails) | −30.7% / 38.0% | Q2 distribution ex 7 Dec (NOK 0.32); Catarina Eni tender Dec; Brazil starts Jan; Ventura definitive agreement; Q4 17 Feb |
 | NVIDIA (NVDA) | — | v2.1, 23 Nov | $167.01 (23 Nov intraday) | $151.72 (2 Dec) | 9.4% | $156.1 | +2.9% | clears (price only; was marginal) | −6.0% / 37.6% | Teter House 2 Dec, Huang Senate (open) 3 Dec; 10-Q ~4 Dec |
 | SK hynix (000660) | — | v4.1, 23 Nov | KRW 1,085,000 | KRW 1,337,000 (3 Dec) | 37.3% | KRW 1,815,513 | +36% | clears | 23% / 62% | Micron FQ1 17 Dec; Q4 report late Jan |

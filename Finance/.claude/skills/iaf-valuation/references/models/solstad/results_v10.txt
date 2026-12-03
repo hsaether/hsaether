@@ -1,0 +1,179 @@
+== Header
+P 72.5 NOK = $7.367; mcap $606.6m; NIBD at val $-34.0; EV $572.6m
+SOMA stake at market $369.4m = NOK 44.15/sh; share of SOFF mcap 61%
+NAV at market marks (SOMA at market, own at Base marks) $796.2m = NOK 95.15 -> P/NAV 0.76
+NAV_0 Bear: $468.8m = NOK 56.02, P/NAV_0 1.29 | SOMA NAV_0 $648m = NOK 13.71/SOMA sh (P_SOMA 28.65, P/NAV 2.09); fleet 681 prem 344 recv 142 nibd 519
+   components $m: {'nav': 468.8, 'soma': 176.8, 'soma_look': 176.8, 'soma_mkt': 369.4, 'mx': 162.4, 'mx_prem': 52.8, 'lease': 142.0, 'sup': 50.7, 'car': 35.5, 'ahts': 38.0, 'nisa': 23.0, 'omega': 20.0, 'ni2': 4.5, 'nibd': -34.0, 'nci': 17.0}
+NAV_0 Base: $703.0m = NOK 84.01, P/NAV_0 0.86 | SOMA NAV_0 $1013m = NOK 21.42/SOMA sh (P_SOMA 28.65, P/NAV 1.34); fleet 1164 prem 226 recv 142 nibd 519
+   components $m: {'nav': 703.0, 'soma': 276.2, 'soma_look': 276.2, 'soma_mkt': 369.4, 'mx': 243.6, 'mx_prem': 33.8, 'lease': 142.0, 'sup': 76.1, 'car': 52.7, 'ahts': 38.0, 'nisa': 23.0, 'omega': 20.0, 'ni2': 4.5, 'nibd': -34.0, 'nci': 17.0}
+NAV_0 Bull: $983.1m = NOK 117.49, P/NAV_0 0.62 | SOMA NAV_0 $1470m = NOK 31.08/SOMA sh (P_SOMA 28.65, P/NAV 0.92); fleet 1768 prem 78 recv 142 nibd 519
+   components $m: {'nav': 983.1, 'soma': 400.8, 'soma_look': 400.8, 'soma_mkt': 369.4, 'mx': 333.9, 'mx_prem': 12.7, 'lease': 142.0, 'sup': 104.2, 'car': 71.0, 'ahts': 38.0, 'nisa': 23.0, 'omega': 20.0, 'ni2': 4.5, 'nibd': -34.0, 'nci': 17.0}
+
+== Decision
+Bear: IRR -13.4% (NOK path -10.5%); V_T 39.3; P_k 36.5 / MoS -49.7%; SumD 9.8; SumD+V_T 49.1 (-32%); d/g/c 4.4%/-18.0%/+0.3pp; rerating -8.0% NAVg -10.8% (P/NAV0 1.29); structural -14.7% cyc +1.3pp (dd +0.6, dg +0.6); cum cash/sh 23.58; SOFF NIBD_T/sh 3.16; SOMA NIBD_T $361m
+Base: IRR 11.6% (NOK path 11.6%); V_T 79.1; P_k 71.9 / MoS -0.8%; SumD 19.0; SumD+V_T 98.1 (+35%); d/g/c 8.5%/2.9%/+0.3pp; rerating 4.9% NAVg -2.0% (P/NAV0 0.86); structural 6.7% cyc +5.0pp (dd +2.6, dg +2.4); cum cash/sh 37.29; SOFF NIBD_T/sh -1.31; SOMA NIBD_T $248m
+Bull: IRR 31.5% (NOK path 30.0%); V_T 122.4; P_k 111.7 / MoS 54.0%; SumD 30.4; SumD+V_T 152.8 (+111%); d/g/c 13.6%/18.5%/-0.6pp; rerating 17.0% NAVg 1.3% (P/NAV0 0.62); structural 24.5% cyc +7.0pp (dd +4.9, dg +2.5); cum cash/sh 51.11; SOFF NIBD_T/sh -3.74; SOMA NIBD_T $101m
+
+== SOMA leverage (NIBD / EBITDA) and dividends
+Bear EBITDA 2027/28/29 288 170 88 NIBD 348 346 361 lev 1.21 2.03 4.09 div decl 27/28/29 138 59 0 core 27/28/29 248 161 81 spot 15.3 9.4 7.3
+Base EBITDA 2027/28/29 336 289 249 NIBD 327 282 248 lev 0.97 0.98 1.0 div decl 27/28/29 173 148 121 core 27/28/29 284 249 213 spot 27.5 40.0 36.5
+Bull EBITDA 2027/28/29 433 434 444 NIBD 283 194 101 lev 0.65 0.45 0.23 div decl 27/28/29 246 258 269 core 27/28/29 311 343 362 spot 97.6 91.1 81.3
+
+== Period tables ($m; NOK/sh)
+-- Bear
+ebitda        4.7 ( 0.56) |     5.5 ( 0.66) |    15.0 ( 1.79) |    14.9 ( 1.78) |    22.0 ( 2.63) |    81.1 ( 9.70) |    61.7 ( 7.38)
+soma_in       0.0 ( 0.00) |    12.3 ( 1.47) |     9.5 ( 1.14) |     9.8 ( 1.17) |     9.4 ( 1.12) |    21.0 ( 2.51) |     4.0 ( 0.48)
+mfcf          3.6 ( 0.43) |   -12.8 (-1.53) |    11.7 ( 1.39) |    11.7 ( 1.40) |    17.0 ( 2.03) |    58.4 ( 6.98) |    41.7 ( 4.99)
+amort         0.0 ( 0.00) |     5.2 ( 0.63) |     5.2 ( 0.63) |     5.2 ( 0.63) |     9.7 ( 1.16) |    38.9 ( 4.64) |    38.9 ( 4.64)
+fcf_ads       3.6 ( 0.43) |   -18.0 (-2.16) |     6.4 ( 0.77) |     6.5 ( 0.77) |     7.3 ( 0.87) |    19.5 ( 2.33) |     2.9 ( 0.34)
+div_decl     16.2 ( 1.93) |     9.5 ( 1.14) |    12.0 ( 1.44) |    11.6 ( 1.38) |    11.5 ( 1.38) |    20.9 ( 2.50) |     0.0 ( 0.00)
+nibd        -36.6 (-4.37) |    -0.9 (-0.11) |   -10.6 (-1.26) |   -18.1 (-2.16) |    94.1 (11.25) |    52.0 ( 6.21) |    26.4 ( 3.16)
+cash        146.6 (17.52) |   105.7 (12.63) |   110.1 (13.15) |   112.3 (13.42) |   115.4 (13.79) |   118.7 (14.19) |   105.4 (12.59)
+debt        110.0 (13.15) |   104.8 (12.52) |    99.5 (11.89) |    94.2 (11.26) |   209.5 (25.04) |   170.7 (20.40) |   131.8 (15.75)
+blocks: {'Q1-27': {'ahts': 3.0, 'sup': 2.5, 'car': 2.0, 'maxg': 1.5, 'maxbb': 7.5, 'plat': 4.0, 'tot': 5.5}, 'Q2-27': {'ahts': 3.0, 'sup': 2.1, 'car': 2.0, 'maxg': 11.5, 'maxbb': 7.6, 'plat': 4.0, 'tot': 15.0}, 'Q3-27': {'ahts': 3.0, 'sup': 2.1, 'car': 2.0, 'maxg': 11.5, 'maxbb': 7.7, 'plat': 4.0, 'tot': 14.9}, 'Q4-27': {'ahts': 3.0, 'sup': 2.1, 'car': 2.0, 'maxg': 11.5, 'maxbb': 0.6, 'plat': 4.0, 'tot': 22.0}, '2028': {'ahts': 12.0, 'sup': 6.2, 'car': 4.9, 'maxg': 46.0, 'maxbb': 0.0, 'plat': 12.0, 'tot': 81.1}, '2029': {'ahts': 12.0, 'sup': 5.4, 'car': 4.9, 'maxg': 29.5, 'maxbb': 0.0, 'plat': 10.0, 'tot': 61.7}}
+soma decl $/SOMA sh: {'Q3-26': 0.12, 'Q4-26': 0.097, 'Q1-27': 0.075, 'Q2-27': 0.077, 'Q3-27': 0.074, 'Q4-27': 0.07, '2028': 0.127, '2029': 0.0}
+-- Base
+ebitda        4.7 ( 0.56) |     6.9 ( 0.83) |    17.1 ( 2.05) |    17.1 ( 2.04) |    24.1 ( 2.89) |    95.8 (11.45) |    94.1 (11.24)
+soma_in       0.0 ( 0.00) |    12.3 ( 1.47) |    11.8 ( 1.41) |    12.5 ( 1.49) |    11.6 ( 1.39) |    41.6 ( 4.98) |    34.9 ( 4.17)
+mfcf          3.6 ( 0.43) |   -11.4 (-1.36) |    13.8 ( 1.65) |    13.9 ( 1.66) |    19.2 ( 2.29) |    73.4 ( 8.77) |    74.9 ( 8.95)
+amort         0.0 ( 0.00) |     5.2 ( 0.63) |     5.2 ( 0.63) |     5.2 ( 0.63) |     9.7 ( 1.16) |    38.9 ( 4.64) |    38.9 ( 4.64)
+fcf_ads       3.6 ( 0.43) |   -16.7 (-1.99) |     8.6 ( 1.02) |     8.6 ( 1.03) |     9.5 ( 1.13) |    34.5 ( 4.12) |    36.0 ( 4.30)
+div_decl     16.2 ( 1.93) |    11.8 ( 1.41) |    15.7 ( 1.88) |    14.9 ( 1.78) |    15.1 ( 1.81) |    52.6 ( 6.29) |    43.6 ( 5.21)
+nibd        -36.6 (-4.37) |    -2.3 (-0.27) |   -14.1 (-1.69) |   -22.7 (-2.71) |    88.4 (10.57) |    38.0 ( 4.54) |   -10.9 (-1.31)
+cash        146.6 (17.52) |   107.0 (12.79) |   113.6 (13.58) |   116.9 (13.98) |   121.1 (14.47) |   132.7 (15.86) |   142.8 (17.06)
+debt        110.0 (13.15) |   104.8 (12.52) |    99.5 (11.89) |    94.2 (11.26) |   209.5 (25.04) |   170.7 (20.40) |   131.8 (15.75)
+blocks: {'Q1-27': {'ahts': 3.0, 'sup': 2.9, 'car': 2.0, 'maxg': 1.5, 'maxbb': 7.5, 'plat': 5.0, 'tot': 6.9}, 'Q2-27': {'ahts': 3.0, 'sup': 3.2, 'car': 2.0, 'maxg': 11.5, 'maxbb': 7.6, 'plat': 5.0, 'tot': 17.1}, 'Q3-27': {'ahts': 3.0, 'sup': 3.2, 'car': 2.0, 'maxg': 11.5, 'maxbb': 7.7, 'plat': 5.0, 'tot': 17.1}, 'Q4-27': {'ahts': 3.0, 'sup': 3.2, 'car': 2.0, 'maxg': 11.5, 'maxbb': 0.6, 'plat': 5.0, 'tot': 24.1}, '2028': {'ahts': 12.0, 'sup': 11.5, 'car': 8.3, 'maxg': 46.0, 'maxbb': 0.0, 'plat': 18.0, 'tot': 95.8}, '2029': {'ahts': 12.0, 'sup': 10.6, 'car': 9.4, 'maxg': 46.0, 'maxbb': 0.0, 'plat': 16.0, 'tot': 94.1}}
+soma decl $/SOMA sh: {'Q3-26': 0.12, 'Q4-26': 0.097, 'Q1-27': 0.093, 'Q2-27': 0.098, 'Q3-27': 0.092, 'Q4-27': 0.09, '2028': 0.318, '2029': 0.261}
+-- Bull
+ebitda        4.7 ( 0.56) |     7.7 ( 0.92) |    18.5 ( 2.21) |    18.4 ( 2.20) |    25.5 ( 3.05) |   109.6 (13.10) |   110.3 (13.19)
+soma_in       0.0 ( 0.00) |    12.3 ( 1.47) |    16.6 ( 1.99) |    17.7 ( 2.12) |    16.0 ( 1.92) |    69.4 ( 8.29) |    72.7 ( 8.69)
+mfcf          3.6 ( 0.43) |   -10.6 (-1.27) |    15.2 ( 1.82) |    15.3 ( 1.82) |    20.6 ( 2.46) |    87.4 (10.44) |    91.6 (10.95)
+amort         0.0 ( 0.00) |     5.2 ( 0.63) |     5.2 ( 0.63) |     5.2 ( 0.63) |     9.7 ( 1.16) |    38.9 ( 4.64) |    38.9 ( 4.64)
+fcf_ads       3.6 ( 0.43) |   -15.9 (-1.90) |     9.9 ( 1.19) |    10.0 ( 1.20) |    10.9 ( 1.30) |    48.5 ( 5.80) |    52.7 ( 6.30)
+div_decl     16.2 ( 1.93) |    16.6 ( 1.99) |    21.7 ( 2.59) |    20.0 ( 2.39) |    21.1 ( 2.53) |    89.5 (10.70) |    92.4 (11.04)
+nibd        -36.6 (-4.37) |    -3.1 (-0.37) |   -16.3 (-1.95) |   -25.6 (-3.06) |    84.8 (10.14) |    26.4 ( 3.15) |   -31.3 (-3.74)
+cash        146.6 (17.52) |   107.8 (12.89) |   115.8 (13.84) |   119.8 (14.32) |   124.7 (14.90) |   144.3 (17.25) |   163.1 (19.49)
+debt        110.0 (13.15) |   104.8 (12.52) |    99.5 (11.89) |    94.2 (11.26) |   209.5 (25.04) |   170.7 (20.40) |   131.8 (15.75)
+blocks: {'Q1-27': {'ahts': 3.0, 'sup': 3.2, 'car': 2.0, 'maxg': 1.5, 'maxbb': 7.5, 'plat': 5.5, 'tot': 7.7}, 'Q2-27': {'ahts': 3.0, 'sup': 4.1, 'car': 2.0, 'maxg': 11.5, 'maxbb': 7.6, 'plat': 5.5, 'tot': 18.5}, 'Q3-27': {'ahts': 3.0, 'sup': 4.1, 'car': 2.0, 'maxg': 11.5, 'maxbb': 7.7, 'plat': 5.5, 'tot': 18.4}, 'Q4-27': {'ahts': 3.0, 'sup': 4.1, 'car': 2.0, 'maxg': 11.5, 'maxbb': 0.6, 'plat': 5.5, 'tot': 25.5}, '2028': {'ahts': 12.0, 'sup': 17.4, 'car': 12.1, 'maxg': 46.0, 'maxbb': 0.0, 'plat': 22.0, 'tot': 109.6}, '2029': {'ahts': 12.0, 'sup': 17.2, 'car': 13.1, 'maxg': 46.0, 'maxbb': 0.0, 'plat': 22.0, 'tot': 110.3}}
+soma decl $/SOMA sh: {'Q3-26': 0.12, 'Q4-26': 0.097, 'Q1-27': 0.131, 'Q2-27': 0.14, 'Q3-27': 0.126, 'Q4-27': 0.132, '2028': 0.554, '2029': 0.579}
+
+== Year-end path (NOK/sh)
+Bear [(2026, 0.0, 95.5, '+31.7%', 'n.m.'), (2027, 5.89, 76.8, '-13.4%', '+13.4%'), (2028, 3.25, 58.0, '-20.1%', '-3.9%'), (2029, 0.62, 39.3, '-31.2%', '-13.4%')]
+Base [(2026, 0.0, 95.5, '+31.7%', 'n.m.'), (2027, 7.01, 90.0, '+1.6%', '+32.3%'), (2028, 6.52, 84.5, '+1.2%', '+17.0%'), (2029, 5.48, 79.1, '+0.0%', '+11.6%')]
+Bull [(2026, 0.0, 95.5, '+31.7%', 'n.m.'), (2027, 8.9, 104.5, '+18.7%', '+53.9%'), (2028, 10.55, 113.4, '+18.7%', '+37.2%'), (2029, 10.95, 122.4, '+17.6%', '+31.5%')]
+
+== Exit assets ($m)
+Bear {'soma': 48.5, 'mx': 141.5, 'mx_sig': 0.0, 'sup': 44.9, 'car': 28.0, 'car_tail': 0.0, 'ahts': 8.0, 'plat': 30, 'nisa': 10.0, 'omega': 14.0, 'ni2': 30.8} SOFF NIBD_T 26.4 V_T 329.1 NOK 39.33
+   SOMA_T: {'fleet': 499.8, 'prem': 40.0, 'recv': 0.0, 'signed': -3.0, 'tail': 2.3, 'nibd': 361.4, 'nav': 177.7} NAV/SOMA sh NOK 3.76
+   tails: {'spot': (12.2, 2.33), 'bah': (0.0, 0.0), 'csv': (-4.0, 0.0)} carioca gap -1.3
+Base {'soma': 179.3, 'mx': 212.2, 'mx_sig': 5.1, 'sup': 67.3, 'car': 41.5, 'car_tail': 1.7, 'ahts': 10.0, 'plat': 60, 'nisa': 15.0, 'omega': 20.0, 'ni2': 38.5} SOFF NIBD_T -10.9 V_T 661.5 NOK 79.06
+   SOMA_T: {'fleet': 851.5, 'prem': 25.2, 'recv': 0.0, 'signed': 13.3, 'tail': 16.0, 'nibd': 248.4, 'nav': 657.7} NAV/SOMA sh NOK 13.91
+   tails: {'spot': (71.1, 0.0), 'bah': (18.9, 16.0), 'csv': (13.9, 0.0)} carioca gap 13.8
+Bull {'soma': 341.5, 'mx': 290.8, 'mx_sig': 1.9, 'sup': 92.2, 'car': 55.9, 'car_tail': 2.7, 'ahts': 12.0, 'plat': 100, 'nisa': 20.0, 'omega': 30.0, 'ni2': 46.2} SOFF NIBD_T -31.3 V_T 1024.5 NOK 122.44
+   SOMA_T: {'fleet': 1289.7, 'prem': 7.0, 'recv': 0.0, 'signed': 36.4, 'tail': 20.5, 'nibd': 101.2, 'nav': 1252.3} NAV/SOMA sh NOK 26.48
+   tails: {'spot': (118.2, 0.0), 'bah': (24.2, 20.47), 'csv': (30.9, 0.0)} carioca gap 18.6
+
+== V_T bridge Base ($m / NOK)
+P                                                                                                  606.6   72.50
+Re-rating P -> NAV_0                                                                                96.3   11.51
+NAV_0                                                                                              703.0   84.01
+SOMA: fleet ageing at Base mid-cycle marks                                                         -85.2  -10.19
+SOMA: roll-off of the premium on contracts firm today                                              -54.7   -6.53
+SOMA: backlog signed in the scenario + exit tails                                                    8.0    0.96
+SOMA: retained cash (net debt fall incl. Maximus receivable)                                        35.0    4.19
+Own vessels ageing (Maximus, Superior, Carioca) + Carioca tail                                     -49.8   -5.95
+Maximus: firm premium roll-off, option signed                                                      -28.7   -3.43
+Maximus: lease liability out (+), option price paid (-)                                             17.0    2.03
+Brazil AHTS contracts run off; NISA; NI2 invested                                                   -2.0   -0.24
+SOFF retained cash (own MFCF + SOMA dividends - D_t paid - NI2 - NCI; purchase excluded)           118.9   14.21
+= V_T                                                                                              661.5   79.06
+check V_T model 661.5 bridge 661.5
+SumD paid ($m) 159.0
+
+== Driver breakdown
+Bear Base 11.6% 71.9
+Bear 1 window paths (SOMA + own), Base exit 3.9% 58.8
+Bear 2 + exit marks, premiums, tails -9.5% 40.8
+Bear 3 + platform, JVs, NI2 (= scenario) -13.4% 36.5
+Bull Base 11.6% 71.9
+Bull 1 window paths (SOMA + own), Base exit 19.6% 86.2
+Bull 2 + exit marks, premiums, tails 29.2% 106.2
+Bull 3 + platform, JVs, NI2 (= scenario) 31.5% 111.7
+
+== Sensitivities (Base)
+Base                                                                   IRR 11.6%  P_k 71.9  MoS -0.8%
+Maximus mid-cycle spec 2.0 (Base 2.82)                                 IRR 8.7%  P_k 66.9  MoS -7.7%
+Maximus mid-cycle spec 2.4 (Base 2.82)                                 IRR 10.2%  P_k 69.3  MoS -4.4%
+Maximus mid-cycle spec 3.2 (Base 2.82)                                 IRR 13.0%  P_k 74.2  MoS 2.3%
+Maximus Saipem EBITDA $110k/day (Base 130)                             IRR 10.5%  P_k 69.9  MoS -3.7%
+Maximus Saipem EBITDA $150k/day (Base 130)                             IRR 12.8%  P_k 73.9  MoS 2.0%
+SOMA held at today's P/NAV_0 to exit (1.34x)                           IRR 14.5%  P_k 77.0  MoS 6.2%
+Economic life 27.5 years                                               IRR 16.8%  P_k 81.3  MoS 12.1%
+Economic life 30.0 years                                               IRR 21.1%  P_k 90.0  MoS 24.2%
+Exit vessel marks x0.8                                                 IRR 6.0%  P_k 62.6  MoS -13.7%
+Exit vessel marks x0.9                                                 IRR 8.9%  P_k 67.2  MoS -7.3%
+Exit vessel marks x1.1                                                 IRR 14.3%  P_k 76.5  MoS 5.6%
+Exit vessel marks x1.2                                                 IRR 16.7%  P_k 81.2  MoS 12.0%
+Without scenario-signed premiums (firm-today only)                     IRR 11.2%  P_k 71.1  MoS -1.9%
+No exit tails                                                          IRR 11.4%  P_k 71.4  MoS -1.5%
+Brazil platform at 0x mid-cycle margin (Base 4x)                       IRR 8.7%  P_k 66.8  MoS -7.8%
+Brazil platform at 6x mid-cycle margin (Base 4x)                       IRR 13.1%  P_k 74.4  MoS 2.6%
+SOMA payout 60% of FCF (Base 75%)                                      IRR 11.6%  P_k 71.8  MoS -1.0%
+SOMA payout 90% of FCF (Base 75%)                                      IRR 11.7%  P_k 72.0  MoS -0.7%
+SOFF payout of own FCF 0% (Base 50%)                                   IRR 11.4%  P_k 71.5  MoS -1.4%
+SOFF payout of own FCF 100% (Base 50%)                                 IRR 11.9%  P_k 72.3  MoS -0.3%
+SOMA Q4-26 dividend $28.3m (Base 45)                                   IRR 11.6%  P_k 71.8  MoS -0.9%
+SOMA Q4-26 dividend $57.0m (Base 45)                                   IRR 11.7%  P_k 71.9  MoS -0.8%
+NS AHTS turn call reversed (Base 2027 GBP60k)                          IRR 11.8%  P_k 72.1  MoS -0.6%
+Brazil PSV watch call (2028-29 ~$35k)                                  IRR 11.4%  P_k 71.5  MoS -1.4%
+USD/NOK 9.29                                                           IRR 9.3%  P_k 67.9  MoS -6.4%
+USD/NOK 9.75                                                           IRR 11.3%  P_k 71.2  MoS -1.8%
+USD/NOK 10.25                                                          IRR 13.3%  P_k 74.9  MoS 3.3%
+SOMA core EBITDA base -5% ($276m)                                      IRR 11.0%  P_k 70.7  MoS -2.5%
+NI2 worth 50% of equity paid at T                                      IRR 10.7%  P_k 70.3  MoS -3.1%
+Exit marks re-discounted at 8.9% (Oslo mid-cycle return)               IRR 10.6%  P_k 70.1  MoS -3.3%
+Tails on every material row (instead of the named reasons)             IRR 12.3%  P_k 73.1  MoS 0.8%
+k 0.1: P_k 75.5
+k 0.13: P_k 70.2
+k 0.14: P_k 68.5
+
+== Price-implied
+SOFF: IRR = k needs exit vessel marks x1.013; marginal x0.982; clears x1.044
+SOMA price NOK 28.65 implies NAV_0 marks x1.294 of Base mid-cycle (Bull marks = x1.519)
+Bear SOMA fleet NAV_0 $m 681 prem 344
+Base SOMA fleet NAV_0 $m 1164 prem 226
+Bull SOMA fleet NAV_0 $m 1768 prem 78
+Marginal at P <= 73.4; clears at P <= 70.5
+IRR = k at USD/NOK 9.926
+IRR = k at Maximus spec 2.92
+SOMA price implies a 28.6-year life at Base mid-cycle marks; SOFF IRR = k at a 25.1-year life
+Base 2027 EPS: SOFF $1.20 = NOK 11.77 (Yahoo fwd 11.48 -> x1.03); SOMA $0.428 = NOK 4.21 (Yahoo fwd 4.44 -> x0.95)
+SOMA alone at NOK 28.65: Bear IRR -41.5%, P_k NOK 7.25, NAV_T NOK 3.76, SumD NOK 5.12
+SOMA alone at NOK 28.65: Base IRR -7.6%, P_k NOK 18.04, NAV_T NOK 13.91, SumD NOK 9.67
+SOMA alone at NOK 28.65: Bull IRR 17.1%, P_k NOK 31.93, NAV_T NOK 26.48, SumD NOK 15.87
+
+== Reference and Bull priced
+Weighted reference IRR 12.3% P_k 73.0; Bull priced 2%
+
+== Rule 3 and exit cross-check
+Bear: FCF before renewal $41.5m, renewal $27.1m, FCF_norm $14.4m = NOK 1.72; P/FCF 42.2x vs ceiling -9.3x; own mc EBITDA 46.2, SOMA mc fleet EBITDA 125.1
+Base: FCF before renewal $88.7m, renewal $44.3m, FCF_norm $44.3m = NOK 5.30; P/FCF 13.7x vs ceiling 8.1x; own mc EBITDA 66.2, SOMA mc fleet EBITDA 211.4
+Bull: FCF before renewal $141.6m, renewal $65.1m, FCF_norm $76.5m = NOK 9.14; P/FCF 7.9x vs ceiling 21.9x; own mc EBITDA 87.7, SOMA mc fleet EBITDA 318.5
+Bear: exit P/E (FCF_norm) 22.9x; on accounting earnings 11.4x; P/B 0.54 (book $614m); buyer's return 10.5%
+Base: exit P/E (FCF_norm) 14.9x; on accounting earnings 8.7x; P/B 0.99 (book $671m); buyer's return 9.5%
+Bull: exit P/E (FCF_norm) 13.4x; on accounting earnings 8.0x; P/B 1.42 (book $720m); buyer's return 9.0%
+
+== Growth capex
+Maximus: price $125m (Oct 2027); Base mid-cycle margin $28.9m/yr -> ROIC_g 23% pre-tax on price; value at delivery $236m (+$111m); at T $212m
+  Bear: value at delivery $157m vs $125m; at T $141m
+  Base: value at delivery $236m vs $125m; at T $212m
+  Bull: value at delivery $323m vs $125m; at T $291m
+NI2 equity in the horizon $38.5m; value at T = paid x {'Bear': 0.8, 'Base': 1.0, 'Bull': 1.2}
+
+== Near term
+Q4-26 SOFF op adj EBITDA (quarter) $14m; Dec stub flows: {'ebitda': 4.67, 'tax': 0.08, 'interest': 0.32, 'maint': 0.67, 'mfcf': 3.59, 'amort': 0.0, 'fcf_ads': 3.59, 'ni2': 1.0, 'nci': 0.0, 'soma_in': 0.0, 'purchase': 0.0, 'div_decl': 16.16, 'div_paid': 0.0, 'nibd': -36.59, 'debt': 110.0, 'cash': 146.59, 'soma_decl': 12.27}
+SOMA Q4-26: {'ebitda': 75.0, 'maxbb': 7.6, 'tax': 2.2, 'capex': 25.0, 'interest': 10.0, 'fcf': 37.8, 'sale': 0.0, 'div_decl': 45.0, 'div_paid': 56.0, 'nibd': 506.2}
+SOFF Q4-26 dividend declared $m 16.2 = $/sh 0.196 NOK 1.93
+SOMA NIBD at val 518.8
+
+written results.json

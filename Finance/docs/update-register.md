@@ -49,6 +49,7 @@ Kept by the `update-chain` skill; checked by
 | hy-issuers | docs/hy-issuers.md | hy-market-bbb | book | 2026-11-30 | 2026-11-30 | hy-funds! | 2026-12-05 | 2026-11-29.3 | 26 Nov event update: Norse Atlantic Watch → Deep distress (~40 assumed; HH ~−0.46, HH+ ~−1.22 pp expected mark); Heimdal weights to 30 Oct; named 2027 Base HH 2.26, HH+ 2.44; Trustly Q3 read (Distressed kept). Last full refresh 19 Nov. Next: Heimdal November reports ~4 Dec, Norse Q3 30 Nov |
 | hy-funds | docs/hy-funds-analysis.md | hy-market-bbb | book | 2026-11-29 | 2026-11-29 | dnbtek | 2026-12-05 | 2026-11-29.2 | 9 Nov full re-run on the October reports and 5 Nov HY BBB: all five Attractive; E / R FFK 0.520, FF 0.491, HH+ 0.422, SIS 0.343, HH N 0.340 (134% of 0.254; rests on the NOK report yield, 0.267 on the box yield); 6 Nov Marginal reading withdrawn; oil follow-up pending; Arctic Return L rerun (October report): E / R 0.119 → 0.109, 43% of 0.254, not graded |
 | dof | docs/DOF-analysis.md | iaf-valuation | company | 2026-11-27 | 2026-11-27 | none | 2026-12-18 | 2026-11-26.1 | v 25 Nov news update and re-mark (Skandi Forza sale and 2-year charterback, 24 Nov; NOK 126.00, USD/NOK 9.792): Base 13.1% → 12.6%, P_k NOK 127.8, margin +1.4%, clears → marginal (flipped, price mostly; Forza −0.09 pp); clears ≤ NOK 125.3, fails > 130.4. Step 6b with the market (signals +3) |
+| solstad | docs/solstad-analysis.md | iaf-valuation | company | 2026-12-03 | 2026-12-03 | none | 2027-02-11 | 2026-11-27.1 | v1.0 3 Dec (new; user): Track B, 27.27% of Solstad Maritime look-through + Normand Maximus (purchase option, delivery Oct 2027) + own vessels and JVs; at NOK 72.50 marginal: Base 11.6%, P_k 71.9, −0.8%; Bear −13.4%, Bull 31.5%; `models/solstad/`. Stale earlier if Supply moves NS AHTS or CSV, Maximus financing, or SOMA ±15% |
 | plsv | docs/PLSV-analysis.md | - | static | - | - | - | - | - | No longer tracked (user, 25 Oct 2026). Last version 19 Oct; kept as a source (Fontis seller credit, Seagems fleet data cited by borr, rig and supply) |
 | sed | docs/SED-analysis.md | iaf-valuation | company | 2026-11-27 | 2026-11-27 | none | 2027-02-18 | 2026-11-27.1 | v3.1 27 Nov: Base = SED + Ventura combined (pending-deal rule, iaf-valuation 2026-11-27.1); at NOK 6.58: combined Base 13.0%, P_k 6.73, +2.2%: clears narrowly; Bear −30.7%, Bull 38.0%; deal fails (standalone v3.0 build) 8.6%, 6.10, −7.3%. Hinges on Ventura opex (break-even ×1.02) and Victoria's day-910 option. Models sed/sed_model.py, sed_run.py, sed_vtura.py. Next: Catarina Eni tender (Dec), Brazil starts (Jan), definitive agreement, Q4 17 Feb |
 | borr | docs/borr-analysis.md | iaf-valuation | company | 2026-11-20 | 2026-11-20 | none | 2027-02-18 | 2026-11-18.1 | **HOLD (user, 7 Nov): only on request. Not interesting as an equity; its value is the credit read for the Borr bonds in hy-issuers.** v4 21 Nov (on request): Q3, insurance $200m to debt, four awards; Base still zero (exit equity −$354m; no funding gap in the window), Bull 22.3% (P_k $4.49) at $3.41; break-even mid-cycle ~$135k; Step 6b; compacted 724 → 246 lines; `borr/v4.py` |
@@ -127,6 +128,9 @@ Kept by the `update-chain` skill; checked by
 | dof | supply | 2026-11-21 | main | NS and Brazil rows, anchors, economic life |
 | dof | equity | 2026-11-20 | main | Exit cross-check, NOK path |
 | dof | hy | 2026-11-18 | main | Bear HY spread (2030 refinancing) |
+| solstad | supply | 2026-11-28 | main | NS and Brazil rows (PSV, AHTS, CSV), mid-cycle values, life table, scenario map |
+| solstad | equity | 2026-11-28 | main | Exit cross-check (Oslo P/B, P/E), NOK path |
+| solstad | hy | 2026-11-28 | main | NIBOR, Bear refinancing spread, E / R reference |
 | sed | rig | 2026-11-12 | main | Tender-assist row, rig values; UDW drillship and benign-semi mid-cycle (Ventura exit marks, v3.1) |
 | sed | oil | 2026-11-18 | main | Background |
 | sed | equity | 2026-11-20 | main | Exit cross-check, NOK path |
@@ -246,6 +250,9 @@ not an input; otherwise add an Inputs row.
 | ai | dnbtek | Update 6 cites DNB Teknologi's E-layer blend (≈ .91) only as a cross-check; dnbtek reads ai, not the reverse |
 | dof | oil | Used only through Supply BBB (scenario mapping) |
 | dof | rig | Used only through Supply BBB (scenario mapping) |
+| solstad | oil | Used only through Supply BBB (scenario mapping) |
+| solstad | rig | Used only through Supply BBB (scenario mapping) |
+| supply | solstad | Supply names Solstad in "Other owners" and as a market-pricing signal; company data go to Supply through the analysis' "For other modules" section at Supply's own run, not as an input link |
 | global-index | tsm | TSMC is not in MSCI World or the Climate Change index |
 | hy | hy-funds | Context only: the 11 Nov note cites the October spread read from Fondsfinans' report in hy-funds; hy-funds reads hy |
 | hy-issuers | hy-funds | Downstream: hy-funds charges the watchlist's losses (hy-funds reads hy-issuers) |
@@ -373,7 +380,11 @@ it to `open`.
 | 2026-11-20 | yes | DOF Q3 dividend $0.40 goes ex (paid 30 Nov); duplicate of the open row "DOF Q3 dividend USD 0.40 goes ex" (13 Nov) | dof | dropped |
 | 2027-02-18 | yes | DOF Q4 2026 report and Q4 dividend (paid ~5 Mar) | dof, supply | open |
 | 2026-12-31 | approx | Seagems decision to buy the PLSV Safira (Petrobras lot 5, 4 years from Q4-28 at ~$281k) (supply 28 Nov) | supply, dof | watch |
-| 2027-02-11 | approx | Solstad Offshore Q4 2026 report (Yahoo date, unconfirmed) (supply 28 Nov) | supply | watch |
+| 2027-02-11 | yes | Solstad Offshore and Solstad Maritime Q4 2026 reports, Q4 dividends (SOFF ~$0.196 assumed, paid ~late Feb) | solstad, supply | open |
+| 2027-01-31 | yes | Solstad Offshore incentive buyback ends; Normand Maximus class renewal Jan–Feb 2027 (Saipem start Mar 2027) | solstad | watch |
+| 2027-02-28 | approx | Normand Superior comes off contract (Solstad Offshore; re-let rate vs the CSV row) | solstad | open |
+| 2027-10-31 | approx | Normand Maximus delivered to Solstad Offshore: $125m purchase and its debt financing; SOFF term loan matures Nov 2027 | solstad | open |
+| 2029-01-16 | yes | Solstad Maritime bank debt matures (Bear covenant breach 2029 in solstad v1.0) | solstad | watch |
 | 2027-03-31 | approx | Vår–ConocoPhillips Norway completion (consideration $3.9bn: ~$2.5bn cash at completion + ~$1.4bn of 2026 tax paid H1 2027; Ministry of Energy approval) | var | open |
 | 2027-04-07 | yes | DOF annual report, with new broker fleet values | dof | open |
 | 2027-02-25 | approx | Tidewater Q4 2026 report (day rates, utilisation by region) | supply | open |
