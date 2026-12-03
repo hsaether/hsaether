@@ -1,7 +1,17 @@
 """Vår Energi (VAR) IAF model - engine and inputs.
-Document: docs/var-analysis.md, version 1.2, 3 Dec 2026 (skill iaf-valuation 2026-11-27.1).
+Document: docs/var-analysis.md, version 1.3, 3 Dec 2026 (skill iaf-valuation 2026-11-27.1).
 Track B: E&P with explicit capex, Norwegian 78% tax modelled on a cash-flow basis.
-Standard library only. Run var_run.py for the document's figures; var_attrib.py for v1.0 -> v1.1 -> v1.2.
+Standard library only. Run var_run.py for the document's figures; var_attrib.py for v1.0 -> v1.3.
+
+v1.3 change (user and orchestrator, 3 Dec 2026): V_T at market pricing (VT_METHOD = "pe"): the Equity BBB
+Oslo exit P/E (Bear 10.5 / Base 11.5 / Bull 12.5) x FCF_norm, floored at zero. FCF_norm = the continuing-
+producer post-tax free cash flow at mid-cycle (2029 volumes, 2029 cost lines per boe as replacement cost, tax as
+earned) + the synergy run-rate (8% x $350m, as a block) - 5.5% x exit NIBD after the 22% shield - the hybrid
+coupon. The Bull reversion tail is added to V_T as a value (not capitalised). The 2029 tax payable is not
+deducted: with tax as earned in FCF_norm the half-year payable rolls over as working capital. VT_METHOD = "nav"
+keeps the v1.0-v1.2 asset NAV (EV at 8% - NIBD - hybrid - tax payable) as a cross-check. FCFN_XCHECK = True
+reproduces the v1.2 cross-check definition (no synergies; Bull tail inside the capitalised flow).
+Also fixed: COP synergies are dropped when the COP deal fails (v1.2 kept $350m in the deal-fails exit).
 
 v1.2 change (user, 3 Dec 2026: "Yes, fix the interest"): net interest is charged each period on the
 time-weighted average NIBD of that period (INT_ACTUAL = True), not on the opening $3,110m. Within a period,
@@ -47,6 +57,9 @@ BN_CASH = (1964 + 340) / USDNOK  # [F] BlueNord cash NOK 1,964m + NOK 340m in li
 COP_FLOOR = 110.0               # [F] COP Norway gas hedges: ~80% of added gas, 2027-Q1 2028, floor ~$110/boe
 FLOOR_ALL = True                # v1.1: the floor applies in every scenario and run (v1.0: Bear only)
 INT_ACTUAL = True               # v1.2: interest on each period's average NIBD (v1.0-v1.1: opening $3,110m)
+VT_METHOD = "pe"                # v1.3: exit at market pricing (Oslo exit P/E x FCF_norm); "nav" = v1.0-v1.2 NAV
+EXIT_PE = {"Bear": 10.5, "Base": 11.5, "Bull": 12.5}   # equity-market-bbb 28 Nov, Oslo exit P/E
+FCFN_XCHECK = False             # True = v1.2 cross-check FCF_norm (no synergies, Bull tail inside the flow)
 
 # periods: (label, years, end date, days)
 PER = [("Q4-26", .25, D(2026, 12, 31), 92), ("Q1-27", .25, D(2027, 3, 31), 90),
@@ -122,7 +135,7 @@ def run(sc, **kw):
 def _run_once(sc, avgN, mid_from_2027=False, payout=.275, synergy=350.0, exit_r=ASSET_R, brent_mid=None,
         ttf_mid=None, q4div=450.0, r_mult=1.0, cop_capex_mult=1.0, bn_close=True,
         use_tail=True, cop_floor=True, gas_scale=None, exit_method="cont", cop_close=True,
-        floor_all=None, q3div=None):
+        floor_all=None, q3div=None, vt_method=None, exit_pe=None, carry_exit=False):
     """Return dict with cash flows (USD m), per-share D_t (dated), V_T, path.
     cop_close=False: 'deal fails' - no COP block, no $3.9bn; the placement stands (not conditional)."""
     bm = brent_mid if brent_mid is not None else BRENT_MID[sc]
@@ -275,19 +288,35 @@ def _run_once(sc, avgN, mid_from_2027=False, payout=.275, synergy=350.0, exit_r=
         r["N"] = N
         r["lev"] = N / (r["ebitdax"] / r["yrs"]) if r["ebitdax"] > 0 else 99
     # exit
+    vt_method = VT_METHOD if vt_method is None else vt_method
     exit_tax = .5 * acc[2029]
+    tail_on = use_tail and not mid_from_2027
     nav_blocks = {}
     for name, p in blocks.items():
-        nav_blocks[name] = block_nav(name, p, bm, tm, exit_r, sc, use_tail and not mid_from_2027,
-                                     exit_method)
+        nav_blocks[name] = block_nav(name, p, bm, tm, exit_r, sc, tail_on, exit_method)
+    syn = synergy if cop_close else 0.0       # v1.3 fix: the synergies are COP's
     hybrid_notional = 1500 * EURUSD
-    ev_exit = sum(nav_blocks.values()) + synergy
-    eq_exit = ev_exit - N - hybrid_notional - exit_tax
+    ev_exit = sum(nav_blocks.values()) + syn
+    eq_nav = ev_exit - N - hybrid_notional - exit_tax
+    # FCF_norm ($m a year): continuing-producer post-tax FCF at mid-cycle, after interest on exit NIBD and hybrid
+    tails = sum(exit_tail(n_, p, sc, bm, tm, p["kboe"][6] * 365 / 1000.0) for n_, p in blocks.items()) if tail_on else 0.0
+    if FCFN_XCHECK:
+        unlev = sum(nav_blocks.values()) * ASSET_R / (1 + ASSET_R) ** .5
+        tail_add = 0.0
+    else:
+        cont0 = sum(block_nav(n_, p, bm, tm, ASSET_R, sc, False, "cont") for n_, p in blocks.items())
+        unlev = (cont0 + syn) * ASSET_R / (1 + ASSET_R) ** .5
+        tail_add = tails
+    fcfn = unlev - .055 * N * .78 - 105 - (.02 * 7900 * .78 if carry_exit else 0.0)
+    pe = exit_pe if exit_pe is not None else EXIT_PE.get(sc, EXIT_PE["Base"])
+    eq_pe = pe * fcfn + tail_add
+    eq_exit = eq_pe if vt_method == "pe" else eq_nav
     vt_raw = eq_exit / shares
     vt_usd = max(vt_raw, 0.0)          # limited liability: a share is never worth less than zero
     return dict(sc=sc, rows=rows, divs=out_div, shares=shares, N_exit=N, exit_tax=exit_tax,
                 nav_blocks=nav_blocks, ev_exit=ev_exit, eq_exit=eq_exit, vt_usd=vt_usd, vt_raw=vt_raw,
-                acc=acc, hybrid=hybrid_notional, bm=bm, tm=tm)
+                acc=acc, hybrid=hybrid_notional, bm=bm, tm=tm, fcfn=fcfn, unlev=unlev, pe=pe, tails=tails,
+                tail_add=tail_add, eq_nav=eq_nav, eq_pe=eq_pe, syn=syn, vt_method=vt_method)
 
 
 def mid_margin(name, p, bm, tm):

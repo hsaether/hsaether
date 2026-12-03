@@ -1,4 +1,6 @@
-"""Vår Energi (VAR) - cash breakeven, docs/var-analysis.md v1.2 (3 Dec 2026). From v1.2 the engine charges interest
+"""Vår Energi (VAR) - cash breakeven, docs/var-analysis.md v1.3 (3 Dec 2026; independent of the V_T method, so
+unchanged from v1.2; its steady-state FCF_norm leaves out the $27m COP synergy run-rate that the v1.3 exit FCF_norm
+includes: NOK 1.79 here, 1.88 there). From v1.2 the engine charges interest
 on each period's average NIBD, so the former side case "interest on actual NIBD" is the main table.
 Run from this folder:  py var_cashbe.py
 Net cash = CFFO (after cash tax, interest, hybrid coupon) - capex - exploration - abex - leases - policy dividend.
@@ -96,7 +98,7 @@ def steady(bm, tm):
 
 
 s0 = steady(70, 26)
-print(f" Base mid-cycle 70/26: FCF_norm ${s0['fcfn']:.0f}m = NOK {nk(s0['fcfn']):.2f}/sh (doc 1.79); CFFO_n {s0['cffo']:.0f}; "
+print(f" Base mid-cycle 70/26: FCF_norm ${s0['fcfn']:.0f}m = NOK {nk(s0['fcfn']):.2f}/sh (doc: 1.88 with the synergy run-rate); CFFO_n {s0['cffo']:.0f}; "
       f"policy div {s0['div']:.0f} (NOK {nk(s0['div']):.2f}); net {s0['net']:.0f} (${ps(s0['net']):+.3f}, NOK {nk(s0['net']):+.2f}); realised ${s0['real']:.1f}")
 for lab, key in (("dividend covered (FCF_norm = policy dividend)", "net"), ("FCF_norm = 0 (no dividend)", "fcfn")):
     f = solve(lambda x: steady(70 * x, 26 * x)[key])

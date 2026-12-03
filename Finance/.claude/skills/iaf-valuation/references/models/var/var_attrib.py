@@ -1,7 +1,9 @@
-"""Vår Energi (VAR) - attribution v1.0 (25 Nov 2026) -> v1.1 (29 Nov 2026) -> v1.2 (3 Dec 2026), docs/var-analysis.md
-change log. Run from this folder:  py var_attrib.py
-Step 0 rebuilds v1.0 with the v1.2 engine (switches set to v1.0 values) and must give Base -22.1%, P_k 19.84;
-step 6 must give v1.1 (Base -27.0%, P_k 17.56); step 7 (interest on each period's average NIBD) gives v1.2.
+"""Vår Energi (VAR) - attribution v1.0 (25 Nov 2026) -> v1.1 (29 Nov) -> v1.2 (3 Dec) -> v1.3 (3 Dec 2026),
+docs/var-analysis.md change log. Run from this folder:  py var_attrib.py
+Step 0 rebuilds v1.0 with the v1.3 engine (switches set to v1.0 values) and must give Base -22.1%, P_k 19.84;
+step 6 must give v1.1 (Base -27.0%, P_k 17.56); step 7 gives v1.2 (Base -29.4%, P_k 16.54); step 8 switches the exit
+to market pricing on the v1.2 cross-check definition (Base -9.3%, P_k 26.39); step 9 is the v1.3 FCF_norm
+(COP synergy run-rate in the flow; Bull reversion tail added as a value) = v1.3.
 """
 import datetime as dt
 import var_model as vm
@@ -13,7 +15,7 @@ V10 = dict(
            "Bull": [97.1, 118, 118, 118, 118, 102, 90]},
     TTF={"Base": [93, 90.0, 68.9, 63.4, 59.9, 39.6, 28.7], "Bear": [93, 75, 45, 40, 38, 28, 24],
          "Bull": [93, 110, 95, 90, 90, 60, 40]},
-    TTF_MID={"Base": 28, "Bear": 22, "Bull": 36})
+    TTF_MID={"Base": 28, "Bear": 22, "Bull": 36}, VT_METHOD="nav", FCFN_XCHECK=True)
 V11 = dict(
     VAL=vm.VAL, P_NOK=vm.P_NOK, USDNOK=vm.USDNOK, EURUSD=vm.EURUSD, Q3DIV=vm.Q3DIV, PP_NET=vm.PP_NET,
     BN_CASH=vm.BN_CASH, FLOOR_ALL=True, BRENT={k: list(v) for k, v in vm.BRENT.items()},
@@ -47,6 +49,9 @@ steps = [
     ("5 TTF mid-cycle 28/22/36 -> 26/20/32 (oil BBB)", dict(TTF_MID=V11["TTF_MID"])),
     ("6 COP gas floor in every scenario (in the money in Base)  [= v1.1]", dict(FLOOR_ALL=True)),
     ("7 v1.2: interest on each period's average NIBD (not the opening $3.1bn)", dict(INT_ACTUAL=True)),
+    ("8 v1.3: exit at market pricing, Oslo exit P/E x FCF_norm (v1.2 cross-check definition)", dict(VT_METHOD="pe")),
+    ("9 v1.3: FCF_norm with the COP synergy run-rate; Bull tail as a value, not capitalised  [= v1.3]",
+     dict(FCFN_XCHECK=False)),
 ]
 setstate(V10)
 prev = None
