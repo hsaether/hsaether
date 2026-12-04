@@ -88,6 +88,7 @@ Kept by the `update-chain` skill; checked by
 | review-nvda-comp | docs/review-nvda-competition.md | - | static | - | - | - | - | - | Review, not updated (23 Nov 2026: NVIDIA against custom silicon and AMD for LLMs; margin and share risk from 2028, Rubin not a deal-breaker; competition sensitivity in nvda declined for now (user)) |
 | review-hy-loss | docs/review-hy-spread-and-loss.md | - | static | - | - | - | - | - | Review, not updated (29 Nov 2026: HY spread and credit loss method for 2028–29 on hy-market-bbb 2026-11-29.2: market info, cycle, equity, oil, stressed bonds, recovery, manager record, literature; proposals P1–P14, none applied) |
 | review-iaf-exit-2 | docs/review-iaf-exit-2.md | - | static | - | - | - | - | - | Review, not updated (3 Dec 2026: exit valuation after the Vår finding: claims on a liquidation basis (tax payable, no interest shield) and a one-sided equity-yield check; Vår strong, Scatec mild, asset owners not affected; proposals C1–C6, none applied) |
+| proposal-method-change | docs/proposal-method-change-process.md | - | static | - | - | - | - | - | Proposal, not updated (4 Dec 2026: how the method is changed; skills used read-only by runs, changes only in a user-approved change step, method-issues list, deep-analysis order, permission guard; nothing applied, awaiting the user's decision) |
 | weekly | docs/weekly-update.md | update-chain | static | - | - | - | - | - | Running report of the weekly run and the midweek check; read by no document |
 
 ## Inputs
