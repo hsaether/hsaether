@@ -13,6 +13,7 @@ update-chain 2026-12-02.2. The Friday 4 Dec daily run left register events (Open
 **Run list (cap 6):** supply → hy → ai → hy-issuers → hy-funds → nvda (or anthropic if the 10-Q is still not filed).
 
 **Progress:**
+- `supply` kept unchanged: no November *Seabreeze* yet (a combined Nov–Dec issue comes ~16 Dec; Clarksons: AHTS rates "shot up" late November, level unknown `[E]`); Petrobras PSV 4500/3000 ranking not public (re-check ~12 Dec; basis leans to CDE). Signpost dates moved; no value moved. Stale after 28 Dec.
 - (run in progress)
 
 ## Daily news — Thursday 3 Dec 2026
