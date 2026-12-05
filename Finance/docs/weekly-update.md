@@ -14,6 +14,7 @@ update-chain 2026-12-02.2. The Friday 4 Dec daily run left register events (Open
 
 **Progress:**
 - `supply` kept unchanged: no November *Seabreeze* yet (a combined Nov–Dec issue comes ~16 Dec; Clarksons: AHTS rates "shot up" late November, level unknown `[E]`); Petrobras PSV 4500/3000 ranking not public (re-check ~12 Dec; basis leans to CDE). Signpost dates moved; no value moved. Stale after 28 Dec.
+- `hy` changed: **HY reference E / R 0.254 → 0.244** (method P2 horizon blend: market FTD 2028–29 3.5 / 3.5 → 3.55 / 3.7; stub on the November index +0.3% and anchor 500 bp); Base window 7.3 → 7.2%; NIBOR path kept (market within 0.10 pp), spreads, LGD, GDP kept. Point Properties defaulted at maturity (3 Dec); November Nordic issuance ~EUR 0.7bn, first month under the Bear signpost. Affects hy-funds, equity, dnbtek (no verdict flips). Stale after 17 Dec.
 - (run in progress)
 
 ## Daily news — Thursday 3 Dec 2026

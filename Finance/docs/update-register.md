@@ -42,7 +42,7 @@ Kept by the `update-chain` skill; checked by
 | shipping | docs/oil-shipping-bbb.md | oil-shipping-bbb | market | 2026-11-28 | 2026-11-28 | capt | 2026-12-28 | 2026-11-18.1 | 18 Nov leading-view note (skill 2026-11-18.1): kept; traded FFA and shares (−15 to −25%) override the assessed TC premium; LR1 watch (retest rule). 13 Nov update |
 | rig | docs/rig-market-bbb.md | rig-market-bbb | market | 2026-11-28 | 2026-11-28 | none | 2026-12-28 | 2026-11-18.1 | 18 Nov leading-view note (skill 2026-11-18.1): kept; fixtures-as-forwards within the minimum; watch UDW 2028–29 and jackups (driller shares −20 to −34%). 12 Nov full update |
 | supply | docs/supply-market-bbb.md | supply-market-bbb | market | 2026-12-05 | 2026-11-18 | dof | 2026-12-28 | 2026-11-18.1 | 21 Nov small update (kept unchanged): Equinor AHTS term tender, no award by 21 Nov (turn call £52k holds; reversal by 31 Jan); Subsea7 Q3 utilisation 84%, book-to-bill 0.5, NS CSV watch call flat. 18 Nov leading-view update: NS AHTS spot Base 2027 £60k → £52k on the turn call; watch calls Brazil PSV, NS CSV, NS PSV |
-| hy | docs/hy-market-bbb.md | hy-market-bbb | market | 2026-11-28 | 2026-11-28 | ai, dnb, equity, hy-funds, stb | 2026-12-17 | 2026-11-18.2 | 18 Nov (skill 2026-11-18.2): Base NIBOR = market path (NOK swaps, gov curve): 2028–29 4.39 / 3.86 → 4.78 / 4.58; NIBOR window 4.38 → 4.72; Base window return 7.2 → 7.5; excess and E / R 0.254 unchanged; credit watch calls lean Bear. Credit values of 5 Nov |
+| hy | docs/hy-market-bbb.md | hy-market-bbb | market | 2026-12-05 | 2026-12-05 | dnbtek, equity, hy-funds | 2026-12-17 | 2026-11-29.3 | 18 Nov (skill 2026-11-18.2): Base NIBOR = market path (NOK swaps, gov curve): 2028–29 4.39 / 3.86 → 4.78 / 4.58; NIBOR window 4.38 → 4.72; Base window return 7.2 → 7.5; excess and E / R 0.254 unchanged; credit watch calls lean Bear. Credit values of 5 Nov |
 | equity | docs/equity-market-bbb.md | equity-market-bbb | market | 2026-11-28 | 2026-11-28 | ai, dnb, stb | 2026-12-17 | 2026-11-28.1 | 20 Nov leading-view note after the AI sell-off: World re-run (company analyses 19–20 Nov, AI BBB 18 Nov rows) Base 6.6 → 8.2%, E / R 0.065 → 0.137, pre-alert crossed (URTH 187.43 < 190.9 USD); Oslo 2.6 → 4.0% (price and krone); multiple watch 55%; SPY Dec-27 odds of ≤ −20% 14%. Full update with refreshed consensus by 6 Dec |
 | ai | docs/ai-market-bbb.md | ai-market-bbb | market | 2026-11-28 | 2026-11-28 | kospi, nvda | 2026-12-16 | 2026-11-18.1 | 20 Nov leading-view note (kept unchanged): re-mark after the AI sell-off: all six 12.7%, compute 14.1% (clears), memory 17.2%; price below Base for compute (k at 0.94×) and memory (0.85×); order-cut watch 45% (only L5 new); Anthropic IPO above range (Bull-side); NVIDIA SEC probe signpost. 19 Nov note (kept unchanged): watch call H1 2028–30 order cut by funded buyers ×0.9 (45%; L4 new, L3/L5 spent on 18 Nov, L1/L2 against). 18 Nov leading-view update (skill 2026-11-18.1): re-mark 18 Nov; turn calls H2 2028–30 EPS .60/.40/.35 → .50/.32/.28 and H1 2028–30 .91/.88/.87 → .85/.82/.81; all six 9.2% → 8.8%, memory 21.6% → 13.7% (k at 0.95× new Base), compute 7.5%. Watch: H1 2027 up, K1 2028, T, H3. 11 Nov: K1 Base 1,170 / 1,170 |
 | defense | docs/defense-market-bbb.md | defense-market-bbb | market | 2026-10-31 | 2026-10-07 | all | 2027-01-04 | 2026-10-10.1 | **HOLD (user): no update until the user lifts it.** Initial baseline |
@@ -101,7 +101,7 @@ Kept by the `update-chain` skill; checked by
 | supply | rig | 2026-11-28 | main | Rig activity for OSV demand |
 | hy | oil | 2026-11-28 | main | E&P row; scenario mapping |
 | hy | rig | 2026-11-28 | main | Oil Service row (drillers) |
-| hy | supply | 2026-11-28 | main | Oil Service row (OSV, subsea) |
+| hy | supply | 2026-12-05 | main | Oil Service row (OSV, subsea) |
 | hy | shipping | 2026-11-28 | main | Shipping row (tankers) |
 | equity | oil | 2026-11-28 | main | Oslo and World energy |
 | equity | hy | 2026-11-28 | main | NIBOR path, Bear macro, HY return, reference E / R |
@@ -237,7 +237,7 @@ Kept by the `update-chain` skill; checked by
 | dnbtek | hy-funds | 2026-11-09 | main | Sissener R and E / R (the HY market reference comes from hy from 6 Nov) |
 | dnbtek | global-index | 2026-11-01 | main | DNB Global Indeks A as the World index-fund row |
 | global-index | hy-funds | 2026-11-09 | main | HY market reference E / R 0.196 |
-| hy | hy-issuers | 2026-11-26 | loop | Held-company news screen behind the default log |
+| hy | hy-issuers | 2026-11-30 | loop | Held-company news screen behind the default log |
 | hy | equity | 2026-11-28 | loop | Cross-asset Bear check only (HY Bear Year-1 excess vs Oslo and World Bear; hy-market-bbb 2026-11-29.3 P9); moves no HY value |
 | msft | hy | 2026-11-28 | main | NIBOR (E / R) |
 
@@ -598,6 +598,12 @@ it to `open`.
 | 2026-12-04 | yes | NVIDIA files NT 10-Q (Form 12b-25, 4 Dec `[F]`): Q3 FY27 10-Q late; reassessing shipments of controlled products in Taiwan and its disclosures after the Congressional hearings; **material weaknesses** in internal control, earlier effectiveness conclusion not to be relied on; says past statements not misstated; probe of ex-sales chief Ajay Puri's relationship with a Super Micro sales lead (CNBC `[E]`); first late filing since 2006; NVDA ~$138.81 (−8%) (weekly run 5 Dec) | nvda, ai | open |
 | 2026-12-09 | approx | NVIDIA Q3 FY27 10-Q filing expected "by Wednesday" (NT 10-Q 4 Dec; 12b-25 grace to ~9 Dec): the 10-Q items of the 4 Dec event (guarantees, capacity buy-backs, impaired stake, leases) and the competition sensitivity; a further delay is a new event | nvda, ai | open |
 | 2026-12-04 | yes | US November payrolls −6k (consensus ~+85k), unemployment 4.0%, Sep/Oct revised down; FOMC 9 Dec hike still ~95% priced, 2027 hikes cut from three to two (Reuters/Xinhua `[E]`); Nasdaq −2.4%, S&P 500 −1.5% on the AI sell-off (weekly run 5 Dec) | hy, equity, ai | watch |
+| 2026-12-11 | yes | Point Properties written procedure: maturity extension to 30 Dec (no payment at the 30 Nov final maturity; event of default notified 3 Dec `[F]`) (hy 5 Dec) | hy | watch |
+| 2026-12-15 | approx | Proximar written procedure: all parent debt to equity at NOK 0.15; longstop 20 Dec (first default Sep 2025, moved out of the 2026 log) (hy 5 Dec) | hy | watch |
+| 2026-12-16 | yes | Taptravel second written-procedure vote (hy 5 Dec) | hy | watch |
+| 2026-12-18 | yes | Ellos bond redeemed at 103.78 if new financing is in place by 10 Dec (hy 5 Dec) | hy-issuers, hy-funds | watch |
+| 2026-12-23 | yes | Magnolia Bostad written procedure: maturity Feb 2028 → Feb 2030, covenant step-up removed, SEK 200m equity, 1% fee; held by FF at 0.60% (hy 5 Dec) | hy-issuers, hy-funds | open |
+| 2027-01-05 | approx | Heimdal December reports: a second month of Nordic issuance below NOK 10bn fires the Bear issuance signpost (November ~EUR 0.7bn, the first); anchor ≥ 540 bp confirms the "wider" watch call (hy 5 Dec) | hy, hy-funds | open |
 | 2026-12-07 | yes | Norse Atlantic ASA delisted from Oslo Børs (last trading day 4 Dec `[F]`); bond workout continues (weekly run 5 Dec) | hy-issuers | watch |
 
 ## Change log
