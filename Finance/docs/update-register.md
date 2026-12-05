@@ -428,8 +428,8 @@ it to `open`.
 | 2026-12-31 | approx | Venus FID deadline ("before 2027"); a slip is a rig Bear signpost (rig 28 Nov) | rig | watch |
 | 2027-02-10 | yes | Noble Q4 2026 report (rig 28 Nov) | rig | watch |
 | 2027-02-18 | approx | Transocean Q4 2026 with combined Transocean–Valaris guidance (rig 28 Nov) | rig | watch |
-| 2026-11-30 | approx | Finder KTJ FID for Hakuryu-5 (rig demand) | rig | watch |
-| 2026-11-30 | yes | Russian jet fuel export ban ends | oil | watch |
+| 2026-11-30 | approx | Finder KTJ FID for Hakuryu-5 (rig demand) Outcome: FID taken 27 Nov with TIMOR GAP; Hakuryu-5 drilling from Dec 2027, 3 firm wells (~$42m) `[E]` (World Oil); in line, small (weekly run 5 Dec) | rig | done |
+| 2026-11-30 | yes | Russian jet fuel export ban ends Outcome: extended 1 Dec 2026 – 31 Mar 2027 (government resolution 27 Nov, Interfax/S&P `[F]`); gasoline, diesel and gasoil bans to 31 Jan 2027; consistent with the oil 28 Nov crack call (Russian runs halved) (weekly run 5 Dec) | oil | done |
 | 2026-12-08 | yes | EIA STEO (December) | oil | watch |
 | 2026-12-15 | approx | Signatures of the 2028 Petrobras PLSV round (Buzios, Recife, Olinda, Jade; 4 years from 1 Jan 2028) | supply, dof | watch |
 | 2026-12-10 | yes | SSB November CPI (Norway) | hy | watch |
@@ -593,6 +593,10 @@ it to `open`.
 | 2026-12-04 | yes | OpenAI ended November at ~$50bn annualised revenue, ~20% below its internal Q4 target (WSJ via Bloomberg 4 Dec `[E]`; slow GPT-6.2 uptake; FT: $20bn round hard to close); global AI sell-off 4 Dec (NVDA −7.8% early, KOSPI −5%, memory, Oracle, CoreWeave down). Lab-revenue and funded-customer signpost: read at the AI BBB run (daily news 4 Dec) | ai, nvda, anthropic, msft | open |
 | 2026-12-04 | yes | Huang's public Senate Banking testimony (3 Dec): says NVIDIA chips are being smuggled to China, end-use tracking "nearly impossible"; committee authorised a Lutnick subpoena if he does not appear within two weeks; senators pushed for board subpoenas (not authorised) `[E]`; NVIDIA expanded its export-compliance programme `[F]`. Read in the 10-Q run (daily news 4 Dec) | nvda | open |
 | 2026-12-04 | yes | Heimdal November reports (Nordnet forum, Heimdal Sander ~3 Dec `[E]`): HH −0.8%, HH+ −1.8% in November vs DNB Carnegie Nordic HY +0.3%; YTD +3.1 / +6.0%; effective yield 9.21% / 9.90% after fee (coupon used for bonds below 70, Heimdal Martin); Norse the largest negative, Trustly the largest positive; month-end swing pricing pulled returns down (daily news 4 Dec) | hy-funds, hy-issuers | open |
+| 2026-12-04 | yes | NVIDIA files NT 10-Q (Form 12b-25, 4 Dec `[F]`): Q3 FY27 10-Q late; reassessing shipments of controlled products in Taiwan and its disclosures after the Congressional hearings; **material weaknesses** in internal control, earlier effectiveness conclusion not to be relied on; says past statements not misstated; probe of ex-sales chief Ajay Puri's relationship with a Super Micro sales lead (CNBC `[E]`); first late filing since 2006; NVDA ~$138.81 (−8%) (weekly run 5 Dec) | nvda, ai | open |
+| 2026-12-09 | approx | NVIDIA Q3 FY27 10-Q filing expected "by Wednesday" (NT 10-Q 4 Dec; 12b-25 grace to ~9 Dec): the 10-Q items of the 4 Dec event (guarantees, capacity buy-backs, impaired stake, leases) and the competition sensitivity; a further delay is a new event | nvda, ai | open |
+| 2026-12-04 | yes | US November payrolls −6k (consensus ~+85k), unemployment 4.0%, Sep/Oct revised down; FOMC 9 Dec hike still ~95% priced, 2027 hikes cut from three to two (Reuters/Xinhua `[E]`); Nasdaq −2.4%, S&P 500 −1.5% on the AI sell-off (weekly run 5 Dec) | hy, equity, ai | watch |
+| 2026-12-07 | yes | Norse Atlantic ASA delisted from Oslo Børs (last trading day 4 Dec `[F]`); bond workout continues (weekly run 5 Dec) | hy-issuers | watch |
 
 ## Change log
 
