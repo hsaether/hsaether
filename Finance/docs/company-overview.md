@@ -1,5 +1,7 @@
 # Company and fund overview — key figures per share
 
+**ON HOLD (user, 5 Dec 2026): all analyses are on hold and their figures are not a basis for decisions. The method is under review; no row is updated until the user lifts the hold.**
+
 **As of 3 Dec 2026** (closes: Oslo and US Wed 2 Dec, Seoul Thu 3 Dec; SED, CAPT, Borr, Stockholm, Xetra Tue 1 Dec; Yahoo) · one row per analysis, taken from each document's decision table · **maintained row by row:** every company or fund run updates its own row when it records in the register (CLAUDE.md); the "close" and "margin at close" columns are refreshed whenever this file is touched.
 
 **How to read it**
