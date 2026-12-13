@@ -103,19 +103,22 @@ when you sold. This is a rough scaling of our October figures, so it is hindsigh
 **It is your formula.** k = d + g, solved for g. DNB at NOK 326 and an 11% bar: dividends give 5.6% a year,
 so the price must grow 5.3% a year, to NOK 383. That is 12.2 times Base earnings in 2030. Can that happen?
 
-**Two requirements, not one (added after your question, 13 Dec).** Step 6b shows only what *your bar* needs.
-What *the market* assumes is the same calculation at the market's own return (7–8%). The gap between them is
-what you must believe beyond the market. Frozen inputs of 27 Nov, our Base to 2029, method test only: **[F]**
+**What the market assumes: one line of background (corrected 13 Dec after the user's objection).** The same
+calculation can be run at the market's own return. I first used 7.5%, taken from draft 3's 2% growth rule, which
+this review rejects. Too low: the S&P 500 gave about 10% a year over the last five years with dividends (Yahoo,
+to 11 Dec), and Damodaran's estimate from today's price is 9.6% (1 Dec, in dollars). At 9.5%, frozen inputs of
+27 Nov, our Base to 2029, method test only: **[F]**
 
-| Share | The market assumes (7.5%) | Your bar needs (11%) | Compare with |
+| Share | At the market's return (9.5%) | Your bar needs (11%) | Compare with |
 |---|---|---|---|
-| Vår, lasting oil (end P/E 9.5–13.5) | $83 (79–89) | $87 (82–93) | Futures 2030–34 $64–69; our Bull 82 |
-| DNB, P/E in 2029 on Base earnings | 11.0 | 12.2 | Since 2021: 7.7–12.9, average 10 |
-| DOF, ship values against Base | −3% | +7% | Bear −35%, Bull +42% (all vessel items) |
-| Microsoft, earnings growth 2028–30 at end P/E 23 | 5.5% a year | 9.4% a year | Our Base 11.0% |
-| Microsoft, the same at end P/E 19 | 12.5% a year | 16.6% a year | Our Base 11.0% |
+| Vår, lasting oil (end P/E 9.5–13.5) | $85 (80–92) | $87 (82–93) | Futures 2030–34 $64–69; our Bull 82 |
+| DNB, P/E in 2029 on Base earnings | 11.7 | 12.2 | Since 2021: 7.7–12.9, average 10 |
+| DOF, ship values against Base | +2% | +7% | Bear −35%, Bull +42% (all vessel items) |
+| Microsoft, earnings growth 2028–30 at end P/E 23 | 7.7% a year | 9.4% a year | Our Base 11.0% |
+| Microsoft, the same at end P/E 19 | 14.8% a year | 16.6% a year | Our Base 11.0% |
 
-The market's assumption is less certain than the bar's: for Vår, draft 3's never-sell calculation gave $70–73.
+The two columns are then nearly the same, so the analysis needs only one: what your bar needs. The market's
+return is itself an estimate (our own for a normal market: World 8.2%, Oslo 8.9%).
 
 **The exit question gets a modest answer [J].** No rule makes the 2029 price knowable. So the analysis shows
 two ways to get there, better earnings or a higher multiple, each against what has been seen before. It
