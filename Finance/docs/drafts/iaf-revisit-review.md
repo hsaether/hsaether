@@ -103,6 +103,20 @@ when you sold. This is a rough scaling of our October figures, so it is hindsigh
 **It is your formula.** k = d + g, solved for g. DNB at NOK 326 and an 11% bar: dividends give 5.6% a year,
 so the price must grow 5.3% a year, to NOK 383. That is 12.2 times Base earnings in 2030. Can that happen?
 
+**Two requirements, not one (added after your question, 13 Dec).** Step 6b shows only what *your bar* needs.
+What *the market* assumes is the same calculation at the market's own return (7–8%). The gap between them is
+what you must believe beyond the market. Frozen inputs of 27 Nov, our Base to 2029, method test only: **[F]**
+
+| Share | The market assumes (7.5%) | Your bar needs (11%) | Compare with |
+|---|---|---|---|
+| Vår, lasting oil (end P/E 9.5–13.5) | $83 (79–89) | $87 (82–93) | Futures 2030–34 $64–69; our Bull 82 |
+| DNB, P/E in 2029 on Base earnings | 11.0 | 12.2 | Since 2021: 7.7–12.9, average 10 |
+| DOF, ship values against Base | −3% | +7% | Bear −35%, Bull +42% (all vessel items) |
+| Microsoft, earnings growth 2028–30 at end P/E 23 | 5.5% a year | 9.4% a year | Our Base 11.0% |
+| Microsoft, the same at end P/E 19 | 12.5% a year | 16.6% a year | Our Base 11.0% |
+
+The market's assumption is less certain than the bar's: for Vår, draft 3's never-sell calculation gave $70–73.
+
 **The exit question gets a modest answer [J].** No rule makes the 2029 price knowable. So the analysis shows
 two ways to get there, better earnings or a higher multiple, each against what has been seen before. It
 does not pick one number and call it a verdict.
@@ -112,16 +126,17 @@ does not pick one number and call it a verdict.
    layout file; it belongs in the core. Change `CLAUDE.md` line 74 at the same time.
 2. **Change the answer:** the backward question on top, in place of "clears / fails". Tested on the five
    test shares and the index, then reviewed in a fresh session.
-3. **Test it on your own trades** (CAPT, Vår, NVIDIA, Micron, DOF) with what was known on the day, the bad
-   ones included. This is the test that counts, and it has never been done.
-4. **The end value per type:** one observed measure with its range. Then delete the special rules that no
+3. **The end value per type:** one observed measure with its range. Then delete the special rules that no
    longer decide anything.
-5. **You approve. Then the analyses come off hold,** one by one, when you need them.
+4. **You approve. Then the analyses come off hold,** one by one, when you need them.
 
 ## 6. Weakest points, and what is not checked
 
 - **The backward answer still rests on our own Bear / Base / Bull.** If they are wrong, so is the position.
 - **It also depends on the end multiple.** Showing both ways makes that visible; it does not remove it.
+- **It cannot be proved to give better returns.** Your own trades are too few to show anything statistically
+  (user, 13 Dec), so they are not a test. What can be checked is the arithmetic and whether the answer holds
+  when the end value changes.
 - **Step 6b came in on 18 Nov without any test.** Being in the skill is not proof that it works.
 - **Vår has no good observed measure** for its end value. Both methods tried put it above Bull.
 - **DOF:** the draft's ship values come from brokers, which may mean that ships earn more or last longer than
